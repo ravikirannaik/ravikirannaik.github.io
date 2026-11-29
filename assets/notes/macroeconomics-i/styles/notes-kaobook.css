@@ -1,0 +1,108 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   notes-kaobook.css — web edition of the kaobook lecture notes
+   Wide text column, sidenotes in the margin, FLAME blue key terms,
+   crimson section heads, gold equation boxes, Layout-B point/note markers.
+   ═══════════════════════════════════════════════════════════════════════════ */
+:root {
+  --n-ink: #1d2433; --n-muted: #667085; --n-blue: #094670; --n-red: #A6192E; --n-gold: #D9A400;
+  --n-goldbg: #FDF5DA; --n-line: rgba(9,70,112,.14); --n-paper: #ffffff;
+  --n-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --n-sans: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  --n-mono: "JetBrains Mono", Menlo, monospace;
+}
+html, body { background: var(--n-paper); }
+body { font-family: var(--n-serif); font-size: 18.5px; line-height: 1.62; color: var(--n-ink); }
+main { counter-reset: none; }
+
+/* title block, like the PDF's first page */
+#title-block-header { border-bottom: 2px solid var(--n-gold); padding-bottom: .9rem; margin-bottom: 1.2rem; }
+#title-block-header .title { font-family: var(--n-serif); font-weight: 700; color: var(--n-blue); font-size: 2.3rem; letter-spacing: -.01em; }
+#title-block-header .subtitle { font-family: var(--n-sans); color: var(--n-ink); font-size: 1.15rem; font-weight: 500; }
+#title-block-header .quarto-title-meta, #title-block-header .quarto-title-meta-heading { font-family: var(--n-sans); color: var(--n-muted); }
+.disclaimer { font-family: var(--n-sans); font-size: .78rem; line-height: 1.45; color: #8B2A22; border-left: 3px solid #B22E24; padding: .4rem .8rem; margin: 0 0 1.6rem; background: #FBF5F4; }
+
+/* headings: crimson, serif, with a slide badge */
+h2, h3, h4 { font-family: var(--n-serif); color: var(--n-red); font-weight: 700; letter-spacing: -.005em; }
+h2 { font-size: 1.75rem; margin-top: 2.6rem; padding-bottom: .25rem; border-bottom: 1px solid var(--n-line); }
+h3 { font-size: 1.28rem; margin-top: 2rem; display: flex; align-items: baseline; gap: .6rem; flex-wrap: wrap; }
+.slide-badge { font: 600 .72rem/1 var(--n-mono); letter-spacing: .04em; color: var(--n-blue); background: #EEF4F9; border: 1px solid var(--n-line); border-radius: 99px; padding: .35rem .6rem; cursor: pointer; }
+.slide-badge:hover { background: var(--n-blue); color: #fff; }
+.slide-badge.off { color: var(--n-muted); background: #F4F5F7; cursor: default; }
+
+/* key terms, sources */
+.kw { color: var(--n-blue); font-weight: 700; }
+.src { color: #C06A10; font-size: .88em; }
+strong { color: var(--n-ink); }
+
+/* Layout B: on-slide points (blue dot) vs. commentary (ink dot) */
+main ul { padding-left: 1.4rem; }
+main li { margin: .28rem 0; }
+main li::marker { color: var(--n-ink); }
+main li:has(> .pb)::marker, main li:has(> p > .pb)::marker { color: var(--n-blue); }
+.pb { color: var(--n-blue); }
+.xb { color: var(--n-ink); }
+main li > ul > li .pb { color: var(--n-ink); }
+
+/* sidenotes (footnotes in the margin) */
+.column-margin, aside.footnote, .footnote-ref + .column-margin, div.margin-aside, .sidenote { font-family: var(--n-sans); font-size: .82rem; line-height: 1.42; color: #4a5468; }
+#quarto-margin-sidebar .footnote, .column-margin p { font-family: var(--n-sans); }
+a.footnote-ref sup, .enref a { font-family: var(--n-sans); font-weight: 700; color: var(--n-blue); }
+.enref a { font-size: .72em; vertical-align: super; text-decoration: none; background: #FFF1C4; border-radius: 3px; padding: 0 .25em; margin-left: .1em; }
+
+/* gold equation boxes and application boxes */
+.keybox { background: var(--n-goldbg); border: 1px solid #EBC85A; border-radius: 3px; padding: .5rem 1rem; margin: .8rem 0 1rem; text-align: center; overflow-x: auto; }
+.callout.databox { border-left-color: var(--n-blue) !important; }
+.callout.databox .callout-header, .callout.databox h2 { color: var(--n-blue); font-size: 1rem; border: 0; margin-top: 0; }
+
+/* tables */
+main table { font-family: var(--n-sans); font-size: .9rem; }
+main table th { color: var(--n-blue); }
+main table caption, .table-caption, figcaption { font-family: var(--n-sans); font-style: italic; color: var(--n-muted); font-size: .85rem; }
+
+/* lecture breaks */
+.lecbreak { display: flex; align-items: center; gap: .8rem; font: 700 .72rem/1 var(--n-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--n-gold); margin: 2.4rem 0 .4rem; }
+.lecbreak::before, .lecbreak::after { content: ""; flex: 1; height: 1px; background: #EBC85A; }
+.lecbreak p { margin: 0; }
+
+/* live figures (the same diagrams as the slides) */
+.nfig { margin: 1.2rem 0 1.4rem; padding: .6rem .6rem .3rem; border: 1px solid var(--n-line); border-radius: 6px; background: #fff; }
+.nfig .nreveal { position: relative; width: 100%; height: auto; overflow: visible; font-size: 20px; color: var(--n-ink); }
+.nfig .nreveal .slides { position: relative; inset: auto; width: 100%; height: auto; pointer-events: auto; text-align: left; perspective: none; transform: none; }
+.nfig .nreveal .slides > section { position: relative; display: block !important; width: 100%; height: auto; padding: 0; transform: none; opacity: 1; visibility: visible; }
+.nfig .nreveal .fx-caps > * { font-size: .9em; }
+.nfig .figcap { display: block; font-family: var(--n-sans); font-size: .86rem; font-style: italic; color: var(--n-muted); padding: .4rem .3rem .2rem; }
+.nfig-ctl { display: flex; align-items: center; gap: .4rem; font-family: var(--n-sans); font-size: .8rem; color: var(--n-muted); padding: .3rem .3rem .1rem; }
+.nfig-ctl button { font: 600 .78rem var(--n-sans); color: var(--n-blue); background: #EEF4F9; border: 1px solid var(--n-line); border-radius: 5px; padding: .2rem .55rem; cursor: pointer; }
+.nfig-ctl button:hover { background: var(--n-blue); color: #fff; }
+
+/* endnotes */
+#notes { border-top: 2px solid var(--n-gold); padding-top: .6rem; border-bottom: 0; color: var(--n-blue); }
+.notes-intro { font-style: italic; color: var(--n-muted); font-size: .9rem; }
+.endnote { font-size: .95rem; padding: .6rem .9rem; margin: .7rem 0; background: #FAFBFD; border: 1px solid var(--n-line); border-radius: 4px; scroll-margin-top: 80px; }
+.endnote:target { background: #FFF8E0; border-color: #EBC85A; }
+.enletter { font: 800 .8rem/1 var(--n-mono); color: #fff; background: var(--n-blue); border-radius: 4px; padding: .2rem .45rem; margin-right: .4rem; }
+
+/* sync: the section being presented, and the live point */
+main section.level3 { scroll-margin-top: 70px; border-left: 3px solid transparent; padding-left: .9rem; margin-left: -1.2rem; transition: border-color .4s, background .4s; }
+main section.level3.live { border-left-color: var(--n-gold); background: linear-gradient(90deg, rgba(253,245,218,.55), transparent 60%); }
+.pb.now { background: #FFF3B0; box-shadow: 0 0 0 .18em #FFF3B0; border-radius: 3px; color: #000; }
+.sync-pill { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: 16px; z-index: 50; display: flex; align-items: center; gap: .55rem; font: 600 .8rem var(--n-sans); color: var(--n-ink);
+  background: #fff; border: 1px solid var(--n-line); border-radius: 99px; padding: .45rem .5rem .45rem .8rem; box-shadow: 0 10px 30px -18px rgba(9,70,112,.6); }
+.sync-pill i { width: .6rem; height: .6rem; border-radius: 50%; background: #B5BAC6; display: inline-block; }
+.sync-pill.on i { background: #2F7D52; box-shadow: 0 0 0 3px rgba(47,125,82,.18); }
+.sync-pill button { font: 700 .75rem var(--n-sans); border: 0; border-radius: 99px; padding: .3rem .7rem; cursor: pointer; background: var(--n-blue); color: #fff; }
+.sync-pill button.ghost { background: #EEF4F9; color: var(--n-blue); }
+@media (prefers-reduced-motion: reduce) { main section.level3 { transition: none; } }
+@media print { .sync-pill, .nfig-ctl, .slide-badge { display: none !important; } }
+
+/* ── figure + commentary rows (\figrow), Take-away labels, PDF link, static figures ── */
+.figrow { display: grid; grid-template-columns: minmax(0, 42%) minmax(0, 1fr); gap: 1.2rem; align-items: center; margin: 1.2rem 0 1.4rem; padding: .8rem; border: 1px solid var(--n-line); border-radius: 6px; background: #fff; }
+.figrow-img img, .nfig-static img { width: 100%; height: auto; display: block; border-radius: 3px; }
+.figrow-img p, .figrow-txt p { margin: 0; }
+.figrow-txt { font-size: .95rem; line-height: 1.55; }
+.tkw { display: block; margin-top: .5rem; font: 700 .78rem/1.2 var(--n-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--n-red); }
+.nfig-static { text-align: center; }
+.nfig-static img { max-width: 620px; margin: 0 auto; }
+.pdf-link { display: inline-block; font: 600 .9rem var(--n-sans); color: var(--n-blue); background: #EEF4F9; border: 1px solid var(--n-line); border-radius: 6px; padding: .45rem .9rem; text-decoration: none; margin-bottom: 1.4rem; }
+.pdf-link:hover { background: var(--n-blue); color: #fff; }
+@media (max-width: 720px) { .figrow { grid-template-columns: 1fr; } }
