@@ -307,7 +307,7 @@ Slides go up on MOODLE right after each module; the same files (plus notes and p
     <tr>
       <td class="mod-cell" style="--mc-c:#d8cfe8;"><span class="mod-no">M5</span><span class="mod-name">IS–LM / AS–AD General Equilibrium</span></td>
       <td><span class="na">&times;</span></td>
-      <td><span class="na">&times;</span></td>
+      <td><a class="yes" href="{{ '/assets/slides/macroeconomics-i/ch9-islm/notes-web/notes-ch9.html' | relative_url }}" title="Web notes — live diagrams, follow the slides">&#10003;</a></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
     </tr>
