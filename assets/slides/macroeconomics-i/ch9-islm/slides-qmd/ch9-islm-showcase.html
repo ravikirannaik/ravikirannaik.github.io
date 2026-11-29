@@ -1,0 +1,3034 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="ch9-islm-showcase_files/libs/clipboard/clipboard.min.js"></script>
+<script src="ch9-islm-showcase_files/libs/quarto-html/tabby.min.js"></script>
+<script src="ch9-islm-showcase_files/libs/quarto-html/popper.min.js"></script>
+<script src="ch9-islm-showcase_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="ch9-islm-showcase_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="ch9-islm-showcase_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="ch9-islm-showcase_files/libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.7.31">
+
+  <meta name="author" content="Ravikiran Naik · Department of Economics">
+  <title>Ch 9 · The IS–LM Model</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="ch9-islm-showcase_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="ch9-islm-showcase_files/libs/revealjs/dist/reveal.css">
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="ch9-islm-showcase_files/libs/revealjs/dist/theme/quarto-d8981f554ebf8f788e045fa21183c116.css">
+  <link href="ch9-islm-showcase_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="ch9-islm-showcase_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="ch9-islm-showcase_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="ch9-islm-showcase_files/libs/revealjs/plugin/reveal-chalkboard/font-awesome/css/all.css" rel="stylesheet">
+  <link href="ch9-islm-showcase_files/libs/revealjs/plugin/reveal-chalkboard/style.css" rel="stylesheet">
+  <link href="ch9-islm-showcase_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+
+<section id="section" class="slide level2 no-kicker" data-transition="fade">
+<h2></h2>
+<div class="hero" data-fx="hero">
+  <div class="hero-txt">
+    <h1><span>IS-LM</span><span class="grad">Model.</span></h1>
+    <div class="hero-sub"> <div class="hero-k">ECON 202 · Macroeconomics-I · Chapter 9.</div>
+    <div class="hero-by"><img src="../assets-figures/flame-logo-landscape.png" alt="FLAME University" style="height:3.2em;width:auto"><span style="font-size:1.25em;line-height:1.15">Ravikiran Naik<br>Department of Economics</span></div>
+    </div>
+  </div>
+</div>
+<aside class="notes">
+<ul>
+<li>IS–LM → Hicks 1937 (1 yr after Keynes’s <em>General Theory</em>); still the central-bank workhorse → Fed FRB/US 350+ equations, core = IS–LM logic</li>
+<li>The three glowing lines are the whole chapter: FE (labor), IS (goods), LM (assets) — they meet at one point, general equilibrium</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="one-economy-behind-every-diagram" class="slide level2 no-kicker">
+<h2>One economy behind every diagram</h2>
+<div class="mkts">
+<div class="mk fragment rise" style="--k:var(--fe)">
+<svg viewbox="0 0 60 40"><path d="M30,3 V37"></path></svg>
+<p><span class="mkh">Labor market</span></p>
+<p><span class="mkl"><span class="math inline">\(\bar{Y} = 2500\)</span></span></p>
+<p><span class="mkn">full-employment output</span></p>
+<p><span class="mkr">⇒ <strong>FE line</strong></span></p>
+</div>
+<div class="mk fragment rise" style="--k:var(--is)">
+<svg viewbox="0 0 60 40"><path d="M6,6 C20,22 36,30 54,35"></path></svg>
+<p><span class="mkh">Goods market</span></p>
+<p><span class="mkl"><span class="math inline">\(C^{d} = 300 + 0.75(Y - T) - 300r\)</span></span></p>
+<p><span class="mkl"><span class="math inline">\(I^{d} = 200 - 200r\)</span> · <span class="math inline">\(T = 100 + 0.2Y\)</span> · <span class="math inline">\(G = 600\)</span></span></p>
+<p><span class="mkr">⇒ <strong>IS:</strong> <span class="math inline">\(r = 2.05 - 0.0008Y\)</span></span></p>
+</div>
+<div class="mk fragment rise" style="--k:var(--lm)">
+<svg viewbox="0 0 60 40"><path d="M6,35 C22,30 38,20 54,5"></path></svg>
+<p><span class="mkh">Asset market</span></p>
+<p><span class="mkl"><span class="math inline">\(L = 0.5Y - 500i\)</span> · <span class="math inline">\(i = r + \pi^{e}\)</span></span></p>
+<p><span class="mkl"><span class="math inline">\(M = 133{,}200\)</span> · <span class="math inline">\(\pi^{e} = 0.05\)</span></span></p>
+<p><span class="mkr">⇒ <strong>LM:</strong> <span class="math inline">\(r = 0.001Y - 0.05 - 266.4/P\)</span></span></p>
+</div>
+</div>
+<div class="meet fragment rise">
+<svg viewbox="0 0 60 40"><path d="M30,2 V38" style="stroke:var(--fe)"></path><path d="M6,8 C20,20 40,30 54,34" style="stroke:var(--is)"></path><path d="M6,34 C22,28 40,18 54,6" style="stroke:var(--lm)"></path><circle cx="30" cy="21" r="4" fill="#0C2340"></circle></svg>
+<p><span class="mt">All three meet at <strong>E</strong>: <span class="math inline">\(Y = 2500\)</span> · <span class="math inline">\(r = 5\%\)</span> · <span class="math inline">\(P = 111\)</span></span></p>
+</div>
+<div class="fragment rise mkfoot">
+<p>Every diagram in this deck is <strong>drawn live from these equations</strong>. When a curve shifts, it shifts by exactly what the model says, and in §9-6 we solve the same economy by hand.</p>
+</div>
+<aside class="notes">
+<ul>
+<li>Colour grammar used everywhere: FE gold, IS coral, LM cyan, AD violet, AS mint — students can read any diagram by colour alone</li>
+<li>Base long-run equilibrium of this economy: <span class="math inline">\(Y=2500\)</span>, <span class="math inline">\(r=5\%\)</span>, <span class="math inline">\(P=111\)</span> — the “E” you’ll see on almost every slide</li>
+<li>The short-run worked exercise (<span class="math inline">\(P\)</span> stuck at 120) is the same economy, just before prices have adjusted</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="learning-objectives" class="slide level2 no-kicker">
+<h2>Learning objectives</h2>
+<div class="obj">
+<div class="o" style="--k:var(--fe)">
+<svg viewbox="0 0 60 40"><path d="M30,3 V37"></path></svg>
+<p><span class="on">1</span></p>
+<p><span class="ot">Explain the <strong>FE line</strong> — labor-market equilibrium and full-employment output</span></p>
+</div>
+<div class="o" style="--k:var(--is)">
+<svg viewbox="0 0 60 40"><path d="M6,6 C20,22 36,30 54,35"></path></svg>
+<p><span class="on">2</span></p>
+<p><span class="ot">Derive and shift the <strong>IS curve</strong> — equilibrium in the goods market</span></p>
+</div>
+<div class="o" style="--k:var(--lm)">
+<svg viewbox="0 0 60 40"><path d="M6,35 C22,30 38,20 54,5"></path></svg>
+<p><span class="on">3</span></p>
+<p><span class="ot">Derive and shift the <strong>LM curve</strong> — equilibrium in the asset market</span></p>
+</div>
+<div class="o" style="--k:#fff">
+<svg viewbox="0 0 60 40"><path d="M30,3 V37" style="stroke:#FFC24B"></path><path d="M6,8 C20,20 40,30 54,34" style="stroke:#FF5A6A"></path><path d="M6,34 C22,28 40,18 54,6" style="stroke:#38D3F2"></path></svg>
+<p><span class="on">4</span></p>
+<p><span class="ot">Find <strong>general equilibrium</strong> and trace shocks through all three markets</span></p>
+</div>
+<div class="o" style="--k:var(--ad)">
+<svg viewbox="0 0 60 40"><path d="M6,6 C20,22 36,30 54,35"></path><path d="M4,20 H56" style="stroke:#4BE3A6"></path></svg>
+<p><span class="on">5</span></p>
+<p><span class="ot">Understand <strong>price adjustment</strong> and monetary neutrality<span>; see the <strong>AD–AS</strong> model in the appendix</span></span></p>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li>IS–LM → Hicks 1937 (1 yr after Keynes’s <em>General Theory</em>)
+<ul>
+<li>still central-bank workhorse → Fed FRB/US 350+ eqns, core = IS–LM logic</li>
+</ul></li>
+<li>1 curve = 1 market’s equilibrium: FE → labor · IS → goods · LM → asset</li>
+<li>Walras’s Law: 2 of 3 markets clear → 3rd clears too; trace all 3 for clarity</li>
+<li>Goal: any shock → follow through labor/goods/asset → read off in IS–LM<span><em>or</em> AD–AS</span></li>
+<li>General eq = all 3 clear at once = economy’s resting point; debate = speed of price adjustment</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<!-- ═══════════════════ INTRODUCTION ═══════════════════ -->
+</section>
+<section id="section-1" class="slide level2" data-transition="zoom">
+<h2></h2>
+<div class="divider" data-fx="divider" data-num="00" data-name="Introduction" data-sub="Why the classical model needs a short-run partner" data-glyph="intro" data-label="Introduction" data-a1="#FFC24B" data-a2="#FF5A6A" data-total="8" data-idx="0"></div>
+</section>
+<section id="why-we-need-a-short-run-model" class="slide level2">
+<h2>Why we need a short-run model</h2>
+<div class="fx fig-full" style="width:48%" data-fx="gap" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment">In the <strong>classical</strong> model (Ch 3–4), prices are fully flexible → output always sits at full employment <span class="math inline">\(\bar{Y}\)</span> — <strong>demand plays no role</strong></li>
+<li class="fragment">But real economies have <strong>recessions</strong>: output falls <strong>below</strong> potential and unemployment <strong>rises</strong></li>
+<li class="fragment">We need a framework where, at least in the <strong>short run</strong>, <strong>aggregate demand</strong> drives output and employment</li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> long-run supply-side economy: <span class="math inline">\(\bar{Y}\)</span> set by labor, capital, productivity; <span class="math inline">\(P\)</span> only scales nominal vars</li>
+<li><strong>2.</strong> that model can’t explain a slump → willing workers jobless</li>
+<li><strong>3.</strong> Ch 9 adds the missing layer: prices slow to adjust → demand shifts move real <span class="math inline">\(Y\)</span> = Keynesian layer on classical core</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="where-islm-came-from" class="slide level2">
+<h2>Where IS–LM came from</h2>
+<div class="tl">
+  <div class="tl-rail"></div>
+  <div class="tl-node fragment rise"><div class="tl-dot"></div><div class="yr">1929</div><div class="ev">Wall Street crash · the Great Depression begins</div></div>
+  <div class="tl-node fragment rise"><div class="tl-dot"></div><div class="yr">1933</div><div class="ev">US unemployment near <b>25%</b> · the classical model has no explanation</div></div>
+  <div class="tl-node big fragment rise"><img src="../assets-figures/ch9-portraits/keynes-1929.jpg" alt="John Maynard Keynes"><div class="tl-dot"></div><div class="yr">1936</div><div class="ev"><b>Keynes</b>, <i>The General Theory</i>: weak demand can hold output below potential</div></div>
+  <div class="tl-node big fragment rise"><img src="../assets-figures/ch9-portraits/hicks-1972.jpg" alt="John Hicks"><div class="tl-dot"></div><div class="yr">1937</div><div class="ev"><b>Hicks</b>, “Mr. Keynes and the ‘Classics’”: Keynes in two curves, <b>IS</b> and LL (today’s <b>LM</b>)</div></div>
+  <div class="tl-node fragment rise"><div class="tl-dot"></div><div class="yr">Today</div><div class="ev">Still the core logic of central-bank models</div></div>
+</div>
+<div class="credit">Photos: Wikimedia Commons, public domain</div>
+<aside class="notes">
+<ul>
+<li>1929 crash → 1933 trough: US unemployment ≈ 25%, output down about a quarter → the classical model (flexible prices, <span class="math inline">\(Y=\bar Y\)</span>) cannot produce this</li>
+<li>Keynes, <em>The General Theory of Employment, Interest and Money</em> (1936): demand can keep output below potential for a long time</li>
+<li>Hicks (1937), “Mr.&nbsp;Keynes and the ‘Classics’: A Suggested Interpretation”, <em>Econometrica</em> 5(2): 147–159 → condensed Keynes into two curves, IS and LL; Alvin Hansen popularised the name IS–LM</li>
+<li>Hicks shared the 1972 Nobel with Kenneth Arrow; Fed FRB/US (350+ equations) still has IS–LM logic at its core</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="three-markets-three-prices-where-weve-been" class="slide level2">
+<h2>Three markets, three prices — where we’ve been</h2>
+<div class="fx" data-fx="three">
+  <div class="fx-caps">
+    <p><span class="n">1</span>Same move three times: upward supply, downward demand, and the <strong>price on the vertical axis</strong> moves until the market clears.</p>
+    <p><span class="n">2</span>Labor (Ch 3): the real wage <strong>w*</strong> clears Nˢ = Nᵈ, fixes N*, and so fixes <strong>Ȳ</strong>.</p>
+    <p><span class="n">3</span>Goods (Ch 4): <strong>r*</strong> clears saving and investment · Assets (Ch 7): <strong>i*</strong> (and P) clears money supply and demand.</p>
+    <p><span class="n">4</span><strong>Classical dichotomy</strong>: the real block is solved first and alone; money pins P last ⇒ money is neutral.</p>
+    <p><span class="n">5</span>Ch 9 glues all three into one picture. Only <strong>r</strong> is shared by two markets, so the axes are (Y, r).</p>
+  </div>
+</div>
+<aside class="notes">
+<ul>
+<li><em>(Recap Ch 3, 4, 7.)</em> “<span class="math inline">\(y\)</span>-var” always = <em>the price that clears that market</em></li>
+<li>Labor (Ch 3) → <span class="math inline">\(w^*\)</span> clears <span class="math inline">\(N^s/N^d\)</span> → fixes <span class="math inline">\(N^*\)</span> → <span class="math inline">\(\bar{Y}\)</span>; Goods (Ch 4) → <span class="math inline">\(r^*\)</span> clears saving/<span class="math inline">\(I\)</span>; Asset/money (Ch 7) → <span class="math inline">\(i^*\)</span> (+ <span class="math inline">\(P\)</span>) clears <span class="math inline">\(M/P\)</span> S/D</li>
+<li>Deeper = <strong>classical dichotomy</strong>: real block solved first &amp; alone (labor → <span class="math inline">\(w^*,N^*,\bar{Y}\)</span> → goods → <span class="math inline">\(r^*\)</span>); money pins <span class="math inline">\(P\)</span> (+ <span class="math inline">\(i^*=r^*+\pi^e\)</span>) <em>last</em> → money neutral</li>
+<li>Ch 9 disturbs this: glue all 3 into one GE picture + sticky prices short run → break dichotomy → demand shift moves real <span class="math inline">\(Y\)</span> before prices catch up</li>
+<li><strong>Why GE axis = <span class="math inline">\(r\)</span> (not <span class="math inline">\(w\)</span>/<span class="math inline">\(i\)</span>)?</strong> Rule: axes hold only prices more than one market shares
+<ul>
+<li><span class="math inline">\(r\)</span> = only price in 2 markets at once (clears goods <strong>+</strong> drives <span class="math inline">\(L\)</span> via <span class="math inline">\(i=r+\pi^e\)</span>)</li>
+<li><span class="math inline">\(w\)</span> in no other market → solved out <em>inside</em> labor → re-enters as vertical <strong>FE line</strong> (message = <span class="math inline">\(\bar{Y}\)</span>)</li>
+<li><span class="math inline">\(i\)</span> = just <span class="math inline">\(r+\pi^e\)</span> → IS–LM tracks shared <span class="math inline">\(Y\)</span> + <span class="math inline">\(r\)</span>; back out <span class="math inline">\(w,i,P\)</span> after</li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="what-is-a-business-cycle" class="slide level2">
+<h2>What is a business cycle?</h2>
+<div class="fx" data-fx="bcycle">
+  <div class="fx-caps">
+    <p><span class="n">1</span>The dashed <strong>normal growth path</strong>: the trend set by the fundamentals of earlier chapters.</p>
+    <p><span class="n">2</span>The solid curve is <strong>actual activity</strong>, swinging around the trend.</p>
+    <p><span class="n">3</span>Falling = <strong>contraction</strong> into a <strong>trough</strong>; rising = <strong>expansion</strong> into a <strong>peak</strong>. Peaks and troughs are the turning points.</p>
+    <p><span class="n">4</span>Peak to peak (or trough to trough) is one cycle: <strong>recurrent but not periodic</strong>, with comovement and persistence.</p>
+  </div>
+</div>
+<aside class="notes">
+<ul>
+<li><em>(Ch 8 bridge.)</em> Business cycle = recurring pattern in <strong>aggregate</strong> activity (not any single var); every industrialized economy shows it (Burns &amp; Mitchell, <em>Measuring Business Cycles</em>, 1946)</li>
+<li>4 features for Ch 9: <strong>comovement</strong> → many vars move together predictably; <strong>recurrent not periodic</strong> → no fixed clock; <strong>persistence</strong> → recession tends to continue → watch turning points</li>
+<li>US → NBER Business Cycle Dating Committee calls turning points, usually late; no single formula; media “2 negative GDP quarters” = shorthand most economists reject</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-business-cycle-facts" class="slide level2">
+<h2>The business-cycle facts</h2>
+<div class="fx orch" data-fx="orchestra"></div>
+<aside class="notes">
+<ul>
+<li><em>(Ch 8 bridge, Abel Summary 10.)</em> Each var classified 2 ways — watch the coloured line against the grey output cycle</li>
+<li><strong>Direction:</strong> procyclical → moves with activity; countercyclical → against it (unemployment); acyclical → no pattern (<span class="math inline">\(r\)</span>)</li>
+<li><strong>Timing</strong> of a variable’s peaks/troughs vs the cycle: <strong>leading</strong> → turns <em>before</em> (<span class="math inline">\(M\)</span>, stock prices, <span class="math inline">\(I\)</span>, productivity) — its peaks sit to the left of grey’s; <strong>coincident</strong> → <em>with</em> (production, <span class="math inline">\(N\)</span>, <span class="math inline">\(C\)</span>); <strong>lagging</strong> → <em>after</em> (inflation, nominal rates)</li>
+<li>Ch 9 relevance → model must reproduce the <em>whole list</em>, not just <span class="math inline">\(Y\)</span>: money leading, rates procyclical, inflation lagging, <span class="math inline">\(Y\)</span>+<span class="math inline">\(N\)</span> comoving
+<ul>
+<li>Lucas: cycles “all alike” in comovements → one unified model possible</li>
+</ul></li>
+<li>Leading indicators unreliable → Samuelson: stock market “predicted 9 of the last 5 recessions”</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="what-this-chapter-builds" class="slide level2">
+<h2>What this chapter builds</h2>
+<div class="metro">
+  <div class="rail"></div><div class="train"></div>
+  <div class="st" style="left:4%;--k:var(--fe)"><i></i><span>9-1 · FE</span><small>labor</small></div>
+  <div class="st" style="left:19%;--k:var(--is)"><i></i><span>9-2 · IS</span><small>goods</small></div>
+  <div class="st" style="left:34%;--k:var(--lm)"><i></i><span>9-3 · LM</span><small>assets</small></div>
+  <div class="st" style="left:50%;--k:#fff"><i></i><span>9-4 · GE</span><small>all three</small></div>
+  <div class="st" style="left:65%;--k:var(--ad)"><i></i><span>9-5 · Prices</span><small>neutrality</small></div>
+  <div class="st" style="left:80%;--k:var(--as)"><i></i><span>9-6 · Numbers</span><small>worked exercise</small></div>
+  <div class="st" style="left:96%;--k:var(--ad)"><i></i><span>App · AD–AS</span><small>second lens</small></div>
+</div>
+<ul>
+<li class="fragment">Combine the <strong>three markets</strong> into one picture: <strong>labor</strong> (FE line), <strong>goods</strong> (IS curve), and <strong>assets/money</strong> (LM curve)</li>
+<li class="fragment"><strong>General equilibrium</strong> = all three clearing at once · we trace any shock through all three</li>
+<li class="fragment"><strong>Short run</strong> — prices sticky ⇒ demand matters · <strong>Long run</strong> — prices adjust ⇒ output returns to <span class="math inline">\(\bar{Y}\)</span></li>
+<li class="fragment">Two <strong>equivalent</strong> lenses on the same equilibrium: <strong>IS–LM</strong> and <strong>AD–AS</strong></li>
+<li class="fragment">Roadmap: §9-1 FE · §9-2 IS · §9-3 LM · §9-4 General Eq · §9-5 Price adjustment · §9-6 Worked exercise · <em>Appendix</em> AD–AS</li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> architecture = 3 market-equilibrium curves → stacked into one GE model (Hicks’s organization of Keynes)</li>
+<li><strong>3.</strong> spine = short-run/long-run: sticky prices → demand real now; flexible prices → classical result later</li>
+<li><strong>4.</strong> 2 diagrams of 1 equilibrium → worked exercise gets identical numbers from both</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<!-- ═══════════════════ LECTURE 1 — §9-1 FE + §9-2 IS ═══════════════════ -->
+</section>
+<section id="section-2" class="slide level2" data-transition="zoom">
+<h2></h2>
+<div class="divider" data-fx="divider" data-num="9·1" data-name="The FE Line" data-sub="Equilibrium in the labor market" data-glyph="fe" data-label="§9-1 · FE line" data-lec="L1" data-a1="#FFC24B" data-a2="#FF9F43" data-total="8" data-idx="1"></div>
+</section>
+<section id="why-doesnt-the-interest-rate-affect-how-much-we-work" class="slide level2">
+<h2>Why doesn’t the interest rate affect how much we work?</h2>
+<div class="fx fig-full" data-fx="fe-indep"></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment">Chapter 3: the labor market clears at full-employment <strong><span class="math inline">\(N\)</span></strong> and output <strong><span class="math inline">\(\bar{Y}\)</span></strong></li>
+<li class="fragment">Plot output against the <strong>real interest rate</strong> <span class="math inline">\(r\)</span> ⇒ a <strong>vertical line</strong></li>
+<li class="fragment">Labor supply &amp; demand depend on the <strong>real wage</strong>, not on <span class="math inline">\(r\)</span></li>
+<li class="fragment">So full-employment output is <strong>unaffected</strong> by the real interest rate</li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> <span class="math inline">\(\bar{Y}\)</span> = <span class="math inline">\(Y\)</span> when labor market clears; not zero unemployment but “natural rate” (~4–5% US; Friedman 1968)</li>
+<li><strong>2.</strong> vertical FE line = Say’s Law for long run: supply side sets <span class="math inline">\(\bar{Y}\)</span>; <span class="math inline">\(r\)</span> has no role</li>
+<li><strong>3.</strong> <span class="math inline">\(N\)</span> set by real wages, not interest rates → intertemporal labor-supply elasticity ≈ 0 (MaCurdy 1981; Altonji 1986)</li>
+<li>Demo: drag <span class="math inline">\(r\)</span> — the labor market doesn’t budge; the dot only slides up and down the vertical FE line</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-fe-line-the-economys-productive-potential" class="slide level2">
+<h2>The FE line — the economy’s productive potential</h2>
+<div class="fx fig-full" style="width:58%" data-fx="fe-line" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment">Labor-market equilibrium: <span class="math inline">\(N=\bar{N}\)</span> and <span class="math inline">\(Y=\bar{Y}\)</span> <strong>whatever</strong> <span class="math inline">\(r\)</span> is ⇒ a <strong>vertical</strong> line</li>
+<li class="fragment">Its <strong>position</strong> is set by fundamentals: technology, capital, labor</li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li>FE line = labor-market equilibrium: <span class="math inline">\(N=\bar{N}\)</span>, <span class="math inline">\(Y=\bar{Y}\)</span> regardless of <span class="math inline">\(r\)</span> → vertical at <span class="math inline">\(Y=\bar{Y}\)</span></li>
+<li>Position set by Solow fundamentals (technology, capital, labor) → basis for long-run (vertical) AS curve in AD–AS</li>
+<li>Draw vertical, label <span class="math inline">\(\bar{Y}\)</span> on <span class="math inline">\(Y\)</span> axis; the whole chapter hangs off this line’s position</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="what-makes-an-economys-productive-capacity-change" class="slide level2">
+<h2>What makes an economy’s productive capacity change?</h2>
+<div class="fx fig-full" style="width:82%" data-fx="fe-prod"></div>
+<div class="caps-strip">
+<p>Factors that shift the FE line:</p>
+<ul>
+<li class="fragment">Full-employment output comes from the <strong>production function</strong> <span class="math inline">\(Y = A\,F(K, N)\)</span></li>
+<li class="fragment">Determined by employment <strong><span class="math inline">\(\bar{N}\)</span></strong>, capital <strong><span class="math inline">\(K\)</span></strong>, and productivity <strong><span class="math inline">\(A\)</span></strong></li>
+<li class="fragment">Any change in these ⇒ the FE line <strong>shifts</strong></li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> Cobb–Douglas <span class="math inline">\(Y = A K^{\alpha} N^{1-\alpha}\)</span>, <span class="math inline">\(\alpha \approx 0.3\)</span> (Gollin 2002) → anything raising <span class="math inline">\(\bar{N},K,A\)</span> → FE right = supply-side improvement</li>
+<li><strong>3.</strong> demand-side policy (↑<span class="math inline">\(G\)</span>) can’t move FE; only supply side sets potential
+<ul>
+<li>China: FE right ~10%/yr 1980–2010, mostly capital + tech transfer</li>
+</ul></li>
+<li>Demo: the sliders are this exact Cobb–Douglas; <span class="math inline">\(A\)</span> moves Ȳ one-for-one, <span class="math inline">\(N\)</span> by 0.7, <span class="math inline">\(K\)</span> by 0.3</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="when-good-and-bad-things-happen-to-productivity" class="slide level2">
+<h2>When good (and bad) things happen to productivity</h2>
+<div class="fx fig-full" style="width:58%" data-fx="fe-shift" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment">FE shifts <strong>right</strong>: beneficial supply shock, <strong>↑</strong> labor supply, <strong>↑</strong> capital stock</li>
+<li class="fragment">FE shifts <strong>left</strong> when the opposite happens</li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> beneficial supply shock → same K,N produce more; if ↑MPN → labor demand ↑ → <span class="math inline">\(N\)</span> ↑; immigration/larger labor force → ↑ equilibrium <span class="math inline">\(N\)</span> → ↑<span class="math inline">\(\bar{Y}\)</span>; capital accumulation same via ↑<span class="math inline">\(Y\)</span> (&amp; often ↑MPN)</li>
+<li><strong>2.</strong> adverse shocks (1970s oil embargoes, pandemic) → FE left → lower potential → why so damaging + hard for demand policy to offset</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="section-3" class="slide level2" data-transition="zoom">
+<h2></h2>
+<div class="divider" data-fx="divider" data-num="9·2" data-name="The IS Curve" data-sub="Equilibrium in the goods market" data-glyph="is" data-label="§9-2 · IS curve" data-lec="L1" data-a1="#FF5A6A" data-a2="#FF9F43" data-total="8" data-idx="2"></div>
+</section>
+<section id="when-does-saving-equal-investment-the-interest-rate-story" class="slide level2">
+<h2>When does saving equal investment? The interest-rate story</h2>
+<ul>
+<li class="fragment">The goods market clears when <strong>desired investment = desired national saving</strong></li>
+<li class="fragment">The <strong>real interest rate</strong> <span class="math inline">\(r\)</span> adjusts to bring this about</li>
+<li class="fragment">For any output <span class="math inline">\(Y\)</span>, the <strong>IS curve</strong> gives the <span class="math inline">\(r\)</span> that clears the goods market</li>
+</ul>
+<div class="chain">
+<p><span class="lk k-is">desired saving <span class="math inline">\(S^d\)</span></span> <span class="ar">=</span> <span class="lk k-is">desired investment <span class="math inline">\(I^d\)</span></span> <span class="ar">⇐</span> <span class="lk k-fe"><span class="math inline">\(r\)</span> adjusts</span> <span class="ar">⇒</span> <span class="lk">one <span class="math inline">\(r\)</span> for each <span class="math inline">\(Y\)</span></span> <span class="ar">⇒</span> <span class="lk k-is">the IS curve</span></p>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> IS = <span class="math inline">\(I\)</span>–Saving; curve = every <span class="math inline">\((Y,r)\)</span> with <span class="math inline">\(S^{d}=I^{d}\)</span> → Wicksell (1898) “natural rate of interest”</li>
+<li><strong>2.</strong> price clearing goods market: higher <span class="math inline">\(r\)</span> → ↓<span class="math inline">\(I\)</span>, ↑saving; real rates ~2–3% in developed countries</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="deriving-the-is-curve" class="slide level2">
+<h2>Deriving the IS curve</h2>
+<div class="fx" data-fx="is-derive">
+  <div class="fx-caps">
+    <p><span class="n">0</span>Two panels, <strong>one shared r axis</strong>: saving–investment on the left, (Y, r) on the right.</p>
+    <p><span class="n">1</span><strong>Saving</strong> slopes up: a higher r raises desired saving (substitution effect dominates).</p>
+    <p><span class="n">2</span><strong>Investment</strong> slopes down: a higher r means fewer projects clear the hurdle rate.</p>
+    <p><span class="n">3</span>At Y₁ the goods market clears at r₁. Carry it across: <strong>(Y₁, r₁)</strong>.</p>
+    <p><span class="n">4</span><strong>↑Y</strong> shifts saving <strong>right</strong>: households save more at every r.</p>
+    <p><span class="n">5</span>New crossing at a <strong>lower r₂</strong> ⇒ join the points: <strong>IS slopes down</strong>.</p>
+    <p><span class="n">6</span><strong>Along vs shifting:</strong> a change in Y alone moves us <em>along</em> IS (try the slider).</p>
+    <p><span class="n">7</span>A <strong>shift</strong> needs S or I to move for a reason other than Y, e.g. <strong>↑G</strong> ⇒ IS up-right.</p>
+  </div>
+</div>
+<aside class="notes">
+<ul>
+<li>Two-panel derivation (Hicks): left = saving–<span class="math inline">\(I\)</span> diagram · right reads off IS → makes the abstract link visual</li>
+<li><strong>Saving</strong> curve slopes <strong>up</strong> → higher <span class="math inline">\(r\)</span> ↑ desired saving (substitution effect dominates; elasticity 0.2–0.4, Boskin 1978)</li>
+<li><strong><span class="math inline">\(I\)</span></strong> curve slopes <strong>down</strong> → higher <span class="math inline">\(r\)</span> → fewer projects clear hurdle rate (housing especially sensitive)</li>
+<li><strong>↑ <span class="math inline">\(Y\)</span></strong> → saving curve shifts <strong>right</strong> → save more at every rate (MPS ~0.2 US, ~0.45 China)</li>
+<li>Higher <span class="math inline">\(Y_{2}\)</span> → S–I intersection slides <strong>down</strong> → <span class="math inline">\(r\)</span> <strong>falls</strong> → plot <span class="math inline">\((Y_1,r_1),(Y_2,r_2)\)</span> → <strong>IS slopes down</strong> (empirical: ~1-pt ↑rate → ~½-pt ↓<span class="math inline">\(Y\)</span>, Ramey 2016)</li>
+<li>Numbers in our economy: <span class="math inline">\(Y_1=2400 \Rightarrow r_1=13\%\)</span>; <span class="math inline">\(Y_2=2550 \Rightarrow r_2=1\%\)</span></li>
+<li><strong>Along vs shifting IS:</strong> change in <span class="math inline">\(Y\)</span> = movement <em>along</em> IS; a <em>shift</em> needs the saving or <span class="math inline">\(I\)</span> curve to move for a reason ≠ <span class="math inline">\(Y\)</span></li>
+<li><strong>Shifters → IS up-right:</strong> saving-curve (↑<span class="math inline">\(G\)</span>, ↑wealth, ↑expected future <span class="math inline">\(Y\)</span>, non-Ricardian ↓taxes) · <span class="math inline">\(I^d\)</span> (↑expected MPK, ↓tax rate on capital); reverse → down-left</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-is-curve-logic-output-saving-and-interest-rates" class="slide level2">
+<h2>The IS-curve logic: output, saving, and interest rates</h2>
+<ul>
+<li class="fragment">At <strong>higher</strong> output, the saving curve shifts <strong>right</strong></li>
+<li class="fragment">A downward-sloping investment curve ⇒ equilibrium at a <strong>lower</strong> <span class="math inline">\(r\)</span></li>
+<li class="fragment">So higher <span class="math inline">\(Y\)</span> ⇒ lower <span class="math inline">\(r\)</span>: the <strong>IS curve slopes downward</strong></li>
+<li class="fragment">IS = the <span class="math inline">\((Y, r)\)</span> pairs for which <strong>investment equals saving</strong></li>
+</ul>
+<div class="chain">
+<p><span class="lk k-is"><span class="math inline">\(Y\uparrow\)</span></span> <span class="ar">→</span> <span class="lk">saving <span class="math inline">\(\uparrow\)</span> at every <span class="math inline">\(r\)</span></span> <span class="ar">→</span> <span class="lk">excess saving</span> <span class="ar">→</span> <span class="lk k-fe"><span class="math inline">\(r\downarrow\)</span></span> <span class="ar">→</span> <span class="lk"><span class="math inline">\(I\uparrow\)</span> absorbs it</span> <span class="ar">→</span> <span class="lk k-is">IS slopes ↘</span></p>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> abundant <span class="math inline">\(Y\)</span> → abundant saving → rates down → stimulate <span class="math inline">\(I\)</span> to absorb it</li>
+<li><strong>3.</strong> where it breaks: IS near-vertical at ZLB; flattens in credit crunches (banks won’t lend regardless of rates)</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="alternative-view-how-interest-rates-control-spending" class="slide level2">
+<h2>Alternative view: how interest rates control spending</h2>
+<ul>
+<li class="fragment">Start at equilibrium · let the real interest rate <strong>rise</strong></li>
+<li class="fragment">Households <strong>save more</strong> and consume less · firms <strong>invest less</strong></li>
+<li class="fragment">So higher <span class="math inline">\(r\)</span> ⇒ lower demand ⇒ output must <strong>fall</strong> to restore equilibrium</li>
+<li class="fragment">Higher <span class="math inline">\(r\)</span> is associated with <strong>lower output</strong> ⇒ IS slopes down</li>
+</ul>
+<div class="chain">
+<p><span class="lk k-fe"><span class="math inline">\(r\uparrow\)</span></span> <span class="ar">→</span> <span class="lk"><span class="math inline">\(C\downarrow\)</span></span> <span class="ar">+</span> <span class="lk"><span class="math inline">\(I\downarrow\)</span></span> <span class="ar">→</span> <span class="lk"><span class="math inline">\(C+I+G\)</span> falls</span> <span class="ar">→</span> <span class="lk k-is"><span class="math inline">\(Y\downarrow\)</span></span></p>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> matches monetary-policy intuition (Fed raises rates to “cool”); Volcker 20% 1981 → broke inflation but severe recession; each 1-pt hike → ~½-pt ↓GDP after 2 yrs (Romer &amp; Romer 2004)</li>
+<li><strong>2.</strong> AD reading: higher <span class="math inline">\(r\)</span> → ↓<span class="math inline">\(C\)</span> + ↓<span class="math inline">\(I\)</span> → <span class="math inline">\(Y=C+I+G\)</span> falls; <span class="math inline">\(I\)</span> far more sensitive than <span class="math inline">\(C\)</span></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="what-shifts-is-the-savinginvestment-balance" class="slide level2">
+<h2>What shifts IS? The saving–investment balance</h2>
+<ul>
+<li class="fragment">Any change that <strong>reduces desired saving relative to investment</strong> shifts IS <strong>up and right</strong></li>
+<li class="fragment">Intuition at fixed output: less saving ⇒ <span class="math inline">\(r\)</span> must <strong>rise</strong> to curb investment and raise saving</li>
+<li class="fragment">Leading example: a <strong>temporary increase in government purchases</strong></li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> mnemonic: less saving / more <span class="math inline">\(I\)</span> → IS right (rate must rise to restore balance); animal spirits move it sharply → dot-com boom IS right, crash back</li>
+<li><strong>3.</strong> ↑<span class="math inline">\(G\)</span> → ↓national saving <span class="math inline">\(S = Y - C - G\)</span> → IS right; WWII deficits → IS massively right → ended the Depression</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="predict-first-a-fiscal-stimulus" class="slide level2">
+<h2>Predict first: a fiscal stimulus</h2>
+<p><span class="lead">Government purchases <span class="math inline">\(G\)</span> rise temporarily, prices fixed. What happens to…</span></p>
+<div class="ptiles">
+<div class="pt">
+<p><span class="nm">Output <span class="math inline">\(Y\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw up fragment" data-fragment-index="1">↑</span></p>
+</div>
+</div>
+<div class="pt">
+<p><span class="nm">Real interest rate <span class="math inline">\(r\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw up fragment" data-fragment-index="1">↑</span></p>
+</div>
+</div>
+<div class="pt">
+<p><span class="nm">Investment <span class="math inline">\(I\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw dn fragment" data-fragment-index="1">↓</span></p>
+</div>
+</div>
+</div>
+<p><span class="commit">Commit to an answer before the click.</span></p>
+<div class="fragment note-strip" data-fragment-index="1">
+<p>IS shifts up-right; along the upward-sloping LM both <span class="math inline">\(Y\)</span> and <span class="math inline">\(r\)</span> rise, and the higher <span class="math inline">\(r\)</span> crowds out some private investment.</p>
+</div>
+<aside class="notes">
+<ul>
+<li>The investment tile is the one students miss: stimulus raises <span class="math inline">\(Y\)</span> but the higher <span class="math inline">\(r\)</span> crowds out <span class="math inline">\(I\)</span></li>
+<li>Next slide shows IS shifting and the new crossing with LM</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="how-government-spending-shifts-the-is-curve" class="slide level2">
+<h2>How government spending shifts the IS curve</h2>
+<div class="fx" data-fx="is-g">
+  <div class="fx-caps">
+    <p><span class="n">0</span>Start at full employment: saving = investment at Ȳ, and the point sits on IS.</p>
+    <p><span class="n">1</span><strong>↑G</strong> ⇒ ↓ national saving (S shifts left) ⇒ higher r at every Y ⇒ <strong>IS shifts up-right</strong>.</p>
+    <p><span class="n">2</span>With an upward-sloping LM, r rises and <strong>crowds out</strong> private investment: the final ΔY is smaller than the IS shift.</p>
+  </div>
+</div>
+<aside class="notes">
+<ul>
+<li>↑<span class="math inline">\(G\)</span> → ↓national saving (saving curve left) → ↑equilibrium <span class="math inline">\(r\)</span> at every <span class="math inline">\(Y\)</span> → IS up-right; each 1% GDP extra <span class="math inline">\(G\)</span> → rates ↑~0.3–0.5 pt (Laubach 2009)</li>
+<li>General: anything ↑ aggregate goods demand → IS up-right (demand&gt;supply → <span class="math inline">\(r\)</span> must rise to curb <span class="math inline">\(C,I\)</span>); reverse (↑desired saving vs <span class="math inline">\(I\)</span>) → IS down-left</li>
+<li>Classic Keynesian stimulus case, but the higher rate “crowds out” private <span class="math inline">\(I\)</span> → ~30–60¢ per $ of spending (Blanchard &amp; Perotti 2002)</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="factors-that-shift-the-is-curve" class="slide level2">
+<h2>Factors that shift the IS curve</h2>
+<p>The IS curve shifts <strong>up and to the right</strong> with an increase in:</p>
+<div class="shifters">
+<div class="sh fragment pop" style="--k:var(--is)">
+<p><span class="ic">↗</span></p>
+<p><span class="tx">expected <strong>future output</strong></span></p>
+</div>
+<div class="sh fragment pop" style="--k:var(--is)">
+<p><span class="ic">↗</span></p>
+<p><span class="tx"><strong>wealth</strong></span></p>
+</div>
+<div class="sh fragment pop" style="--k:var(--is)">
+<p><span class="ic">↗</span></p>
+<p><span class="tx">a temporary rise in <strong>government purchases</strong></span></p>
+</div>
+<div class="sh fragment pop" style="--k:var(--iv)">
+<p><span class="ic">↗</span></p>
+<p><span class="tx">the expected <strong>future MPK</strong></span></p>
+</div>
+<div class="sh fragment pop" style="--k:var(--is)">
+<p><span class="ic">↗</span></p>
+<p><span class="tx">a <strong>cut in taxes</strong> <span class="small">only if Ricardian equivalence fails</span></span></p>
+</div>
+<div class="sh fragment pop" style="--k:var(--iv)">
+<p><span class="ic">↗</span></p>
+<p><span class="tx">a <strong>fall in the effective tax rate on capital</strong></span></p>
+</div>
+</div>
+<p><span class="note-strip">Red = lowers desired saving · orange = raises desired investment</span></p>
+<aside class="notes">
+<ul>
+<li><strong>1–2.</strong> these cut desired national saving → feel richer → save less (permanent-income/life-cycle: Friedman 1957, Modigliani 1954); 2000s housing boom → ↑wealth → IS right; crash reversed</li>
+<li><strong>5.</strong> only if Ricardian equivalence <strong>fails</strong>: households fully anticipating future taxes → tax cut doesn’t shift IS; evidence ~30–40% offset only (Seater 1993) → most households credit-constrained/myopic</li>
+<li><strong>Pointer — reading an IS shift (hold <span class="math inline">\(r\)</span> fixed, watch <span class="math inline">\(Y\)</span>):</strong>
+<ul>
+<li>shifts come from <strong>exogenous</strong> factors — <span class="math inline">\(G\)</span>, <span class="math inline">\(T\)</span>, autonomous <span class="math inline">\(C\)</span> or <span class="math inline">\(I\)</span>; a change in <span class="math inline">\(r\)</span> or <span class="math inline">\(Y\)</span> <em>alone</em> is a movement <em>along</em> IS</li>
+<li>natural <strong>horizontal</strong> reading: from <span class="math inline">\(Y=c_0+c_1(Y-T)+I_0-br+G\)</span>, <span class="math inline">\(\Delta Y=\Delta G/(1-c_1)\)</span> (the multiplier); vertical reading <span class="math inline">\(\Delta r=\Delta G/b\)</span> = the <span class="math inline">\(r\)</span>-rise needed to crowd out <span class="math inline">\(I\)</span> and offset <span class="math inline">\(G\)</span></li>
+<li>horizontal shift ≠ final equilibrium — with upward LM, <span class="math inline">\(r\)</span> also rises → <span class="math inline">\(I\)</span> falls → final <span class="math inline">\(\Delta Y\)</span> smaller. Final: <span class="math inline">\(G\!\uparrow\Rightarrow Y\!\uparrow, r\!\uparrow\)</span>; <span class="math inline">\(T\!\uparrow\Rightarrow Y\!\downarrow, r\!\downarrow\)</span>; if CB fixes <span class="math inline">\(r\)</span>, LM flat → shift moves only along</li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="check-yourself-lecture-1" class="slide level2">
+<h2>Check yourself · Lecture 1</h2>
+<div class="qz">
+<div class="qcard">
+<p><span class="qn">1</span> A rise in the real interest rate <span class="math inline">\(r\)</span> moves the FE line…</p>
+<p><span class="opt">(a) left</span> <span class="opt">(b) right</span> <span class="opt ok">(c) not at all</span></p>
+<p><span class="fragment why">✓ (c): FE depends on labor, capital and productivity, not on <span class="math inline">\(r\)</span>.</span></p>
+</div>
+<div class="qcard">
+<p><span class="qn">2</span> A rise in output <span class="math inline">\(Y\)</span> on its own causes…</p>
+<p><span class="opt">(a) a shift of IS</span> <span class="opt ok">(b) a movement along IS</span></p>
+<p><span class="fragment why">✓ (b): IS already shows the <span class="math inline">\(r\)</span> that clears goods at every <span class="math inline">\(Y\)</span>.</span></p>
+</div>
+<div class="qcard">
+<p><span class="qn">3</span> A temporary rise in <span class="math inline">\(G\)</span> shifts IS…</p>
+<p><span class="opt ok">(a) up and right</span> <span class="opt">(b) down and left</span> <span class="opt">(c) not at all</span></p>
+<p><span class="fragment why">✓ (a): less national saving, so <span class="math inline">\(r\)</span> must rise at every <span class="math inline">\(Y\)</span>.</span></p>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li>Use as a 3-minute exit ticket; click once per question to reveal the answer</li>
+<li>Q2 is the along-vs-shift distinction students most often blur</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<!-- ═══════════════════ LECTURE 2 — §9-3 LM ═══════════════════ -->
+</section>
+<section id="section-4" class="slide level2" data-transition="zoom">
+<h2></h2>
+<div class="divider" data-fx="divider" data-num="9·3" data-name="The LM Curve" data-sub="Equilibrium in the asset market" data-glyph="lm" data-label="§9-3 · LM curve" data-lec="L2" data-a1="#38D3F2" data-a2="#B98CFF" data-total="8" data-idx="3"></div>
+</section>
+<section id="why-do-bond-prices-fall-when-interest-rates-rise" class="slide level2">
+<h2>Why do bond prices fall when interest rates rise?</h2>
+<div class="fx fig-full" style="width:52%" data-fx="bond" data-sync="" data-at="1,2,3"></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment">The price of a <strong>nonmonetary asset</strong> is <strong>inversely</strong> related to its yield</li>
+<li class="fragment">A bond pays <strong>$10,000</strong> in one year · price <strong>$9,615</strong> ⇒ yield <strong>4%</strong></li>
+<li class="fragment">If the price falls to <strong>$9,524</strong> ⇒ yield rises to <strong>5%</strong></li>
+<li class="fragment">Fixed future payment ⇒ only <strong>today’s price</strong> can adjust</li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> bond = IOU: pay today → more later; yield = reward for lending → price &amp; yield move opposite</li>
+<li><strong>2.</strong> arithmetic not behavioral: fixed future payment → lower price = higher yield</li>
+<li><strong>3.</strong> new bond pays 5% → $9,615 today → ~$10,096 in 1 yr; old bond at $9,615 → only $10,000 → nobody buys → price falls until yield matches market</li>
+<li><strong>4.</strong> Fed raises rates → existing bondholders lose (prices fall to match yields) → “safe” bonds can still lose value</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="building-the-lm-curve" class="slide level2">
+<h2>Building the LM curve</h2>
+<div class="fx" data-fx="lm-derive">
+  <div class="fx-caps">
+    <p><span class="n">0</span>Left: the asset market in (M/P, r). Right: the (Y, r) plane we share with IS.</p>
+    <p><span class="n">1</span>Real money supply <strong>M/P</strong> is vertical; money demand <strong>L</strong> slopes down. At Y₁ they clear at r₁.</p>
+    <p><span class="n">2</span><strong>↑Y</strong> ⇒ more transactions ⇒ L shifts right ⇒ a <strong>higher</strong> r clears the market ⇒ <strong>LM slopes up</strong>.</p>
+    <p><span class="n">3</span>A change in Y moves the economy <em>along</em> LM (try the slider).</p>
+    <p><span class="n">4</span>A <strong>shift</strong> needs M/P or money demand to move: ↑ real money ⇒ LM <strong>down-right</strong>.</p>
+  </div>
+</div>
+<aside class="notes">
+<ul>
+<li>Left panel: <span class="math inline">\(M/P\)</span> vertical (bank fixes <span class="math inline">\(M/P\)</span>); <span class="math inline">\(L\)</span> slopes down; higher <span class="math inline">\(Y\)</span> → <span class="math inline">\(L\)</span> right; interest rate = “price” clearing market</li>
+<li>Right panel: higher <span class="math inline">\(Y\)</span> → higher clearing rate → LM slopes up; liquidity trap → LM flat (Japan 1990s)</li>
+<li>Each 1% ↑GDP → clearing rate ↑~0.1–0.2 pt via the money-demand channel alone</li>
+<li><strong>Along vs shifting:</strong> change in <span class="math inline">\(Y\)</span> moves the <em>money-demand</em> curve = movement <em>along</em> LM; a <em>shift</em> needs <span class="math inline">\(M\)</span>/demand to move for a reason ≠ <span class="math inline">\(Y\)</span></li>
+<li><strong>Money-demand shifters:</strong> ↑wealth, ↑risk of other assets, ↓liquidity of alternatives, ↓payment efficiency, ↑interest on money → all ↑<span class="math inline">\(L\)</span> → LM up-left; ↑<span class="math inline">\(\pi^e\)</span> → ↓<span class="math inline">\(L\)</span> → LM down-right</li>
+<li><strong>Money-supply shifters:</strong> ↑nominal <span class="math inline">\(M\)</span> or ↓<span class="math inline">\(P\)</span> → ↑real <span class="math inline">\(M/P\)</span> → LM down-right</li>
+<li><strong>Why plot <span class="math inline">\(r\)</span> not <span class="math inline">\(i\)</span>?</strong> <span class="math inline">\(L\)</span> truly depends on <span class="math inline">\(i\)</span> (opportunity cost of cash), but IS depends on real <span class="math inline">\(r\)</span> → use Fisher <span class="math inline">\(i=r+\pi^e\)</span> with <span class="math inline">\(\pi^e\)</span> fixed → <span class="math inline">\(L(Y,r+\pi^e)\)</span> → LM in the same <span class="math inline">\((Y,r)\)</span> plane as IS; <span class="math inline">\(i\)</span> read off at the end</li>
+<li>When <span class="math inline">\(\pi^e\)</span> <em>changes</em>, <span class="math inline">\(i\)</span> and <span class="math inline">\(r\)</span> split → higher <span class="math inline">\(\pi^e\)</span> → ↓<span class="math inline">\(L\)</span> → <strong>shifts LM</strong></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="why-does-the-lm-curve-slope-upward" class="slide level2">
+<h2>Why does the LM curve slope upward?</h2>
+<ul>
+<li class="fragment">LM = the <span class="math inline">\((Y, r)\)</span> pairs that <strong>clear the asset market</strong></li>
+<li class="fragment">Equilibrium needs real <strong>money supply = real money demand</strong></li>
+<li class="fragment">Higher output ⇒ more money demanded ⇒ higher <span class="math inline">\(r\)</span> needed to clear</li>
+<li class="fragment">So the LM curve <strong>slopes upward</strong></li>
+</ul>
+<div class="chain">
+<p><span class="lk k-lm"><span class="math inline">\(Y\uparrow\)</span></span> <span class="ar">→</span> <span class="lk"><span class="math inline">\(L\uparrow\)</span></span> <span class="ar">→</span> <span class="lk">sell bonds</span> <span class="ar">→</span> <span class="lk">bond prices ↓</span> <span class="ar">→</span> <span class="lk k-fe"><span class="math inline">\(r\uparrow\)</span></span> <span class="ar">→</span> <span class="lk k-lm">until <span class="math inline">\(L = M/P\)</span></span></p>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>2.</strong> <span class="math inline">\(M/P\)</span> fixed → public can’t raise money held; individual attempts only sell nonmonetary assets → prices down → <span class="math inline">\(r\)</span> up until <span class="math inline">\(L\)</span> falls to the fixed supply</li>
+<li><strong>3.</strong> = portfolio-balance mechanism</li>
+<li><strong>4.</strong> up-slope must oppose IS down-slope → delivers a unique equilibrium intersection</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="what-makes-the-lm-curve-shift" class="slide level2">
+<h2>What makes the LM curve shift?</h2>
+<ul>
+<li class="fragment">Any change that <strong>reduces real money supply relative to demand</strong> shifts LM <strong>up</strong>
+<ul>
+<li class="fragment">at given output, equilibrium <span class="math inline">\(r\)</span> rises ⇒ LM shifts up</li>
+</ul></li>
+<li class="fragment">A change that <strong>raises real supply relative to demand</strong> shifts LM <strong>down and right</strong></li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> <span class="math inline">\(M/P\)</span> changes when nominal <span class="math inline">\(M\)</span> or <span class="math inline">\(P\)</span> moves; hyperinflation → <span class="math inline">\(P\)</span> explodes → LM up continuously (Weimar 1923); <span class="math inline">\(M\)</span> &amp; <span class="math inline">\(P\)</span> both +10% → <span class="math inline">\(M/P\)</span> unchanged → LM still</li>
+<li><strong>2.</strong> mnemonic: more money → LM down; QE1 created $1.75 trillion reserves = massive downward LM shift</li>
+<li><strong>Pointer — reading an LM shift (hold <span class="math inline">\(Y\)</span> fixed, watch <span class="math inline">\(r\)</span>):</strong> from <span class="math inline">\(M/P=kY-hr\)</span>, <span class="math inline">\(\Delta r=-\Delta(M/P)/h\)</span>; horizontal reading <span class="math inline">\(\Delta Y=\Delta(M/P)/k\)</span> is correct arithmetic but can’t say <em>why</em> <span class="math inline">\(Y\)</span> rises — that needs the goods market
+<ul>
+<li>full IS–LM: <span class="math inline">\(M\!\uparrow\Rightarrow Y\!\uparrow, r\!\downarrow\)</span>; <span class="math inline">\(P\!\uparrow\Rightarrow Y\!\downarrow, r\!\uparrow\)</span>; money demand <span class="math inline">\(\uparrow\Rightarrow Y\!\downarrow, r\!\uparrow\)</span></li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="quick-guide-four-key-lm-shifters" class="slide level2">
+<h2>Quick guide: four key LM shifters</h2>
+<div class="shifters four">
+<div class="sh fragment pop" style="--k:var(--lm)">
+<p><span class="ic">↘</span></p>
+<p><span class="tx"><strong>↑ nominal money supply</strong> ⇒ LM <strong>down-right</strong> <span class="small">real supply rises</span></span></p>
+</div>
+<div class="sh fragment pop" style="--k:var(--is)">
+<p><span class="ic">↖</span></p>
+<p><span class="tx"><strong>↑ price level</strong> ⇒ LM <strong>up-left</strong> <span class="small">real supply falls</span></span></p>
+</div>
+<div class="sh fragment pop" style="--k:var(--lm)">
+<p><span class="ic">↘</span></p>
+<p><span class="tx"><strong>↑ expected inflation</strong> ⇒ LM <strong>down-right</strong> <span class="small">money demand falls</span></span></p>
+</div>
+<div class="sh fragment pop" style="--k:var(--is)">
+<p><span class="ic">↖</span></p>
+<p><span class="tx"><strong>↑ nominal interest rate on money</strong> ⇒ LM <strong>up-left</strong> <span class="small">money demand rises</span></span></p>
+</div>
+</div>
+<div class="fragment rise note-strip">
+<p>Other factors that raise real <strong>money demand</strong> (all shift LM <strong>up-left</strong>): <strong>↑</strong> wealth, <strong>↑</strong> risk of other assets, <strong>↓</strong> liquidity of alternatives, <strong>↓</strong> payment efficiency</p>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> bank adds money; <span class="math inline">\(P\)</span> stuck short run → real <span class="math inline">\(M/P\)</span> ↑ → people hold more than wanted at old rate → buy bonds → rate down → LM down-right</li>
+<li><strong>2.</strong> mirror image; higher <span class="math inline">\(P\)</span> → real <span class="math inline">\(M/P\)</span> ↓ → money scarcer → LM up-left</li>
+<li><strong>3.</strong> expect price rises → holding cash = guaranteed purchasing-power loss → want less money → LM down-right; 1970s <span class="math inline">\(\pi^e\)</span> ~10% → <span class="math inline">\(L\)</span> collapsed → velocity soared</li>
+<li><strong>4.</strong> money pays more → <span class="math inline">\(L\)</span> ↑ → LM up-left; online banks 4–5% on checking, Fed pays interest on reserves → blurs the textbook money/bonds line</li>
+<li><strong>5.</strong> payment tech: mobile payments → ↑efficiency → ↓<span class="math inline">\(L\)</span> → LM down; China, Sweden near-cashless, Kenya M-PESA</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="real-money-supply-shifts-lm-down-and-to-the-right" class="slide level2">
+<h2>↑ real money supply shifts LM down and to the right</h2>
+<div class="fx" data-fx="lm-shift" data-mode="ms">
+  <div class="fx-caps">
+    <p><span class="n">0</span>Start: M/P = 1,200 clears the money market at Ȳ.</p>
+    <p><span class="n">1</span>↑ M/P (higher M or lower P) ⇒ lower clearing r at every Y ⇒ <strong>LM shifts down-right</strong>.</p>
+    <p><span class="n">2</span>Read it two ways: higher Y at the same r, or the same Y at a lower r. This is <strong>expansionary monetary policy</strong> in one picture.</p>
+  </div>
+</div>
+<aside class="notes">
+<ul>
+<li>↑<span class="math inline">\(M/P\)</span> → ↓equilibrium rate each <span class="math inline">\(Y\)</span> → money-supply line right + LM down-right</li>
+<li>Each 1% ↑<span class="math inline">\(M/P\)</span> → rates ↓~0.05–0.1 pt (Lucas 2000) → weakened by financial innovation</li>
+<li>= expansionary monetary policy in one picture → the move central banks make to stimulate</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="when-money-supply-and-prices-move-at-different-speeds" class="slide level2">
+<h2>When money supply and prices move at different speeds</h2>
+<ul>
+<li class="fragment">A <strong>drop</strong> in real money supply shifts LM <strong>up and to the left</strong></li>
+<li class="fragment">Real <span class="math inline">\(M/P\)</span> changes when nominal <span class="math inline">\(M\)</span> grows at a <strong>different rate</strong> than the price level</li>
+</ul>
+<div class="fx" data-fx="race" style="width:56%;margin:0 auto"></div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> contractionary monetary policy = Volcker early 1980s; Oct 1979 → rates soared → 1981–82 recession, unemployment 10.8% → inflation ~14% → 3%</li>
+<li><strong>2.</strong> <span class="math inline">\(M\)</span> +3% but <span class="math inline">\(P\)</span> +5% → <span class="math inline">\(M/P\)</span> falls = stealth tightening; Turkey: money +30% vs inflation 60% → LM left despite printing
+<ul>
+<li>deflation → ↑<span class="math inline">\(M/P\)</span> even with no bank action (1929–33 prices −25%) → but didn’t help (liquidity trap + debt-deflation, Fisher 1933)</li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="real-money-demand-shifts-lm-up-and-to-the-left" class="slide level2">
+<h2>↑ real money demand shifts LM up and to the left</h2>
+<div class="fx" data-fx="lm-shift" data-mode="md">
+  <div class="fx-caps">
+    <p><span class="n">0</span>Start: money demand L clears against M/P at Ȳ.</p>
+    <p><span class="n">1</span>↑ L (a "dash for cash") ⇒ higher clearing r at every Y ⇒ <strong>LM shifts up-left</strong>.</p>
+    <p><span class="n">2</span>Contractionary with <strong>no central-bank action</strong>, which is why lenders of last resort exist.</p>
+  </div>
+</div>
+<aside class="notes">
+<ul>
+<li>↑<span class="math inline">\(L\)</span> → ↑equilibrium rate each <span class="math inline">\(Y\)</span> → LM up-left; ↓<span class="math inline">\(L\)</span> → LM down-right</li>
+<li>Money-demand shifts rarer than supply shifts but crucial in crises: 2008 “flight to quality” → LM left = contractionary with no bank action → Fed offset with massive liquidity</li>
+<li>Lender of last resort (Bagehot 1873): meet the private money-demand surge with extra supply; March 2020 “dash for cash” = same, met faster</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="check-yourself-lecture-2" class="slide level2">
+<h2>Check yourself · Lecture 2</h2>
+<div class="qz">
+<div class="qcard">
+<p><span class="qn">1</span> A bond pays $10,000 in one year and costs $9,524 today. Its yield is about…</p>
+<p><span class="opt">(a) 4%</span> <span class="opt ok">(b) 5%</span> <span class="opt">(c) 9.5%</span></p>
+<p><span class="fragment why">✓ (b): 10,000 / 9,524 − 1 ≈ 5%.</span></p>
+</div>
+<div class="qcard">
+<p><span class="qn">2</span> With <span class="math inline">\(P\)</span> fixed, a rise in nominal money supply shifts LM…</p>
+<p><span class="opt">(a) up and left</span> <span class="opt ok">(b) down and right</span></p>
+<p><span class="fragment why">✓ (b): more real money, so a lower <span class="math inline">\(r\)</span> clears the asset market at every <span class="math inline">\(Y\)</span>.</span></p>
+</div>
+<div class="qcard">
+<p><span class="qn">3</span> A “dash for cash” (higher money demand) shifts LM…</p>
+<p><span class="opt ok">(a) up and left</span> <span class="opt">(b) down and right</span></p>
+<p><span class="fragment why">✓ (a): a higher <span class="math inline">\(r\)</span> is needed to make people hold the fixed money supply.</span></p>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li>Q1 checks the inverse price–yield link; Q2/Q3 check the two sides of LM shifts</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<!-- ═══════════════════ LECTURE 3 — §9-4 + §9-5 ═══════════════════ -->
+</section>
+<section id="section-5" class="slide level2" data-transition="zoom">
+<h2></h2>
+<div class="divider" data-fx="divider" data-num="9·4" data-name="General Equilibrium" data-sub="FE, IS and LM meet at one point" data-glyph="ge" data-label="§9-4 · General equilibrium" data-lec="L3" data-a1="#FFFFFF" data-a2="#38D3F2" data-total="8" data-idx="4"></div>
+</section>
+<section id="where-all-three-markets-meet-general-equilibrium" class="slide level2">
+<h2>Where all three markets meet: general equilibrium</h2>
+<ul>
+<li class="fragment"><strong>General equilibrium</strong> = all markets clear <strong>simultaneously</strong></li>
+<li class="fragment">Occurs where <strong>FE, IS, and LM</strong> curves intersect</li>
+<li class="fragment">From this single point, every other variable follows</li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> 3 at once: full <span class="math inline">\(N\)</span> (FE) + saving=<span class="math inline">\(I\)</span> (IS) + <span class="math inline">\(M\)</span>=<span class="math inline">\(L\)</span> (LM); Walras 1874, Arrow–Debreu existence proof 1954 (both Nobels)</li>
+<li><strong>2.</strong> = economy’s natural resting point, no excess S/D (ball settling in bowl); open question = how fast it gets there</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-key-diagram-all-markets-in-balance" class="slide level2">
+<h2>The key diagram: all markets in balance</h2>
+<div class="fx" data-fx="geq">
+  <div class="fx-caps">
+    <p><span class="n">0</span>The (Y, r) plane, with real numbers from our economy.</p>
+    <p><span class="n">1</span><strong class="c-fe">FE</strong>: the labor market clears at Ȳ = 2,500.</p>
+    <p><span class="n">2</span><strong class="c-is">IS</strong>: the goods market clears along r = 2.05 − 0.0008Y.</p>
+    <p><span class="n">3</span><strong class="c-lm">LM</strong>: the asset market clears (at P = 111).</p>
+    <p><span class="n">4</span>All three meet at <strong>E</strong> ⇒ Y and r pinned ⇒ N, C, I, i follow.</p>
+  </div>
+</div>
+<aside class="notes">
+<ul>
+<li>Master diagram: FE, IS, LM intersect at <span class="math inline">\(E\)</span> → pins equilibrium <span class="math inline">\(Y\)</span> + <span class="math inline">\(r\)</span></li>
+<li>From <span class="math inline">\(E\)</span> all else follows → <span class="math inline">\(N\)</span> (production function), <span class="math inline">\(C\)</span> (<span class="math inline">\(C\)</span> function), etc.; complete system: 6 equations, 6 unknowns</li>
+<li>Students should draw from memory (every central-bank economist can); “Fiscal expansion at full <span class="math inline">\(N\)</span>” = classic exam question this answers</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="applying-the-is-lm-framework-the-temporary-supply-shock" class="slide level2">
+<h2>Applying the IS-LM framework: The Temporary Supply Shock</h2>
+<ul>
+<li class="fragment">The productivity parameter <span class="math inline">\(A\)</span> falls <strong>temporarily</strong></li>
+<li class="fragment">Lower <span class="math inline">\(A\)</span> ⇒ lower marginal product of labor ⇒ lower <strong>labor demand</strong></li>
+<li class="fragment">Lower employment <strong>and</strong> lower productivity ⇒ FE shifts <strong>left</strong></li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> natural disaster / oil spike / pandemic (2011 Japan tsunami, 2021 Texas freeze, Suez blockage) → temporarily cut productivity</li>
+<li><strong>2.</strong> MPN falls → firms hire fewer at any wage → labor demand left → FE line left</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="supply-shock-self-correction-via-price-adjustment" class="slide level2">
+<h2>Supply Shock, Self-Correction via Price Adjustment</h2>
+<ul>
+<li class="fragment">A temporary supply shock leaves <strong>IS</strong> and <strong>LM</strong> unchanged</li>
+<li class="fragment">FE, IS, and LM no longer meet ⇒ the <strong>price level adjusts</strong></li>
+<li class="fragment"><span class="math inline">\(P\)</span> <strong>rises</strong> ⇒ real money <span class="math inline">\(M/P\)</span> falls ⇒ LM shifts <strong>up and left</strong> to restore equilibrium</li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> only FE moves → disequilibrium; restored by market forces not government = self-correcting mechanism</li>
+<li><strong>2.</strong> lower supply + unchanged demand → higher prices; OPEC 1973 oil $3→$12 → <span class="math inline">\(P\)</span> +11%; 2022 energy spike same worldwide</li>
+<li><strong>3.</strong> rising <span class="math inline">\(P\)</span> → LM left until it meets the new FE+IS = stagflation mechanism (↓<span class="math inline">\(Y\)</span> + ↑prices) → broke the Phillips curve in the 1970s</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="predict-first-a-temporary-supply-shock" class="slide level2">
+<h2>Predict first: a temporary supply shock</h2>
+<p><span class="lead">Productivity <span class="math inline">\(A\)</span> falls <strong>temporarily</strong>. Once prices have adjusted, what happens to…</span></p>
+<div class="ptiles">
+<div class="pt">
+<p><span class="nm">Output <span class="math inline">\(Y\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw dn fragment" data-fragment-index="1">↓</span></p>
+</div>
+</div>
+<div class="pt">
+<p><span class="nm">Real interest rate <span class="math inline">\(r\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw up fragment" data-fragment-index="1">↑</span></p>
+</div>
+</div>
+<div class="pt">
+<p><span class="nm">Price level <span class="math inline">\(P\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw up fragment" data-fragment-index="1">↑</span></p>
+</div>
+</div>
+</div>
+<p><span class="commit">Commit to an answer before the click.</span></p>
+<div class="fragment note-strip" data-fragment-index="1">
+<p>FE shifts left; with demand unchanged, <span class="math inline">\(P\)</span> rises and LM shifts up-left until all three curves meet at a lower <span class="math inline">\(Y\)</span> and a higher <span class="math inline">\(r\)</span>.</p>
+</div>
+<aside class="notes">
+<ul>
+<li>Give students 30 seconds; ask for a show of hands on each variable before revealing</li>
+<li>Common error: thinking <span class="math inline">\(r\)</span> falls because output falls → remind them IS is unchanged, so moving up IS to lower <span class="math inline">\(Y\)</span> means higher <span class="math inline">\(r\)</span></li>
+<li>Next slide animates exactly this answer</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-temporary-supply-shock-is-lm-framework-graphical" class="slide level2">
+<h2>The Temporary Supply Shock (IS-LM framework): Graphical</h2>
+<div class="fx fig-full" style="width:56%" data-fx="shock" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment"><strong>The shock</strong>: <span class="math inline">\(A\)</span> falls ⇒ ↓MPN ⇒ ↓labor demand ⇒ FE shifts <strong>left</strong> to FE₂. IS and LM have not moved.</li>
+<li class="fragment"><strong>Self-correction</strong>: demand exceeds the lower supply ⇒ <span class="math inline">\(P\)</span> <strong>rises</strong> (111 → 120) ⇒ ↓<span class="math inline">\(M/P\)</span> ⇒ LM shifts <strong>up-left</strong> until all three meet at <span class="math inline">\(E_2\)</span></li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>Step 1 — baseline:</strong> full employment <span class="math inline">\(E_{1}\)</span> = FE₁ ∩ IS ∩ LM₁, rate <span class="math inline">\(r_{1}\)</span>, output <span class="math inline">\(\bar{Y}_{1}\)</span></li>
+<li><strong>Step 2 — the shock hits potential:</strong> <span class="math inline">\(A\)</span> falls → ↓MPN → ↓labor demand → ↓employment → FE left to FE₂; IS and LM unchanged → three curves no longer meet; the gold dot marks where they must meet again</li>
+<li><strong>Step 3 — self-correction via prices:</strong> <span class="math inline">\(P\)</span> rises → ↓<span class="math inline">\(M/P\)</span> → LM up-left to LM₂ → new equilibrium <span class="math inline">\(E_{2}\)</span> (in our economy: <span class="math inline">\(Y\)</span> 2500→2400, <span class="math inline">\(r\)</span> 5%→13%, <span class="math inline">\(P\)</span> 111→120)
+<ul>
+<li>read-off at <span class="math inline">\(E_{2}\)</span>: <span class="math inline">\(Y\)</span>, <span class="math inline">\(N\)</span>, real wage <span class="math inline">\(w\)</span> all <strong>fall</strong>; <span class="math inline">\(r\)</span> and <span class="math inline">\(P\)</span> <strong>rise</strong>; lower <span class="math inline">\(Y\)</span> + higher <span class="math inline">\(r\)</span> → <span class="math inline">\(C\)</span> and <span class="math inline">\(I\)</span> both fall</li>
+<li>inflation is a <strong>one-time burst</strong> as <span class="math inline">\(P\)</span> steps to its new higher level</li>
+<li>“everything bad at once”: unlike a demand shock (<span class="math inline">\(Y\)</span> and <span class="math inline">\(P\)</span> move together), a supply shock pushes output down and prices up = <strong>stagflation</strong> → tighten and you deepen the recession; ease and you feed inflation</li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="summary-effects-of-the-supply-shock" class="slide level2">
+<h2>Summary: effects of the supply shock</h2>
+<div class="score">
+<div class="tile fragment pop">
+<p><span class="arw dn">↓</span></p>
+<p><span class="nm">Real wage, employment, output</span></p>
+<p><span class="sb">⇒ <strong>down</strong></span></p>
+</div>
+<div class="tile fragment pop">
+<p><span class="arw up">↑</span></p>
+<p><span class="nm">Real interest rate, price level</span></p>
+<p><span class="sb">⇒ <strong>up</strong></span></p>
+</div>
+<div class="tile fragment pop">
+<p><span class="arw dn">↓</span></p>
+<p><span class="nm">Consumption, investment</span></p>
+<p><span class="sb">⇒ <strong>down</strong></span></p>
+</div>
+<div class="tile fragment pop">
+<p><span class="arw fl">⤴</span></p>
+<p><span class="nm">Inflation</span></p>
+<p><span class="sb">a <strong>temporary</strong> burst, not permanent</span></p>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>3.</strong> higher <span class="math inline">\(r\)</span> crowds out <span class="math inline">\(C,I\)</span> → can’t consume what’s no longer produced (budget constraint binds); 1970s <span class="math inline">\(I\)</span> share 18%→14%, decade to recover</li>
+<li><strong>4.</strong> supply shock moves real + nominal vars together in the “bad” direction (unlike a demand shock) → what makes it distinctive</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="section-6" class="slide level2" data-transition="zoom">
+<h2></h2>
+<div class="divider" data-fx="divider" data-num="9·5" data-name="Price Adjustment" data-sub="Monetary neutrality and the great debate" data-glyph="price" data-label="§9-5 · Price adjustment" data-lec="L3" data-a1="#B98CFF" data-a2="#FFC24B" data-total="8" data-idx="5"></div>
+</section>
+<section id="the-effects-of-a-monetary-expansion" class="slide level2">
+<h2>The effects of a monetary expansion</h2>
+<ul>
+<li class="fragment"><strong>↑ <span class="math inline">\(M\)</span></strong> shifts the <strong>LM curve down and to the right</strong> — financial markets react fast, the <strong>FE line is slow</strong></li>
+<li class="fragment"><strong>Hot potato:</strong> people dump excess balances into assets ⇒ asset prices rise ⇒ the <strong>real interest rate falls</strong></li>
+<li class="fragment">Lower <span class="math inline">\(r\)</span> ⇒ <strong><span class="math inline">\(C\)</span> and <span class="math inline">\(I\)</span> rise</strong> ⇒ output rises <strong>temporarily above potential</strong></li>
+<li class="fragment">Short-run equilibrium at the <strong>IS–LM</strong> intersection (labor market <strong>temporarily</strong> out of equilibrium)</li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> classic experiment = Friedman “helicopter drop” / Fed crediting reserves; financial markets adjust in milliseconds, wages annually at best → that lag = why money is non-neutral short run; median price changes only ~every 4 months (Nakamura–Steinsson 2008)</li>
+<li><strong>2.</strong> at the current rate people hold <strong>more money than they want</strong> → each offloads it by buying bonds, but spending money doesn’t make it disappear — it passes to the seller → the economy can’t collectively get rid of it → buying bids bond prices up, rates down until people are willing to hold the extra money; overdone → asset bubbles</li>
+<li><strong>3.</strong> Keynesian chain: <span class="math inline">\(M\)</span>↑ → <span class="math inline">\(r\)</span>↓ → <span class="math inline">\(C,I\)</span>↑ → <span class="math inline">\(Y\)</span>↑; each link can break (liquidity trap; <span class="math inline">\(I\)</span> pessimism) → Japan “pushing on a string” 1990s</li>
+<li><strong>4.</strong> the FE line is slow because wage renegotiation takes time</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-hot-potato" class="slide level2">
+<h2>The hot potato</h2>
+<div class="fx" data-fx="potato"></div>
+<aside class="notes">
+<ul>
+<li>Let it run: 24 new coins land; each holder with more than they want buys a bond, but the coin just lands with someone else</li>
+<li>Bond purchases bid bond prices up and the rate down; as <span class="math inline">\(r\)</span> falls, people <em>want</em> to hold more money, so the passing slows and stops</li>
+<li>That lower <span class="math inline">\(r\)</span> is what then raises <span class="math inline">\(C\)</span> and <span class="math inline">\(I\)</span> — next slide</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-adjustment-of-the-price-level-monetary-expansion" class="slide level2">
+<h2>The adjustment of the price level (monetary expansion)</h2>
+<ul>
+<li class="fragment">Demand now <strong>exceeds</strong> full-employment supply ⇒ firms <strong>raise prices</strong></li>
+<li class="fragment">Rising <span class="math inline">\(P\)</span> ⇒ <strong>↓ real money <span class="math inline">\(M/P\)</span></strong> ⇒ LM shifts <strong>back up and to the left</strong></li>
+<li class="fragment"><span class="math inline">\(P\)</span> rises until <strong>LM meets FE and IS</strong> again ⇒ back to potential, only <span class="math inline">\(P\)</span> <strong>permanently higher</strong></li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> self-correcting: excess demand → inflation → reverses the initial LM shift (compressed spring returning)</li>
+<li><strong>2.</strong> mathematical certainty if prices flexible; downward rigidity → asymmetric (prices rise easily, fall slowly)</li>
+<li><strong>3.</strong> speed = central debate: Classicals say months, Keynesians say years; this is long-run neutrality</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="predict-first-the-central-bank-prints-money" class="slide level2">
+<h2>Predict first: the central bank prints money</h2>
+<p><span class="lead">Nominal <span class="math inline">\(M\)</span> rises. What happens in the <strong>short run</strong> (prices sticky) and in the <strong>long run</strong> (prices adjust)?</span></p>
+<p><span class="prow">Short run</span></p>
+<div class="ptiles">
+<div class="pt">
+<p><span class="nm">Output <span class="math inline">\(Y\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw up fragment" data-fragment-index="1">↑</span></p>
+</div>
+</div>
+<div class="pt">
+<p><span class="nm">Real interest rate <span class="math inline">\(r\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw dn fragment" data-fragment-index="1">↓</span></p>
+</div>
+</div>
+<div class="pt">
+<p><span class="nm">Price level <span class="math inline">\(P\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw fl fragment" data-fragment-index="1">—</span></p>
+</div>
+</div>
+</div>
+<p><span class="prow">Long run</span></p>
+<div class="ptiles">
+<div class="pt">
+<p><span class="nm">Output <span class="math inline">\(Y\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw fl fragment" data-fragment-index="1">back to <span class="math inline">\(\bar Y\)</span></span></p>
+</div>
+</div>
+<div class="pt">
+<p><span class="nm">Real interest rate <span class="math inline">\(r\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw fl fragment" data-fragment-index="1">back</span></p>
+</div>
+</div>
+<div class="pt">
+<p><span class="nm">Price level <span class="math inline">\(P\)</span></span></p>
+<div class="stack">
+<p><span class="q fragment fade-out" data-fragment-index="1">?</span> <span class="arw up fragment" data-fragment-index="1">↑ same %</span></p>
+</div>
+</div>
+</div>
+<p><span class="commit">Commit to an answer before the click.</span></p>
+<div class="fragment note-strip" data-fragment-index="1">
+<p>Short run: LM shifts down-right, <span class="math inline">\(r\)</span> falls, <span class="math inline">\(Y\)</span> rises. Long run: <span class="math inline">\(P\)</span> rises in proportion to <span class="math inline">\(M\)</span>, LM shifts back, only nominal variables change.</p>
+</div>
+<aside class="notes">
+<ul>
+<li>The two-row version makes the short-run/long-run split explicit before the animation</li>
+<li>Students who get the long run right but the short run wrong are thinking classically; the reverse means they forget prices adjust</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="effects-of-a-monetary-expansion-graphical" class="slide level2">
+<h2>Effects of a monetary expansion: Graphical</h2>
+<div class="fx fig-full" style="width:56%" data-fx="monexp" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment"><strong>Short-run boom</strong>: ↑<span class="math inline">\(M\)</span> ⇒ hot potato ⇒ <span class="math inline">\(r\)</span> falls ⇒ <span class="math inline">\(C,I\)</span> rise ⇒ LM₁ → LM₂, short-run equilibrium at <strong>B</strong>, <span class="math inline">\(Y\)</span> <strong>above</strong> potential</li>
+<li class="fragment"><strong>Long-run adjustment</strong>: excess demand ⇒ <span class="math inline">\(P\)</span> rises ⇒ ↓<span class="math inline">\(M/P\)</span> ⇒ LM shifts back ⇒ return to <strong>E₁</strong>, only <span class="math inline">\(P\)</span> permanently higher (+6%)</li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>Step 1:</strong> start at full employment <span class="math inline">\(E_{1}\)</span> = FE ∩ IS ∩ <span class="math inline">\(LM_{1}\)</span></li>
+<li><strong>Step 2 — the sugar high:</strong> ↑<span class="math inline">\(M\)</span> → excess balances → buy bonds → rates down → <span class="math inline">\(C\)</span>, <span class="math inline">\(I\)</span> up → <span class="math inline">\(LM_{1}\to LM_{2}\)</span> → <span class="math inline">\(B\)</span>, <span class="math inline">\(Y\)</span> above potential (works only because markets move fast while FE is slow)</li>
+<li><strong>Step 3 — the hangover:</strong> demand exceeds full-employment supply → <span class="math inline">\(P\)</span> rises → ↓<span class="math inline">\(M/P\)</span> → <span class="math inline">\(LM_{2}\to LM_{3}=LM_1\)</span> → back at <span class="math inline">\(E_{1}\)</span>, same real position, only <span class="math inline">\(P\)</span> up
+<ul>
+<li>the dotted trail is the economy’s path: out along IS to <span class="math inline">\(B\)</span> and back</li>
+<li>“Inflation is always and everywhere a monetary phenomenon” (Friedman)</li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="friedmans-verdict" class="slide level2">
+<h2>Friedman’s verdict</h2>
+<figure class="quote-hero">
+  <img src="../assets-figures/ch9-portraits/friedman.jpg" alt="Milton Friedman">
+  <div>
+    <blockquote>“Inflation is always and everywhere a monetary phenomenon.”</blockquote>
+    <figcaption><b>Milton Friedman</b>, <i>Inflation: Causes and Consequences</i> (1963), lectures given in Bombay</figcaption>
+    <p class="qtake">In IS–LM terms: printing money moves output only until prices catch up. In the long run, more money means only higher prices.</p>
+    <div class="credit">Photo: Wikimedia Commons, public domain</div>
+  </div>
+</figure>
+<aside class="notes">
+<ul>
+<li>Friedman’s line sums up the neutrality result we just animated: <span class="math inline">\(M\)</span> up → short-run boom at <span class="math inline">\(B\)</span> → prices rise → back to <span class="math inline">\(E_1\)</span> with <span class="math inline">\(P\)</span> higher</li>
+<li>The 1963 book came from lectures Friedman gave in India (Council for Economic Education, Bombay) — a nice hook for this class</li>
+<li>Next slide states neutrality formally</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="monetary-neutrality-you-cant-print-prosperity" class="slide level2">
+<h2>Monetary neutrality: you can’t print prosperity</h2>
+<p><strong>A long-run result</strong> — it holds <em>only after prices fully adjust</em> (the <span class="math inline">\(B\!\to\!E_{1}\)</span> return). In the <strong>short run</strong> money is <em>non-neutral</em>: it did raise output at <span class="math inline">\(B\)</span>.</p>
+<div class="fx fig-full" style="width:80%" data-fx="neutral" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment">No change in <strong>employment, output, or the real interest rate</strong></li>
+<li class="fragment">The <strong>price level</strong> rises in the <strong>same proportion</strong> as the money supply</li>
+<li class="fragment">All <strong>real</strong> variables (including the real wage) are <strong>unchanged</strong></li>
+<li class="fragment">All <strong>nominal</strong> values rise proportionately with <span class="math inline">\(M\)</span></li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>Framing:</strong> these four statements are the <em>long-run</em> outcome; short run (the boom at <span class="math inline">\(B\)</span>) money is non-neutral</li>
+<li><strong>1.</strong> long run money moves only nominal vars, not real; Keynes: “in the long run we are all dead” → short run still matters for welfare</li>
+<li><strong>2.</strong> <span class="math inline">\(M\)</span> doubles → <span class="math inline">\(P\)</span> doubles → <span class="math inline">\(M/P\)</span> unchanged = quantity theory <span class="math inline">\(MV=PY\)</span>; cross-country correlation ~0.95 (McCandless–Weber 1995)</li>
+<li><strong>3.</strong> classical dichotomy: real economy set by technology, preferences, endowments → money = “veil”</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="why-do-all-countries-have-inflation" class="slide level2">
+<h2>Why do all countries have inflation?</h2>
+<div class="fx fig-full" style="width:56%" data-fx="trend" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment">Trend money growth and inflation</li>
+<li class="fragment">The same neutrality logic extends from a <strong>one-time</strong> rise in <span class="math inline">\(M\)</span> to <span class="math inline">\(M\)</span> <strong>growing steadily</strong> year after year</li>
+<li class="fragment">Steady money growth ⇒ steady <strong>inflation</strong> at the same rate; real <span class="math inline">\(M/P\)</span> stays <strong>unchanged</strong></li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> <span class="math inline">\(M\)</span> grows continuously (~5%/yr) → steady state <span class="math inline">\(P\)</span> grows at the same rate → why every country runs positive inflation; 2% target = compromise</li>
+<li><strong>2.</strong> one-off <em>jump</em> vs steady growth → inflation rate = money-growth rate = neutrality in growth-rate form</li>
+<li><strong>3.</strong> why not fixed money? economy +3% with fixed <span class="math inline">\(M\)</span> → prices −3% = deflation → ↑real debt burdens + hoarding</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="technical-note-levels-vs-growth-rates" class="slide level2">
+<h2>Technical note: levels vs growth rates</h2>
+<ul>
+<li class="fragment">We usually speak in <strong>relative</strong> terms</li>
+<li class="fragment">“An <strong>increase in the money supply</strong>” ⇒ an increase in its <strong>growth rate</strong> relative to trend</li>
+<li class="fragment">“The price level <strong>falls</strong>” ⇒ it falls <strong>relative to a trend</strong></li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>2.</strong> usually = higher growth rate not level; Fed normally adjusts 0.25–0.5 pt; QE = exception changing the level dramatically; trend 3% → 5% = expansionary shock</li>
+<li><strong>3.</strong> often = disinflation (4%→2%) not deflation; Japan had deflation, US only disinflation</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-great-debate-how-fast-do-markets-self-correct" class="slide level2">
+<h2>The great debate: how fast do markets self-correct?</h2>
+<div class="cols c21">
+<div>
+<ul>
+<li class="fragment"><strong>Classical vs Keynesian</strong> versions of IS–LM</li>
+</ul>
+<p>Two questions:</p>
+<ul>
+<li class="fragment">How <strong>rapidly</strong> reach general equilibrium?</li>
+<li class="fragment"><strong>Effects of monetary policy</strong>?</li>
+</ul>
+</div>
+<div>
+<figure class="quote-card">
+  <img src="../assets-figures/ch9-portraits/keynes-1929.jpg" alt="John Maynard Keynes">
+  <blockquote>“In the long run we are all dead.”</blockquote>
+  <figcaption><b>John Maynard Keynes</b>, <i>A Tract on Monetary Reform</i> (1923)</figcaption>
+  <div class="credit">Photo: Wikimedia Commons, public domain</div>
+</figure>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li>fundamental macro divide → drives policy; Greenspan leaned Classical, Bernanke Keynesian, Powell pragmatic</li>
+<li>Classical = “quickly” (months); Keynesian = “slowly” (years); financial crises 5–7 yrs (Reinhart–Rogoff 2009)</li>
+<li>your view → active stabilization vs laissez-faire = oldest argument in the field</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-classical-view-markets-clear-quickly" class="slide level2">
+<h2>The Classical view: markets clear quickly</h2>
+<ul>
+<li class="fragment">Classical economists see <strong>rapid</strong> price adjustment</li>
+<li class="fragment">So the economy returns <strong>quickly</strong> to full employment after a shock</li>
+<li class="fragment">If firms change <strong>prices</strong> rather than <strong>output</strong>, adjustment is almost <strong>immediate</strong></li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> Amazon reprices every few minutes, Uber surge-prices in real time, stock markets clear continuously → why not all markets?</li>
+<li><strong>2.</strong> perfectly flexible prices → no involuntary unemployment; any unemployment frictional/search</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="classical-vs-keynesian-on-monetary-neutrality" class="slide level2">
+<h2>Classical vs Keynesian on monetary neutrality</h2>
+<div class="small">
+<ul>
+<li class="fragment"><strong>Classical</strong>: a monetary expansion affects <strong>prices quickly</strong>, with at most a <strong>transitory</strong> real effect</li>
+<li class="fragment"><strong>Keynesian</strong>: a monetary expansion <strong>raises output and employment</strong> and <strong>lowers the real interest rate</strong></li>
+<li class="fragment">Both accept neutrality in the <strong>long run</strong> — Keynesians deny it in the <strong>short run</strong></li>
+</ul>
+</div>
+<div class="fx" data-fx="speed" style="width:84%;margin:-.2em auto 0"></div>
+<aside class="notes">
+<ul>
+<li>Simulator: the same +6% money shock, with <span class="math inline">\(P\)</span> adjusting at speed λ (<span class="math inline">\(\dot P/P = \lambda (Y-\bar Y)/\bar Y\)</span>). Run Keynesian, then Classical — the earlier run stays as a ghost for comparison</li>
+<li>evidence = intermediate: money shocks move <span class="math inline">\(Y\)</span> 6–18 months, even 2–3 yrs (Romer–Romer 2004)</li>
+<li>whole debate = how long “short” is; Friedman “long and variable lags”; Lucas critique</li>
+<li>modern synthesis = short-run Keynesian, long-run Classical → New Keynesian sticky prices in DSGE</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="check-yourself-lecture-3" class="slide level2">
+<h2>Check yourself · Lecture 3</h2>
+<div class="qz">
+<div class="qcard">
+<p><span class="qn">1</span> After a temporary adverse supply shock, once prices adjust…</p>
+<p><span class="opt ok">(a) Y↓ r↑ P↑</span> <span class="opt">(b) Y↓ r↓ P↓</span> <span class="opt">(c) Y unchanged, P↑</span></p>
+<p><span class="fragment why">✓ (a): FE shifts left, <span class="math inline">\(P\)</span> rises, LM shifts up-left.</span></p>
+</div>
+<div class="qcard">
+<p><span class="qn">2</span> In the long run, a monetary expansion changes…</p>
+<p><span class="opt">(a) Y and r</span> <span class="opt ok">(b) only P and other nominal variables</span> <span class="opt">(c) nothing</span></p>
+<p><span class="fragment why">✓ (b): monetary neutrality.</span></p>
+</div>
+<div class="qcard">
+<p><span class="qn">3</span> Classicals and Keynesians mainly disagree about…</p>
+<p><span class="opt">(a) long-run neutrality</span> <span class="opt ok">(b) how fast prices adjust</span> <span class="opt">(c) the slope of FE</span></p>
+<p><span class="fragment why">✓ (b): both accept long-run neutrality; the fight is over the speed of adjustment.</span></p>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li>Q3 is the big-picture question for the chapter; worth a minute of discussion</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="section-7" class="slide level2" data-transition="zoom">
+<h2></h2>
+<div class="divider" data-fx="divider" data-num="∑" data-name="Taking Stock" data-sub="Three conditions, one equilibrium, and a sandbox" data-glyph="stock" data-label="Taking stock" data-a1="#FFC24B" data-a2="#38D3F2" data-total="8" data-idx="6"></div>
+</section>
+<section id="putting-it-all-together-the-three-market-model" class="slide level2">
+<h2>Putting it all together: the three-market model</h2>
+<div class="eqgrid">
+<div class="eqcard" style="--k:var(--fe)">
+<p><span class="eqk">FE line · labor market</span></p>
+<p><span class="math inline">\(Y = \bar{Y}\)</span></p>
+<p><span class="small c-mut">vertical · set by the supply side</span></p>
+</div>
+<div class="eqcard" style="--k:var(--is)">
+<p><span class="eqk">IS curve · goods market</span></p>
+<p><span class="math inline">\(Y = C(Y-T) + I(r) + G\)</span></p>
+<p><span class="small c-mut">saving = investment</span></p>
+</div>
+<div class="eqcard" style="--k:var(--lm)">
+<p><span class="eqk">LM curve · asset market</span></p>
+<p><span class="math inline">\(\dfrac{M}{P} = L(Y, i)\)</span></p>
+<p><span class="small c-mut">real money supply = real money demand</span></p>
+</div>
+</div>
+<ul>
+<li class="fragment"><strong>General equilibrium</strong> = where all three hold at once
+<ul>
+<li class="fragment"><strong>Short run</strong>: <span class="math inline">\(P\)</span> sticky ⇒ IS–LM fix <span class="math inline">\(Y\)</span> and <span class="math inline">\(r\)</span> · output can sit <strong>below</strong> <span class="math inline">\(\bar{Y}\)</span></li>
+<li class="fragment"><strong>Long run</strong>: <span class="math inline">\(P\)</span> adjusts ⇒ economy returns to the <strong>FE line</strong>, <span class="math inline">\(Y = \bar{Y}\)</span></li>
+</ul></li>
+</ul>
+<aside class="notes">
+<ul>
+<li>whole chapter on one slide: 3 market-clearing conditions + the equilibrium where they meet</li>
+<li>short-run story = IS–LM at fixed <span class="math inline">\(P\)</span>; long-run story = return to FE line as prices adjust</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-islm-lab" class="slide level2 no-kicker">
+<h2>The IS–LM lab</h2>
+<div class="fx" data-fx="lab"></div>
+<aside class="notes">
+<ul>
+<li>Live sandbox of our economy. Suggested script:
+<ul>
+<li>“Fiscal stimulus” → IS right → boom → “Let prices adjust” → LM drifts up-left → back to Ȳ with higher <span class="math inline">\(r\)</span> (crowding out complete)</li>
+<li>“Print 10% more money” → boom → “Let prices adjust” → back to the exact start, <span class="math inline">\(P\)</span> +10% (neutrality)</li>
+<li>“Oil shock” → FE left → “Let prices adjust” → stagflation (<span class="math inline">\(Y\)</span>↓, <span class="math inline">\(P\)</span>↑, <span class="math inline">\(r\)</span>↑)</li>
+<li>“Dash for cash” / “Animal spirits crash” → slumps; ask: what policy restores Ȳ without waiting for prices?</li>
+</ul></li>
+<li>Ghost (dashed) curves always show where you were before the last move</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="section-8" class="slide level2 no-kicker">
+<h2></h2>
+<div class="qbig">
+<p>Questions?</p>
+</div>
+<!-- ═══════════════════ LECTURE 4 — §9-6 Worked exercise ═══════════════════ -->
+</section>
+<section id="section-9" class="slide level2" data-transition="zoom">
+<h2></h2>
+<div class="divider" data-fx="divider" data-num="9·6" data-name="Worked Exercise" data-sub="The whole chapter in one problem" data-glyph="calc" data-label="§9-6 · Worked exercise" data-lec="L4" data-a1="#FFC24B" data-a2="#4BE3A6" data-total="8" data-idx="7"></div>
+</section>
+<section id="consider-an-economy" class="slide level2" data-auto-animate="true">
+<h2 data-id="quarto-animate-title">Consider an economy</h2>
+<p>An economy is described by:</p>
+<p><span class="math display">\[
+\begin{aligned}
+C^{d} &amp;= 300 + 0.75(Y - T) - 300r &amp; I^{d} &amp;= 200 - 200r \\
+T &amp;= 100 + 0.2Y &amp; L &amp;= 0.5Y - 500i \\
+\bar{Y} &amp;= 2500;\ \ G = 600;\ \ M &amp;= 133{,}200 &amp; \pi^{e} &amp;= 0.05;\ \ P_{sr} = 120
+\end{aligned}
+\]</span></p>
+<ul>
+<li class="fragment">In the short run, the price level is <strong>fixed</strong> at <span class="math inline">\(P_{sr} = 120\)</span></li>
+<li class="fragment">Find short-run and long-run <span class="math inline">\(Y, P, r, C, I, i\)</span></li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> the whole chapter in one problem: short run <span class="math inline">\(P\)</span> <strong>stuck</strong> → demand sets <span class="math inline">\(Y\)</span>; long run <span class="math inline">\(P\)</span> <strong>flexes</strong> → <span class="math inline">\(Y\)</span> back to <span class="math inline">\(\bar{Y}\)</span></li>
+<li><strong>2.</strong> roadmap: <strong>Step 1</strong> IS (§9-2) → <strong>Step 2</strong> LM (§9-3) → <strong>Step 3</strong> intersect = short-run GE (§9-4) → <strong>Step 4</strong> impose <span class="math inline">\(Y=\bar{Y}\)</span>, back out <span class="math inline">\(P\)</span> (§9-5)</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="step-1-the-is-curve-goods-market" class="slide level2" data-auto-animate="true">
+<h2 data-id="quarto-animate-title">Step 1: the IS curve (goods market)</h2>
+<ul>
+<li class="fragment">Goods-market clearing <span class="math inline">\(Y = C^{d} + I^{d} + G\)</span>, with <span class="math inline">\(T = 100 + 0.2Y\)</span>:
+<ul>
+<li class="fragment"><span class="math inline">\(Y = 300 + 0.75Y - 75 - 0.15Y - 300r + 200 - 200r + 600\)</span></li>
+<li class="fragment"><span class="math inline">\(0.4Y = 1025 - 500r\)</span></li>
+</ul></li>
+<li class="fragment">Solve for <span class="math inline">\(r\)</span>: <span class="math display">\[\color{#FF5A6A}{r = 2.05 - 0.0008\,Y}\quad\text{(IS curve)}\]</span></li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> substitute <span class="math inline">\(T\)</span> into <span class="math inline">\(C\)</span> → impose <span class="math inline">\(Y=C^d+I^d+G\)</span> → collect <span class="math inline">\(Y\)</span> terms → <span class="math inline">\(0.4Y=1025-500r\)</span>; §9-2 made numeric</li>
+<li><strong>2.</strong> negative slope <span class="math inline">\(-0.0008\)</span> = higher <span class="math inline">\(r\)</span> cuts <span class="math inline">\(I\)</span> and interest-sensitive <span class="math inline">\(C\)</span>; alt → <span class="math inline">\(Y = 2562.5 - 1250r\)</span> (the horizontal reading)</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="step-2-the-lm-curve-asset-market" class="slide level2" data-auto-animate="true">
+<h2 data-id="quarto-animate-title">Step 2: the LM curve (asset market)</h2>
+<ul>
+<li class="fragment">Asset-market clearing <span class="math inline">\(M/P = L\)</span>, with <span class="math inline">\(i = r + \pi^{e}\)</span>:
+<ul>
+<li class="fragment"><span class="math inline">\(L = 0.5Y - 500(r + 0.05)\)</span> and <span class="math inline">\(M/P = 133{,}200/P\)</span></li>
+<li class="fragment"><span class="math inline">\(133{,}200/P = 0.5Y - 500(r + 0.05)\)</span></li>
+</ul></li>
+<li class="fragment">General LM: <span class="math inline">\(\ r = 0.001Y - 0.05 - 266.4/P\)</span></li>
+<li class="fragment">Short run, <span class="math inline">\(P = 120\)</span>: <span class="math display">\[\color{#38D3F2}{r = 0.001Y - 2.27}\quad\text{(short-run LM)}\]</span></li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> substitute Fisher <span class="math inline">\(i=r+\pi^{e}\)</span> so money demand is in the real rate <span class="math inline">\(r\)</span> (same axis as IS)</li>
+<li><strong>2.</strong> keep <span class="math inline">\(P\)</span> as a <strong>letter</strong> — needed again for the long run and the AD curve; lower <span class="math inline">\(P\)</span> → higher <span class="math inline">\(M/P\)</span> → LM down-right</li>
+<li><strong>3.</strong> plug <span class="math inline">\(P=120\)</span> → positive slope <span class="math inline">\(+0.001\)</span> = higher <span class="math inline">\(Y\)</span> raises money demand</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="step-3-short-run-equilibrium-y-r" class="slide level2">
+<h2>Step 3: short-run equilibrium (<span class="math inline">\(Y\)</span>, <span class="math inline">\(r\)</span>)</h2>
+<div class="cols c12">
+<div>
+<ul>
+<li class="fragment">Set <strong>IS = LM</strong>:
+<ul>
+<li class="fragment"><span class="math inline">\(2.05 - 0.0008Y = 0.001Y - 2.27\)</span></li>
+<li class="fragment"><span class="math inline">\(4.32 = 0.0018Y \ \Rightarrow\ \color{#FFC24B}{Y = 2400}\)</span></li>
+</ul></li>
+<li class="fragment">Interest rate (either curve):
+<ul>
+<li class="fragment">IS: <span class="math inline">\(r = 2.05 - 0.0008(2400) = 0.13\)</span></li>
+<li class="fragment">LM: <span class="math inline">\(r = 0.001(2400) - 2.27 = 0.13 \ \Rightarrow\ \color{#FFC24B}{r = 0.13}\)</span></li>
+</ul></li>
+</ul>
+</div>
+<div>
+<div class="fx" data-fx="wx" data-mode="sr" data-sync="" data-at="0,1,2"></div>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> two curves, one crossing → <span class="math inline">\(Y=2400 &lt; \bar{Y}=2500\)</span> → a <strong>recessionary gap</strong>; §9-4 GE at a <strong>fixed</strong> price</li>
+<li><strong>2.</strong> substitute back into <strong>either</strong> curve → same <span class="math inline">\(r=0.13\)</span> → both markets clear (consistency check)</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="step-3b-the-rest-of-the-short-run-picture" class="slide level2">
+<h2>Step 3b: the rest of the short-run picture</h2>
+<ul>
+<li class="fragment">Taxes: <span class="math inline">\(T = 100 + 0.2(2400) =\)</span> <span class="countup" data-to="580">0</span></li>
+<li class="fragment">Consumption: <span class="math inline">\(C = 300 + 0.75(2400 - 580) - 300(0.13) =\)</span> <span class="countup" data-to="1626">0</span></li>
+<li class="fragment">Investment: <span class="math inline">\(I = 200 - 200(0.13) =\)</span> <span class="countup" data-to="174">0</span></li>
+<li class="fragment">Nominal rate: <span class="math inline">\(i = r + \pi^{e} = 0.13 + 0.05 =\)</span> <span class="countup" data-to="0.18" data-dec="2">0</span></li>
+<li class="fragment">Check: <span class="math inline">\(C + I + G = 1626 + 174 + 600 = 2400 = Y\)</span> ✓</li>
+</ul>
+<aside class="notes">
+<ul>
+<li>everything drops straight out of the behavioural equations once <span class="math inline">\(Y,r\)</span> are known</li>
+<li><strong>4.</strong> here <span class="math inline">\(i=r+\pi^e\)</span> really <strong>is</strong> Fisher</li>
+<li><strong>5.</strong> AD components sum exactly to <span class="math inline">\(Y\)</span> → catches arithmetic slips; next → impose <span class="math inline">\(Y=\bar{Y}\)</span> for the long run</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="step-4a-long-run-output-and-the-interest-rate" class="slide level2">
+<h2>Step 4a: long run — output and the interest rate</h2>
+<ul>
+<li class="fragment">Long run: prices are flexible, so output returns to potential — <strong>impose</strong> <span class="math inline">\(Y = \bar{Y} = 2500\)</span></li>
+<li class="fragment">Read <span class="math inline">\(r\)</span> off the <strong>IS</strong> curve (it has no <span class="math inline">\(P\)</span>): <span class="math display">\[r = 2.05 - 0.0008(2500) = \color{#FFC24B}{0.05}\]</span></li>
+</ul>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> we no longer <strong>solve</strong> for <span class="math inline">\(Y\)</span>, we <strong>impose</strong> it (FE line)</li>
+<li><strong>2.</strong> <strong>why IS, not LM?</strong> LM still contains the unknown <span class="math inline">\(P\)</span>; IS does not
+<ul>
+<li><span class="math inline">\(r=0.05\)</span> equals <span class="math inline">\(\pi^e=0.05\)</span> only by <strong>coincidence</strong> — not a Fisher result</li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="step-4b-long-run-consumption-investment-taxes" class="slide level2">
+<h2>Step 4b: long run — consumption, investment, taxes</h2>
+<ul>
+<li class="fragment">Taxes: <span class="math inline">\(T = 100 + 0.2(2500) =\)</span> <span class="countup" data-to="600">0</span></li>
+<li class="fragment">Consumption: <span class="math inline">\(C = 300 + 0.75(2500 - 600) - 300(0.05) =\)</span> <span class="countup" data-to="1710">0</span></li>
+<li class="fragment">Investment: <span class="math inline">\(I = 200 - 200(0.05) =\)</span> <span class="countup" data-to="190">0</span></li>
+<li class="fragment">Nominal rate: <span class="math inline">\(i = r + \pi^{e} = 0.05 + 0.05 =\)</span> <span class="countup" data-to="0.10" data-dec="2">0</span></li>
+<li class="fragment">Check: <span class="math inline">\(C + I + G = 1710 + 190 + 600 = 2500 = \bar{Y}\)</span> ✓</li>
+</ul>
+<aside class="notes">
+<ul>
+<li>the <strong>lower</strong> long-run rate (<span class="math inline">\(0.05 &lt; 0.13\)</span>) pulls <span class="math inline">\(C\)</span> and <span class="math inline">\(I\)</span> <strong>up</strong> vs the short run — crowded-in spending fills the output gap</li>
+<li>one unknown left — the price level <span class="math inline">\(P\)</span></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="step-4c-long-run-the-price-level" class="slide level2">
+<h2>Step 4c: long run — the price level</h2>
+<div class="cols c12">
+<div>
+<ul>
+<li class="fragment">Only <span class="math inline">\(P\)</span> is left · use the money market <span class="math inline">\(M/P = L\)</span> at the long-run <span class="math inline">\(Y, i\)</span>:
+<ul>
+<li class="fragment"><span class="math inline">\(L = 0.5(2500) - 500(0.10) = 1200\)</span></li>
+</ul></li>
+<li class="fragment">Solve: <span class="math inline">\(133{,}200 / P = 1200 \ \Rightarrow\ \color{#FFC24B}{P = 111}\)</span></li>
+</ul>
+</div>
+<div>
+<div class="fx" data-fx="wx" data-mode="lr" data-sync="" data-at="2"></div>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>1.</strong> in the long run <span class="math inline">\(M/P\)</span> adjusts so the money market clears at potential → pins <span class="math inline">\(P\)</span>
+<ul>
+<li>§9-5 self-correction <strong>in numbers</strong>: <span class="math inline">\(P\)</span> 120 → 111 → <span class="math inline">\(M/P\)</span> rises → LM shifts right → rate 0.13 → 0.05 → <span class="math inline">\(C,I\)</span> crowded back in → gap closes on its own</li>
+</ul></li>
+<li><strong>2.</strong> the same <span class="math inline">\(P=111\)</span> falls straight out of the AD curve (next) — two routes, one answer</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="step-5-deriving-the-ad-curve" class="slide level2">
+<h2>Step 5: deriving the AD curve</h2>
+<ul>
+<li class="fragment">Combine IS and the <strong>general</strong> LM (the one that still has <span class="math inline">\(P\)</span>):
+<ul>
+<li class="fragment">IS: <span class="math inline">\(r = 2.05 - 0.0008Y\)</span> · LM: <span class="math inline">\(r = 0.001Y - 0.05 - 266.4/P\)</span></li>
+</ul></li>
+<li class="fragment">Set equal: <span class="math inline">\(2.05 - 0.0008Y = 0.001Y - 0.05 - 266.4/P\)</span>
+<ul>
+<li class="fragment"><span class="math inline">\(0.0018Y = 2.10 + 266.4/P\)</span></li>
+</ul></li>
+<li class="fragment">Solve for <span class="math inline">\(Y\)</span>: <span class="math display">\[\color{#B98CFF}{Y = 1166\tfrac{2}{3} + 148{,}000/P}\quad\text{(AD curve)}\]</span></li>
+</ul>
+<aside class="notes">
+<ul>
+<li>eliminate <span class="math inline">\(r\)</span> between IS and the <strong>price-dependent</strong> LM → direct <span class="math inline">\(Y\)</span>–<span class="math inline">\(P\)</span> relationship; AD <strong>is</strong> IS–LM in <span class="math inline">\((Y,P)\)</span> space</li>
+<li><span class="math inline">\(Y\)</span> <strong>falls</strong> as <span class="math inline">\(P\)</span> rises = real-balance effect (<span class="math inline">\(P\uparrow \Rightarrow M/P\downarrow \Rightarrow r\uparrow \Rightarrow C,I\downarrow\)</span>)</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="step-6-the-asad-cross-check" class="slide level2">
+<h2>Step 6: the AS–AD cross-check</h2>
+<div class="cols c12">
+<div>
+<ul>
+<li class="fragment"><strong>Short run</strong> — SRAS: <span class="math inline">\(P = 120\)</span> (horizontal)
+<ul>
+<li class="fragment"><span class="math inline">\(Y = 1166\tfrac{2}{3} + 148{,}000/120 = 2400\)</span> ✓ (matches Step 3)</li>
+</ul></li>
+<li class="fragment"><strong>Long run</strong> — LRAS: <span class="math inline">\(Y = \bar{Y} = 2500\)</span> (vertical)
+<ul>
+<li class="fragment"><span class="math inline">\(2500 = 1166\tfrac{2}{3} + 148{,}000/P \ \Rightarrow\ P = 111\)</span> ✓ (matches Step 4c)</li>
+</ul></li>
+</ul>
+</div>
+<div>
+<div class="fx" data-fx="wx" data-mode="adas" data-sync="" data-at="0,1,3"></div>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li>plug the fixed short-run price into AD → <span class="math inline">\(Y=2400\)</span> = Step 3; impose vertical LRAS → <span class="math inline">\(P=111\)</span> = Step 4c</li>
+<li>IS–LM and AD–AS are two lenses on one equilibrium and they agree exactly</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="summary-short-run-vs-long-run" class="slide level2">
+<h2>Summary: short-run vs long-run</h2>
+<div class="fx" data-fx="dumbbell" data-sync="" data-off="1"></div>
+<div class="fragment rise">
+<p><strong>Key insight:</strong> moving from short to long run, output rises to potential, prices fall, interest rates decline, and both consumption and investment rise.</p>
+</div>
+<aside class="notes">
+<ul>
+<li>Short→long run in 4 parts: <span class="math inline">\(Y\)</span> rises to potential · <span class="math inline">\(P\)</span> falls · real + nominal rates decline · <span class="math inline">\(C\)</span> and <span class="math inline">\(I\)</span> both rise</li>
+<li>Story: short-run gap (<span class="math inline">\(2400&lt;2500\)</span>) closed by falling prices → ↑<span class="math inline">\(M/P\)</span> → LM right → ↓rate → crowds <span class="math inline">\(C,I\)</span> back in = the self-correcting mechanism the Classical–Keynesian debate is about</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="check-yourself-lecture-4" class="slide level2">
+<h2>Check yourself · Lecture 4</h2>
+<div class="qz">
+<div class="qcard">
+<p><span class="qn">1</span> In our economy short-run <span class="math inline">\(Y = 2400 &lt; \bar Y = 2500\)</span>. To get back to <span class="math inline">\(\bar Y\)</span>, <span class="math inline">\(P\)</span> must…</p>
+<p><span class="opt">(a) rise</span> <span class="opt ok">(b) fall</span> <span class="opt">(c) stay at 120</span></p>
+<p><span class="fragment why">✓ (b): it falls from 120 to 111, raising <span class="math inline">\(M/P\)</span> and shifting LM right.</span></p>
+</div>
+<div class="qcard">
+<p><span class="qn">2</span> Why read the long-run <span class="math inline">\(r\)</span> off IS rather than LM?</p>
+<p><span class="opt ok">(a) IS does not contain <span class="math inline">\(P\)</span></span> <span class="opt">(b) LM is vertical</span> <span class="opt">(c) IS is flatter</span></p>
+<p><span class="fragment why">✓ (a): LM still has the unknown <span class="math inline">\(P\)</span> in it.</span></p>
+</div>
+<div class="qcard">
+<p><span class="qn">3</span> The long-run nominal rate is <span class="math inline">\(i = r + \pi^e =\)</span> …</p>
+<p><span class="opt">(a) 0.05</span> <span class="opt ok">(b) 0.10</span> <span class="opt">(c) 0.18</span></p>
+<p><span class="fragment why">✓ (b): 0.05 + 0.05; 0.18 is the short-run value.</span></p>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li>All three answers come straight from Steps 3–4c</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<!-- ═══════════════════ APPENDIX — AD–AS ═══════════════════ -->
+</section>
+<section id="section-10" class="slide level2" data-transition="zoom">
+<h2></h2>
+<div class="divider" data-fx="divider" data-num="A" data-name="The AD–AS Model" data-sub="The same equilibrium, redrawn in (Y, P)" data-glyph="adas" data-label="Appendix · AD–AS" data-a1="#B98CFF" data-a2="#4BE3A6" data-total="8" data-idx="8"></div>
+</section>
+<section id="the-adas-model-an-equivalent-view" class="slide level2">
+<h2>The AD–AS model — an equivalent view</h2>
+<ul>
+<li class="fragment">This appendix is an <strong>additional section</strong> — the IS–LM body already has everything the course needs</li>
+<li class="fragment"><strong>AD–AS is the <em>same</em> equilibrium</strong>, redrawn in <span class="math inline">\((Y, P)\)</span> space instead of <span class="math inline">\((Y, r)\)</span> space</li>
+<li class="fragment">IS–LM relates the <strong>real interest rate</strong> to output · AD–AS relates the <strong>price level</strong> to output</li>
+<li class="fragment">It makes the <strong>price level</strong> and <strong>inflation</strong> explicit — a second lens, not a new model</li>
+<li class="fragment">Each AD point is just an <strong>IS–LM intersection</strong> at a given price level</li>
+</ul>
+<aside class="notes">
+<ul>
+<li>IS–LM → interest-rate questions, AD–AS → price-level + inflation questions; central banks often frame publicly in AD–AS while reasoning in IS–LM</li>
+<li>no new model → long-run vertical AS = FE line redrawn</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="what-is-aggregate-demand-really" class="slide level2">
+<h2>What is aggregate demand really?</h2>
+<ul>
+<li class="fragment">The <strong>AD curve</strong> = quantity of goods demanded vs the price level, with <strong>goods and asset markets in equilibrium</strong></li>
+<li class="fragment">Each AD point is where <strong>IS and LM intersect</strong> at that price level</li>
+<li class="fragment">Not a <strong>micro</strong> demand curve — it relates <strong>total output</strong> to the <strong>general price level</strong>, not a relative price</li>
+<li class="fragment">AD slopes <strong>downward</strong>: <span class="math inline">\(P\uparrow \Rightarrow M/P\downarrow \Rightarrow r\uparrow \Rightarrow C,I\downarrow \Rightarrow Y\downarrow\)</span></li>
+</ul>
+<aside class="notes">
+<ul>
+<li>AD derived from IS–LM (Hicks 1937 → Patinkin 1965); micro = relative price, macro AD = absolute <span class="math inline">\(P\)</span> → no substitution; down-slope from wealth, interest-rate, exchange-rate effects</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="deriving-the-ad-curve" class="slide level2">
+<h2>Deriving the AD curve</h2>
+<div class="fx fig-full" style="width:35%" data-fx="ad-derive" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment">At <span class="math inline">\(P_1\)</span>, IS and LM cross at <span class="math inline">\(Y_1\)</span> ⇒ drop it down: <strong><span class="math inline">\((Y_1, P_1)\)</span></strong></li>
+<li class="fragment">Higher <span class="math inline">\(P_2\)</span> ⇒ ↓<span class="math inline">\(M/P\)</span> ⇒ LM shifts <strong>up-left</strong> ⇒ lower <span class="math inline">\(Y_2\)</span> ⇒ <strong><span class="math inline">\((Y_2, P_2)\)</span></strong></li>
+<li class="fragment">Every <span class="math inline">\(P\)</span> gives a point ⇒ connect them: a <strong>downward-sloping AD</strong></li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li>Top panel: IS–LM with LM curves for different <span class="math inline">\(P\)</span>; bottom: plot each <span class="math inline">\((Y,P)\)</span> → AD (in our economy <span class="math inline">\(Y = 1166\frac23 + 148{,}000/P\)</span>)</li>
+<li>AD slope depends on IS + LM slopes → steeper LM → steeper AD; near ZLB AD flattens</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="what-shifts-ad-think-islm-first" class="slide level2">
+<h2>What shifts AD? Think IS–LM first</h2>
+<div class="fx fig-full" style="width:40%" data-fx="ad-g" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment">Anything shifting the <strong>IS–LM intersection right</strong> shifts AD <strong>up and right</strong></li>
+<li class="fragment">Example: a temporary <strong>↑ in government purchases</strong> shifts IS right ⇒ AD up and right</li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li>simple rule: shift IS right or LM right → AD right; fiscal via spending, monetary via rates → different lags + reversibility</li>
+<li>2021 infrastructure package = recent fiscal example</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="complete-list-of-ad-shifters" class="slide level2">
+<h2>Complete list of AD shifters</h2>
+<div class="shifters four">
+<div class="sh fragment pop" style="--k:var(--is)">
+<p><span class="ic">IS</span></p>
+<p><span class="tx"><strong>IS-side</strong> (shift IS up-right ⇒ AD up-right): ↑ future output, ↑ wealth, ↑ government purchases, ↑ expected future MPK · ↓ taxes, ↓ effective tax rate on capital</span></p>
+</div>
+<div class="sh fragment pop" style="--k:var(--lm)">
+<p><span class="ic">LM</span></p>
+<p><span class="tx"><strong>LM-side</strong> (shift LM down-right ⇒ AD up-right): ↑ nominal <span class="math inline">\(M\)</span>, ↑ expected inflation · ↓ nominal interest rate on money, ↓ real money demand</span></p>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li>IS-side: all ↓saving or ↑<span class="math inline">\(I\)</span> → boost demand at every <span class="math inline">\(P\)</span></li>
+<li>LM-side: all ↑<span class="math inline">\(M/P\)</span> vs demand; Japan spent 2 decades trying to raise inflation expectations, largely failed</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="short-run-and-long-run-aggregate-supply" class="slide level2">
+<h2>Short-run and long-run aggregate supply</h2>
+<div class="fx fig-full" style="width:56%" data-fx="adas" data-mode="as" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment"><strong>SRAS</strong> is <strong>horizontal</strong> at the fixed price level — firms supply what’s demanded</li>
+<li class="fragment"><strong>LRAS</strong> is <strong>vertical</strong> at <span class="math inline">\(\bar{Y}\)</span> — potential output is independent of <span class="math inline">\(P\)</span></li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li>prices sticky short run: median price lasts ~4 months (Bils–Klenow 2004); firms meet demand at posted prices</li>
+<li>LRAS = same object as the FE line, drawn in <span class="math inline">\((Y,P)\)</span> not <span class="math inline">\((Y,r)\)</span></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="what-moves-the-supply-curves" class="slide level2">
+<h2>What moves the supply curves?</h2>
+<ul>
+<li class="fragment"><strong>SRAS</strong> shifts whenever firms <strong>change prices</strong> in the short run</li>
+<li class="fragment"><strong>LRAS</strong> shifts when <strong>full-employment output</strong> changes</li>
+<li class="fragment">Examples: changes in the <strong>labor force</strong> or in <strong>productivity</strong></li>
+</ul>
+<aside class="notes">
+<ul>
+<li>SRAS up in inflation, down in deflation; wage–price spiral = 1970s nightmare</li>
+<li>LRAS: technology, capital, labor-force growth; AI = possible next big LRAS shifter</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="equilibrium-in-the-adas-model" class="slide level2">
+<h2>Equilibrium in the AD–AS model</h2>
+<div class="fx fig-full" style="width:56%" data-fx="adas" data-mode="eq" data-sync="" data-at="0,0,1,2"></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment"><strong>Short-run</strong> equilibrium: AD meets <strong>SRAS</strong></li>
+<li class="fragment"><strong>Long-run</strong> equilibrium: AD meets <strong>LRAS</strong> (general equilibrium)</li>
+<li class="fragment">At the long-run point, <strong>AD, SRAS, and LRAS</strong> all intersect</li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li><span class="math inline">\(Y\)</span> above/below potential = booms/recessions, neither sustainable</li>
+<li>long run <span class="math inline">\(Y=\bar{Y}\)</span> = natural rate of unemployment (not zero)</li>
+<li>dynamics: move along SRAS short run → SRAS shifts to restore long-run equilibrium (ball in a honey-filled bowl)</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-self-correcting-economy-adas" class="slide level2">
+<h2>The self-correcting economy (AD–AS)</h2>
+<div class="fx fig-full" style="width:56%" data-fx="adas" data-mode="self" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment">Out of general equilibrium ⇒ economic forces <strong>restore</strong> it</li>
+<li class="fragment"><span class="math inline">\(Y &gt; \bar{Y}\)</span> ⇒ prices <strong>rise</strong> (SRAS shifts up) until <span class="math inline">\(Y = \bar{Y}\)</span></li>
+<li class="fragment"><span class="math inline">\(Y &lt; \bar{Y}\)</span> ⇒ prices <strong>fall</strong> (SRAS shifts down) — but <strong>more slowly</strong></li>
+<li class="fragment">The restoration shows up in <strong>both</strong> AD–AS and IS–LM</li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>2.</strong> 2021–22 textbook case: stimulus → <span class="math inline">\(Y\)</span> above potential → inflation → Fed raised rates</li>
+<li><strong>3.</strong> downward rigidity → “prices rise like rockets, fall like feathers” — watch how much slower the slump corrects</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="testing-monetary-neutrality-a-10-money-increase" class="slide level2">
+<h2>Testing monetary neutrality: a 10% money increase</h2>
+<ul>
+<li class="fragment">Start in general equilibrium, then raise <span class="math inline">\(M\)</span> by <strong>10%</strong></li>
+<li class="fragment">This shifts the <strong>AD curve up by 10%</strong></li>
+<li class="fragment">In the long run, <span class="math inline">\(P\)</span> rises 10% and <span class="math inline">\(Y\)</span> returns to <span class="math inline">\(\bar{Y}\)</span></li>
+</ul>
+<aside class="notes">
+<ul>
+<li>every hyperinflation = natural experiment → money printing shifts AD → inflation follows</li>
+<li>↑<span class="math inline">\(M\)</span> → LM right → AD right = proportional shift = quantity theory in action</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="monetary-neutrality-in-adas" class="slide level2">
+<h2>Monetary neutrality in AD–AS</h2>
+<div class="fx fig-full" style="width:56%" data-fx="adas" data-mode="neutral" data-sync=""></div>
+<div class="caps-strip">
+<ul>
+<li class="fragment"><span class="math inline">\(AD_1 \to AD_2\)</span> ⇒ short-run equilibrium at <strong>B</strong>, <span class="math inline">\(Y\)</span> above potential</li>
+<li class="fragment">Price adjustment ⇒ <span class="math inline">\(SRAS_1 \to SRAS_2\)</span> ⇒ long run at <strong>C</strong>: back at <span class="math inline">\(\bar{Y}\)</span>, <span class="math inline">\(P\)</span> <strong>10% higher</strong> (111 → 122)</li>
+<li class="fragment">Perfect neutrality: <span class="math inline">\(P\)</span> +10%, <span class="math inline">\(Y\)</span> back to <span class="math inline">\(\bar{Y}\)</span></li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li>point <span class="math inline">\(B\)</span> = sugar high (politicians take credit); <span class="math inline">\(C\)</span> = poorer in real money terms, inflation tax on money holders</li>
+<li>Germany 1923, Zimbabwe 2008, Venezuela 2018, US 2021–23 all relearned: inflation = a monetary choice</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="short-run-victory-long-run-defeat" class="slide level2">
+<h2>Short-run victory, long-run defeat</h2>
+<ul>
+<li class="fragment">Short run: AD₂ meets <strong>SRAS₁</strong> ⇒ output <strong>above</strong> full employment</li>
+<li class="fragment">Over time firms raise prices ⇒ SRAS shifts <strong>up</strong> to SRAS₂</li>
+<li class="fragment">Long run: output back at <span class="math inline">\(\bar{Y}\)</span>, price level <strong>10% higher</strong></li>
+</ul>
+<aside class="notes">
+<ul>
+<li>point <span class="math inline">\(B\)</span> looks like success → unemployment below natural rate, Phillips trade-off appears to work; but temporary</li>
+<li>point <span class="math inline">\(C\)</span> → no real gain, nominal illusion transferring wealth savers→borrowers</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-million-dollar-question-how-long-is-the-long-run" class="slide level2">
+<h2>The million-dollar question: how long is the long run?</h2>
+<ul>
+<li class="fragment">Money is <strong>neutral in the long run</strong> — output is unchanged</li>
+<li class="fragment">The open question: <strong>how long</strong> from short run to long run?</li>
+<li class="fragment">The answer is what <strong>separates Classicals from Keynesians</strong></li>
+</ul>
+<aside class="notes">
+<ul>
+<li>both sides agree on the destination, dispute the speed limit</li>
+<li>fast (months) → don’t use activist policy; slow (years) → activist policy can help; normal shocks 1–2 yrs, financial crises 5–10, COVID unique</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="building-blocks-how-the-pieces-connect" class="slide level2">
+<h2>Building blocks: how the pieces connect</h2>
+<div class="flow">
+<p><span class="nd" style="--k:var(--fe)">Labor market <span class="small">FE</span></span> <span class="plus">+</span> <span class="nd" style="--k:var(--is)">Goods market <span class="small">IS</span></span> <span class="plus">+</span> <span class="nd" style="--k:var(--lm)">Asset market <span class="small">LM</span></span> <span class="pipe"></span> <span class="nd" style="--k:#fff">General equilibrium</span> <span class="pipe"></span> <span class="nd" style="--k:var(--ad)">AD–AS</span> <span class="pipe"></span> <span class="nd" style="--k:var(--as)">Short-run fluctuations &amp; policy</span></p>
+</div>
+<ul>
+<li class="fragment"><strong>AD</strong> comes from IS–LM — the combinations of <span class="math inline">\(P\)</span> and <span class="math inline">\(Y\)</span> that clear the goods and asset markets together</li>
+<li class="fragment"><strong>AS</strong> is flat in the short run (sticky <span class="math inline">\(P\)</span>) and vertical in the long run (at <span class="math inline">\(\bar{Y}\)</span>)</li>
+<li class="fragment">Together they explain <strong>recessions, booms, and inflation</strong>, and how <strong>fiscal and monetary policy</strong> work</li>
+</ul>
+<aside class="notes">
+<ul>
+<li>flow mirrors the chapter: 3 markets → general equilibrium → collapses into the AD curve</li>
+<li>AD+AS = engine for business-cycle + policy analysis → foundation for the classical + Keynesian business-cycle chapters</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="section-11" class="slide level2 no-kicker">
+<h2></h2>
+<div class="qbig">
+<p>Questions?</p>
+</div>
+</section>
+<section id="section-12" class="slide level2 no-kicker" data-transition="fade">
+<h2></h2>
+<div class="hero" data-fx="hero">
+  <div class="hero-txt">
+    <div class="hero-k">Thank you</div>
+    <h1><span>Three markets.</span><span class="grad">One point.</span></h1>
+    <div class="hero-sub">ECON 202 · Macroeconomics-I</div>
+    <div class="hero-by"><img src="../assets-figures/flame-logo-landscape.png" alt="FLAME University"><span>Ravikiran Naik<br>Department of Economics, FLAME University</span></div>
+  </div>
+</div>
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="ch9-islm-showcase_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="ch9-islm-showcase_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="ch9-islm-showcase_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="ch9-islm-showcase_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="ch9-islm-showcase_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="ch9-islm-showcase_files/libs/revealjs/plugin/reveal-chalkboard/plugin.js"></script>
+  <script src="ch9-islm-showcase_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="ch9-islm-showcase_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="ch9-islm-showcase_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="ch9-islm-showcase_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="ch9-islm-showcase_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': false,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "cubic-bezier(.2,.75,.15,1)",
+'autoAnimateDuration': 0.9,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'chalkboard': {"buttons":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'fade',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1600,
+
+        height: 900,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 6.0e-2,
+
+        // Bounds for smallest/largest possible scale to apply to content
+        minScale: 0.2,
+
+        maxScale: 2,
+
+        math: {
+          mathjax: 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealChalkboard, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+            const codeEl = trigger.previousElementSibling.cloneNode(true);
+            for (const childEl of codeEl.children) {
+              if (isCodeAnnotation(childEl)) {
+                childEl.remove();
+              }
+            }
+            return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    <script src="../scripts/islm-showcase.js?v=20261129d"></script>
+    <script src="../scripts/scroll-nav.js"></script>
+    <script src="../scripts/chalkboard-bridge.js"></script>
+    
+
+</body></html>
