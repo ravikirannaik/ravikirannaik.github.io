@@ -1,6 +1,6 @@
 ---
 title: Labour Economics (MSc)
-description: MSc-level Labour Economics at FLAME University — labour supply and demand, human capital, wage structure, discrimination, unions, and unemployment, anchored in applied empirical research.
+description: MSc-level Labour Economics at FLAME University — labour supply and demand, human capital, wage structure, discrimination, unions, and unemployment, anchored in applied empirical research with three assigned readings per topic.
 term: Spring 2027
 category: Postgraduate
 importance: 3
@@ -12,11 +12,12 @@ importance: 3
   <a href="#basic-information">Info</a>
   <a href="#teaching-philosophy">Philosophy</a>
   <a href="#objectives">Objectives</a>
+  <a href="#course-outcomes">Outcomes</a>
   <a href="#schedule">Schedule</a>
   <a href="#grading">Grading</a>
   <a href="#textbooks">Textbooks</a>
-  <a href="#readings">Readings</a>
   <a href="#course-policies">Policies</a>
+  <a href="#materials">Materials</a>
 </nav>
 
 ## Basic Information
@@ -24,33 +25,36 @@ importance: 3
 | | |
 | :-- | :-- |
 | **Course Title** | Labour Economics |
-| **Level** | MSc / Postgraduate |
-| **Credits** | 3 |
-| **Internal Assessment** | 60% |
+| **Course Code** | ECON 501 |
+| **Program** | MSc Economics |
+| **Lecture–Tutorial–Practical** | 3-0-0 |
+| **Credit Hours** | 45 |
+| **Internal Assessment** | 60% (Critiques, Research Design Note, Midterm, Participation) |
 | **End Term Examination** | 40% |
 | **Prerequisites** | Intermediate Microeconomics, Introduction to Econometrics |
 | **Instructor** | Dr. Ravikiran Naik |
-| **Contact** | [ravikiran.naik@flame.edu.in](mailto:ravikiran.naik@flame.edu.in) |
+| **Contact** | [ravikiran.naik@flame.edu.in](mailto:ravikiran.naik@flame.edu.in) · +91-20-6790-6121 |
+| **Office** | Room 108, Amrita Shergill Building |
 | **Office Hours** | <a href="https://calendly.com/ravikiran-naik-flame/meet-dr-ravikiran">Book your slot</a> |
 
-<small>*I reserve the right to make changes to this syllabus. Any changes will be announced on MOODLE as early as possible. Students are expected to read this outline in full.*</small>
+<small>*I reserve the right to make changes to this syllabus, including topics and due dates. Any changes will be announced as early as possible. Students are expected to read this outline in full; ignorance of its contents will not be accepted as justification after the first week of the semester.*</small>
 
 <p class="macro-lede">
-This course examines how labour markets work and why they produce the outcomes they do — for workers, firms, and society. We move from the foundations (supply, demand, equilibrium) through the core applied topics (human capital, wage structure, discrimination, unions, unemployment), anchored throughout in <strong>empirical evidence and research design</strong>. Each topic is taught through three readings: a seminal paper that established the question, a survey that maps what we know, and a recent paper that shows current best practice.
+This course examines how labour markets work and why they produce the outcomes they do — for workers, firms, and society. We move from the foundations (supply, demand, equilibrium) through the core applied topics (human capital, wage structure, discrimination, unions, unemployment), anchored throughout in <strong>empirical evidence and research design</strong>. Each topic is taught through three readings: a seminal paper that established the question, a survey that maps what the field knows, and a recent paper illustrating current best practice. The course trains you to read applied economics research critically — not just to understand findings, but to evaluate whether they are credibly identified.
 </p>
 
 ## Teaching Philosophy {#teaching-philosophy}
 
-Labour economics is one of the most empirically disciplined fields in economics — almost every theoretical claim has been tested with real data, often through natural experiments. I teach the field as applied economists practice it: start with a question, understand the theoretical prediction, then ask how you would test it. The readings are not illustrations of theory; they are the substance of the course. You are expected to read them critically — understanding the identification strategy, the data, and what the finding does and does not establish.
+Labour economics is one of the most empirically disciplined fields in economics — almost every theoretical claim has been tested with real data, often through natural experiments. I teach the field as applied economists practise it: start with a question, understand the theoretical prediction, then ask how you would test it. The readings are not illustrations of theory; they are the substance of the course. Class time is used to interrogate the readings — their identification strategies, their data, what their findings do and do not establish — not to summarise them. You are expected to arrive having read and to contribute to the analysis.
 
 ## Objectives
 
 <ul class="pills">
-<li>Understand the theoretical models of labour supply, demand, and market equilibrium.</li>
+<li>Understand the core theoretical models of labour supply, demand, and market equilibrium.</li>
 <li>Apply the human capital framework to education, training, and wage determination.</li>
-<li>Analyse wage inequality, discrimination, and the role of institutions.</li>
-<li>Read, evaluate, and critique applied labour economics research.</li>
-<li>Identify credible identification strategies in natural experiments, IV, DiD, and RDD designs.</li>
+<li>Analyse wage inequality, labour mobility, and discrimination using theory and evidence.</li>
+<li>Evaluate the wage and employment effects of labour market institutions.</li>
+<li>Read, critique, and assess the research design of applied labour economics papers.</li>
 </ul>
 
 ## Course Outcomes
@@ -58,11 +62,11 @@ Labour economics is one of the most empirically disciplined fields in economics 
 By the end of the course, students should be able to:
 
 <ul class="pills">
-<li>Derive and interpret labour supply and demand curves and explain how market equilibrium is reached.</li>
-<li>Apply the Mincer equation and human capital theory to wage data.</li>
-<li>Explain the sources of wage inequality and assess the evidence on discrimination.</li>
-<li>Evaluate the wage and employment effects of unions, minimum wages, and unemployment insurance.</li>
-<li>Critically assess the research design of an applied labour economics paper.</li>
+<li>Derive and interpret labour supply and demand curves and explain how market equilibrium is reached under competitive and non-competitive conditions.</li>
+<li>Apply the Mincer equation and human capital theory to explain wage variation across workers.</li>
+<li>Explain the sources of wage inequality and assess the empirical evidence on discrimination.</li>
+<li>Evaluate the wage and employment effects of unions, minimum wages, incentive pay, and unemployment insurance.</li>
+<li>Identify and critically assess the identification strategy of an applied labour economics paper.</li>
 </ul>
 
 ## Topics &amp; Schedule {#schedule}
@@ -72,24 +76,51 @@ By the end of the course, students should be able to:
     <tr><th>Week</th><th>Module &amp; Topics</th></tr>
   </thead>
   <tbody>
-    <tr class="grp"><td>Week 1</td><td class="mod-cell" rowspan="3" style="--mc-c:#d4e8f0;"><span class="mod-head"><span class="mod-name">Module 1 · Labour Market Foundations</span><span class="mod-hours">Borjas Ch. 1–4</span></span><ul><li>Introduction: actors, facts, and why we need a theory</li><li>Labour supply — preferences, budget constraint, hours decision, elasticity</li><li>Labour demand — production function, short and long run, Marshall's rules</li><li>Labour market equilibrium — competitive model, cobweb, non-competitive markets</li></ul></td></tr>
+    <tr class="grp"><td>Week 1</td><td class="mod-cell" rowspan="3" style="--mc-c:#d4e8f0;"><span class="mod-head"><span class="mod-name">Module 1 · Labour Market Foundations</span><span class="mod-hours">9 hours · Borjas Ch. 1–4</span></span><ul><li>Introduction — actors, facts, the economist's approach</li><li>Labour supply — preferences, budget constraint, hours decision, female labour supply</li><li>Labour demand — production function, short and long run, Marshall's rules, monopsony</li><li>Labour market equilibrium — competitive model, cobweb, non-competitive markets, minimum wages</li></ul></td></tr>
     <tr><td>Week 2</td></tr>
     <tr><td>Week 3</td></tr>
-    <tr class="grp"><td>Week 4</td><td class="mod-cell" rowspan="3" style="--mc-c:#cde0c9;"><span class="mod-head"><span class="mod-name">Module 2 · Wages and Returns</span><span class="mod-hours">Borjas Ch. 5–7</span></span><ul><li>Compensating wage differentials — hedonic wages, value of a statistical life</li><li>Human capital — schooling model, returns to education, signalling, on-the-job training</li><li>Wage distribution — earnings inequality, skill premium, SBTC, tasks framework</li></ul></td></tr>
+    <tr class="grp"><td>Week 4</td><td class="mod-cell" rowspan="3" style="--mc-c:#cde0c9;"><span class="mod-head"><span class="mod-name">Module 2 · Wages and Returns</span><span class="mod-hours">9 hours · Borjas Ch. 5–7</span></span><ul><li>Compensating wage differentials — hedonic wage function, value of a statistical life, job amenities</li><li>Human capital — schooling model, returns to education, signalling, on-the-job training</li><li>Wage distribution — earnings inequality, skill premium, SBTC, tasks framework, superstars</li></ul></td></tr>
     <tr><td>Week 5</td></tr>
     <tr><td>Week 6</td></tr>
-    <tr class="grp"><td>Week 7</td><td class="mod-cell" rowspan="2" style="--mc-c:#f5c9a6;"><span class="mod-head"><span class="mod-name">Module 3 · Labour Mobility and Discrimination</span><span class="mod-hours">Borjas Ch. 8–9</span></span><ul><li>Labour mobility — geographic migration, immigration, job turnover, the job match</li><li>Discrimination — taste-based, statistical, experimental evidence, wage gaps</li></ul></td></tr>
+    <tr class="grp"><td>Week 7</td><td class="mod-cell" rowspan="3" style="--mc-c:#f5c9a6;"><span class="mod-head"><span class="mod-name">Module 3 · Mobility and Discrimination</span><span class="mod-hours">9 hours · Borjas Ch. 8–9</span></span><ul><li>Labour mobility — geographic migration, immigration, job turnover, the job match</li><li>Discrimination — taste-based, employer and customer discrimination, statistical discrimination</li><li>Experimental evidence on discrimination — audit studies, correspondence studies, wage gaps</li></ul></td></tr>
     <tr><td>Week 8</td></tr>
-    <tr class="grp"><td>Week 9</td><td class="mod-cell" rowspan="2" style="--mc-c:#f7cfd8;"><span class="mod-head"><span class="mod-name">Module 4 · Institutions and Incentives</span><span class="mod-hours">Borjas Ch. 10–11</span></span><ul><li>Labour unions — monopoly union, efficient bargaining, wage and inequality effects</li><li>Incentive pay — piece rates, tournaments, efficiency wages, pay transparency</li></ul></td></tr>
-    <tr><td>Week 10</td></tr>
-    <tr class="grp"><td>Week 11</td><td class="mod-cell" rowspan="2" style="--mc-c:#d8cfe8;"><span class="mod-head"><span class="mod-name">Module 5 · Unemployment and Search</span><span class="mod-hours">Borjas Ch. 12</span></span><ul><li>Types of unemployment — frictional, structural, cyclical</li><li>Job search, reservation wages, unemployment insurance and moral hazard</li><li>Efficiency wages and unemployment; the natural rate</li></ul></td></tr>
+    <tr><td>Week 9</td></tr>
+    <tr class="grp"><td>Week 10</td><td class="mod-cell" rowspan="3" style="--mc-c:#f7cfd8;"><span class="mod-head"><span class="mod-name">Module 4 · Institutions and Incentives</span><span class="mod-hours">9 hours · Borjas Ch. 10–11</span></span><ul><li>Labour unions — monopoly union, efficient bargaining, wage effects, non-wage effects, inequality</li><li>Incentive pay — piece rates, time rates, tournaments, efficiency wages, pay transparency</li><li>Employment protection, minimum wages, and labour market regulation</li></ul></td></tr>
+    <tr><td>Week 11</td></tr>
     <tr><td>Week 12</td></tr>
-    <tr class="grp"><td>Week 13–14</td><td class="mod-cell" rowspan="2" style="--mc-c:#f7e3a1;"><span class="mod-head"><span class="mod-name">Module 6 · Research Design in Labour Economics</span><span class="mod-hours">Applied sessions</span></span><ul><li>Identification strategies — IV, DiD, RDD in labour economics</li><li>Reading and critiquing applied papers</li><li>Student presentations — paper critiques</li></ul></td></tr>
+    <tr class="grp"><td>Week 13</td><td class="mod-cell" rowspan="3" style="--mc-c:#d8cfe8;"><span class="mod-head"><span class="mod-name">Module 5 · Unemployment and Research Design</span><span class="mod-hours">9 hours · Borjas Ch. 12 + Applied</span></span><ul><li>Unemployment — frictional, structural, cyclical; steady-state rate; job search and reservation wages</li><li>Unemployment insurance — moral hazard, benefit duration, consumption smoothing</li><li>Research design in labour economics — IV, DiD, RDD; student paper critique presentations</li></ul></td></tr>
+    <tr><td>Week 14</td></tr>
     <tr><td>Week 15</td></tr>
   </tbody>
 </table>
 
+### Important Dates <small>(tentative)</small> {#important-dates}
+
+<ul class="mc-dates">
+  <li><span class="mc-badge quiz">Critique 1 due</span><span class="d-date">Week 5 · Module 2 seminal paper</span></li>
+  <li><span class="mc-badge exam">Midterm Exam</span><span class="d-date">Week 8 · Modules 1–3</span></li>
+  <li><span class="mc-badge ps">Research Design Note</span><span class="d-date">Week 11 · 3-page memo</span></li>
+  <li><span class="mc-badge quiz">Critique 2 due</span><span class="d-date">Week 13 · Module 4 or 5 paper</span></li>
+  <li><span class="mc-badge rev">Paper Presentations</span><span class="d-date">Weeks 14–15</span></li>
+  <li><span class="mc-badge exam">End Term Exam</span><span class="d-date">Week 16–17 · Exam period</span></li>
+</ul>
+
+<table class="mc-sched" style="max-width:520px;margin-top:1.1rem;">
+  <thead>
+    <tr><th>Assessment</th><th>Due</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Paper Critique 1 <small>(2 pages)</small></td><td>Week 5</td></tr>
+    <tr><td>Midterm Exam <small>(closed book)</small></td><td>Week 8</td></tr>
+    <tr><td>Research Design Note <small>(3 pages)</small></td><td>Week 11</td></tr>
+    <tr><td>Paper Critique 2 <small>(2 pages)</small></td><td>Week 13</td></tr>
+    <tr><td>End Term Exam <small>(closed book)</small></td><td>Exam period</td></tr>
+  </tbody>
+</table>
+
 ## Grading
+
+This class is designed to be demanding — you are expected to engage with primary research literature each week, not just a textbook. I reserve the right to adjust marks upwards to standardise the median score; marks will never be adjusted down for this procedure.
 
 <div class="mc-grade-wrap">
   <div class="mc-chart">
@@ -119,132 +150,149 @@ By the end of the course, students should be able to:
   </div>
 </div>
 
-**Paper Critiques:** Two structured critiques of assigned papers (one seminal, one recent). Each critique identifies the research question, the identification strategy, the main finding, and one strength and one weakness. 2 pages each.
-
-**Research Design Note:** A 3-page memo proposing an original research design on any labour market topic. No data collection required — the goal is a credible identification strategy and a clear estimand.
-
 ## Textbooks {#textbooks}
 
-<div class="mc-book"><div class="mc-book-body"><span class="tag req">Required</span><p style="margin:0;"><strong>Labor Economics</strong> — George J. Borjas, 8th ed., McGraw-Hill (2016). The main textbook. Covers all core topics with algebra but no heavy mathematics. Theory and empirical evidence are balanced throughout. All module readings follow Borjas chapter order.</p></div></div>
+<div class="mc-book"><div class="mc-book-body"><span class="tag req">Required</span><p style="margin:0;"><strong>Labor Economics</strong> — George J. Borjas, 8th ed., McGraw-Hill (2016). The main textbook. Covers all core topics with algebra but no heavy mathematics. Theory and empirical evidence are balanced throughout. All module readings follow Borjas chapter order. Students are responsible for all assigned content in the textbook, even if not covered explicitly in class.</p></div></div>
 
-<div class="mc-book"><div class="mc-book-body"><span class="tag sup">Supplemental</span><p style="margin:0;"><strong>Modern Labor Economics: Theory and Public Policy</strong> — Ronald G. Ehrenberg &amp; Robert S. Smith, 14th ed., Routledge (2021). Policy-first framing; stronger on institutional context. Useful alongside Borjas for Modules 3–4.</p></div></div>
+<div class="mc-book"><div class="mc-book-body"><span class="tag sup">Supplemental</span><p style="margin:0;"><strong>Modern Labor Economics: Theory and Public Policy</strong> — Ronald G. Ehrenberg &amp; Robert S. Smith, 14th ed., Routledge (2021). Policy-first framing; stronger on institutional context. Useful alongside Borjas for Modules 3 and 4.</p></div></div>
 
-<div class="mc-book"><div class="mc-book-body"><span class="tag sup">Reference</span><p style="margin:0;"><strong>Lectures in Labor Economics</strong> — Daron Acemoglu &amp; David Autor, MIT (free PDF). The closest thing to a free PhD labour textbook. Chapters 3, 9, and 10 (Human Capital; Wage Inequality; Tasks &amp; Technology) are assigned for Module 2. <a href="https://economics.mit.edu/sites/default/files/inline-files/Lectures%20in%20Labor%20Economics.pdf" target="_blank" rel="noopener">Download PDF ↗</a></p></div></div>
+<div class="mc-book"><div class="mc-book-body"><span class="tag sup">Reference</span><p style="margin:0;"><strong>Lectures in Labor Economics</strong> — Daron Acemoglu &amp; David Autor, MIT (free PDF). The closest thing to a free PhD labour textbook. Chapters 3 (Human Capital), 9 (Wage Inequality &amp; SBTC), and 10 (Tasks &amp; Technology) are assigned for Module 2. <a href="https://economics.mit.edu/sites/default/files/inline-files/Lectures%20in%20Labor%20Economics.pdf" target="_blank" rel="noopener">Download PDF ↗</a></p></div></div>
 
-## Reading List by Topic {#readings}
+<p><em>All journal articles</em> (three per topic) will be provided at the start of the course and updated on <strong>MOODLE</strong>. Students are responsible for reading all assigned papers in full before the relevant session.</p>
 
-Each topic has three assigned papers. **Seminal** = the paper that established the question. **Survey** = a review article mapping what the field knows. **Latest** = a recent paper (2019–2026) illustrating current best practice in research design. The seminal + latest pair is the basis for Paper Critique assignments.
+### Additional Readings {#additional-readings}
 
-<table class="mc-sched">
+<p><a href="https://economics.mit.edu/sites/default/files/inline-files/14_661_2026_ReadingList_Acemoglu.pdf" target="_blank" rel="noopener"><strong>▸ MIT 14.661 Labour Economics I — Reading List (Acemoglu, Fall 2026)</strong></a> — the gold-standard PhD reading list; use as a reference for going deeper on any topic covered in this course.</p>
+
+<p><a href="https://janstuhler.com/wp-content/uploads/2020/03/syllabus_stuhler_uc3m_2020_v2.pdf" target="_blank" rel="noopener"><strong>▸ Jan Stuhler PhD Labour Economics Syllabus (UC3M)</strong></a> — the best structured PhD syllabus in the field: foundations → inequality/mobility → local labour markets. Part I and II map directly onto this course.</p>
+
+<p><a href="{{ '/assets/pdf/teaching/labor-economics/ch1-slides.pdf' | relative_url }}" target="_blank" rel="noopener"><strong>▸ Chapter 1 — Introduction to Labour Economics (Slides)</strong></a> — opening lecture slides introducing the actors, facts, and core questions of the labour market.</p>
+
+<p><a href="https://economics.mit.edu/sites/default/files/inline-files/Lectures%20in%20Labor%20Economics.pdf" target="_blank" rel="noopener"><strong>▸ Acemoglu &amp; Autor — Lectures in Labor Economics (Full PDF)</strong></a> — free reference textbook from MIT covering the theoretical foundations of the entire course.</p>
+
+## Course Policies {#course-policies}
+
+### Attendance Policy
+
+- Attendance is based solely on **physical presence** in class. There is no provision for make-up attendance through extra assignments or any other means.
+- A **minimum of 75% attendance** is required to be eligible for the End Term Examination, as per FLAME University policy. The 25% leeway is specifically designed to cover all medical and personal contingencies over the semester.
+- Approved exemptions (if any) are handled administratively at the backend — **the actual attendance record is never adjusted**.
+- In case of a **prolonged medical emergency** (more than one week), inform me immediately — not after the semester is over and grades have been released.
+- You are responsible for **catching up on all coursework** missed due to absence.
+
+### Workload
+
+This course involves weekly reading of approximately 60–80 pages — the textbook chapter plus three assigned journal papers. **You are expected to read all assigned materials before the relevant session.** Lecture slides are shared on MOODLE after each module is completed. Slides do not cover the complete course material — they indicate what is broadly intended. You are responsible for all assigned content in the textbooks and papers, even if not covered explicitly in class. Simply reading slides is not a substitute for being in class or reading the papers.
+
+### Assessments &amp; Late Submission
+
+- **Paper Critiques (2)** — two structured 2-page critiques of assigned papers, worth **25%** combined (12.5% each). Each critique identifies: (1) the research question, (2) the identification strategy and data, (3) the main finding, (4) one strength, (5) one limitation. The goal is evaluation, not summary.
+- **Research Design Note** — a 3-page memo proposing an original research design on any labour economics topic. No data collection required. Graded on the credibility of the identification strategy and the clarity of the estimand. Worth **10%**.
+- **Midterm Exam** — covers Modules 1–3; closed book; short-answer and analytical questions. Worth **20%**.
+- **End Term Examination** — comprehensive, emphasising Modules 3–5; same format as the midterm; closed book. Worth **40%**.
+- **Participation** — active engagement in paper discussions, not performance; worth **5%**.
+
+**Deadlines are firm.** Late critiques and the research design note lose **10% of the component's marks per day** and are not accepted more than three days after the deadline, except where you have a documented and valid reason discussed with me in advance.
+
+### Anti-Cheating Policy
+
+A strong anti-cheating policy is in place. It assures all students that cheating is not occurring, and creates a deterrent effect. Violations of specified rules result in an **automatic deduction of 5 points**; more severe infractions incur a straight **0 for the component**. Claiming ignorance of these rules is not an acceptable excuse.
+
+### Academic Integrity &amp; Referencing
+
+**All work you submit must be your own.** Plagiarism (presenting others' words or ideas as your own), collusion, fabrication of results, and contract cheating are serious violations handled under FLAME University's academic-integrity regulations. Whenever you draw on a source — a paper, textbook, dataset, or website — cite it clearly and consistently.
+
+### Use of Generative AI
+
+**All submitted assessments must reflect your own analysis and voice.** Generative-AI tools may not be used to produce any part of your paper critiques, research design note, or exam answers; doing so is treated as an academic-integrity violation under the anti-cheating policy above.
+
+You are **encouraged to use AI tools for your own learning**: to understand a difficult econometric concept, test your reasoning about an identification strategy, or explore how a paper's argument fits into the broader literature. AI makes confident mistakes — always verify against the paper itself.
+
+### Class Participation
+
+I encourage you to speak up in class — to ask questions, challenge an identification strategy, or propose an alternative interpretation. I will regularly ask the group to evaluate papers' designs. **The goal is to think out loud, not to perform.** It is completely fine if you do not have a ready answer; engaging with the question counts. Be kind and respectful when addressing others.
+
+### Communication &amp; Email Policy
+
+Before sending me a message, ask yourself: *Can I find this myself — in the syllabus, on MOODLE, or by asking a classmate?* If yes, find it yourself first.
+
+**What belongs in an email:** substantive questions about course material or papers you have genuinely thought through, or personal concerns. These I welcome.
+
+**What does not belong in an email:** deadline reminders, grade percentages, or anything answerable in thirty seconds by reading the syllabus.
+
+- Include **"ECON 501 Labour Economics"** in the subject line.
+- I reply within **24 hours** on working days; if you have not heard back, resend or remind me in class.
+- Use the **MOODLE forum** for questions that benefit the whole group.
+
+### Accessibility &amp; Accommodations
+
+I am committed to an inclusive classroom. Students with a disability or any condition that affects their participation or assessment are entitled to **reasonable accommodations**. Please contact the relevant FLAME University student-support office — and me, in confidence — as early in the semester as possible.
+
+### Student Wellbeing &amp; Support
+
+**Your well-being matters more than any single grade.** If personal, health, or financial difficulties are affecting your studies, please reach out to me or to FLAME University's counselling and student-support services. Seeking help early makes a difference.
+
+### Classroom Etiquette
+
+- **Please keep phones silenced and out of sight during class.** Divided attention measurably lowers comprehension — for you and for those around you.
+- Laptops and tablets are used only when a specific task calls for them.
+- Arrive on time and engage with each other respectfully.
+- Standards of classroom conduct are **governed by the [FLAME University Handbook (pp. 28–29)](https://drive.google.com/file/d/1f7dzW6cfqjJFq1Yx-A9Q4LIbB-HZ7e29/view)**.
+
+### Electronics Policy: No Laptops or Tablets During Class
+
+Electronic devices, including laptops and tablets, are **prohibited during class sessions**.
+
+**No Recording Devices:** Audio and video recording in the classroom, during examinations, and in office hours is **strictly prohibited** without explicit written permission. Violations are a breach of academic integrity and will be referred to the University's Disciplinary Committee.
+
+**Exceptions:** Students with documented disabilities or legitimate academic needs may request device accommodations by scheduling office hours and providing professional documentation.
+
+## Course Materials {#materials}
+
+Slides and reading packets are posted on MOODLE after each module. The table below mirrors what is available here as materials become ready.
+
+<table class="mc-sched mc-matrix">
   <thead>
-    <tr><th style="width:16%">Topic</th><th style="width:28%">Seminal</th><th style="width:28%">Survey</th><th style="width:28%">Latest</th></tr>
+    <tr><th>Module</th><th>Slides</th><th>Reading Packet</th><th>Problems</th></tr>
   </thead>
   <tbody>
     <tr>
-      <td class="mod-cell" style="--mc-c:#d4e8f0;"><strong>1. Introduction</strong></td>
-      <td>Autor (2014) "Skills, Education, and the Rise of Earnings Inequality." <em>Science</em> 344: 843–851.</td>
-      <td>Hamermesh (2000) "The Craft of Labormetrics." <em>ILR Review</em> 53(3): 363–380.</td>
-      <td>Autor, Chin, Salomons &amp; Seegmiller (2024) "New Frontiers: The Origins and Content of New Work." <em>QJE</em> 139(3).</td>
+      <td class="mod-cell" style="--mc-c:#d4e8f0;"><span class="mod-no">M1</span><span class="mod-name">Labour Market Foundations</span></td>
+      <td><a class="yes" href="{{ '/assets/pdf/teaching/labor-economics/ch1-slides.pdf' | relative_url }}" title="Ch.1 Slides (PDF)">&#10003;</a></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#d4e8f0;"><strong>2. Labour Supply</strong></td>
-      <td>Imbens, Rubin &amp; Sacerdote (2001) "Estimating the Effect of Unearned Income on Labor Earnings." <em>AER</em> 91(4): 778–794.</td>
-      <td>Blundell &amp; MaCurdy (1999) "Labor Supply: A Review of Alternative Approaches." <em>Handbook of Labor Economics</em> Vol. 3A, Ch. 27.</td>
-      <td>Cortes &amp; Pan (2023) "Children and the Remaining Gender Gaps in the Labor Market." <em>JEL</em> 61(4): 1359–1409.</td>
+      <td class="mod-cell" style="--mc-c:#cde0c9;"><span class="mod-no">M2</span><span class="mod-name">Wages and Returns</span></td>
+      <td><a class="yes" href="{{ '/assets/pdf/teaching/labor-economics/ch5-cwd-v8-4up.pdf' | relative_url }}" title="Ch.5 CWD Slides (PDF)">&#10003;</a></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#d4e8f0;"><strong>3. Labour Demand</strong></td>
-      <td>Gruber (1994) "The Incidence of Payroll Taxation: Evidence from Chile." <em>JPE</em> 102(5): 1092–1115.</td>
-      <td>Lichter, Peichl &amp; Siegloch (2015) "The Own-Wage Elasticity of Labor Demand: A Meta-Regression Analysis." <em>EER</em> 80: 94–119.</td>
-      <td>Acemoglu &amp; Restrepo (2022) "Tasks, Automation, and the Rise in US Wage Inequality." <em>Econometrica</em> 90(5): 1973–2016.</td>
+      <td class="mod-cell" style="--mc-c:#f5c9a6;"><span class="mod-no">M3</span><span class="mod-name">Mobility and Discrimination</span></td>
+      <td><a class="yes" href="{{ '/assets/pdf/teaching/labor-economics/ch9-discrimination-v1-4up.pdf' | relative_url }}" title="Ch.9 Discrimination Slides (PDF)">&#10003;</a></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#d4e8f0;"><strong>4. Equilibrium</strong></td>
-      <td>Card &amp; Krueger (1994) "Minimum Wages and Employment: NJ vs. PA Fast Food." <em>AER</em> 84(4): 772–793.</td>
-      <td>Manning (2021) "Monopsony in Labor Markets: A Review." <em>ILR Review</em> 74(1): 3–26.</td>
-      <td>Autor, Dube &amp; McGrew (2023) "The Unexpected Compression." <em>QJE</em> 140(2): 1009–1067.</td>
+      <td class="mod-cell" style="--mc-c:#f7cfd8;"><span class="mod-no">M4</span><span class="mod-name">Institutions and Incentives</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#cde0c9;"><strong>5. Comp. Differentials</strong></td>
-      <td>Thaler &amp; Rosen (1975) "The Value of Saving a Life: Evidence from the Labor Market." NBER.</td>
-      <td>Viscusi &amp; Aldy (2003) "The Value of a Statistical Life: A Critical Review." <em>Journal of Risk and Uncertainty</em> 27(1): 5–76.</td>
-      <td>Lavetti (2023) "Compensating Wage Differentials: Empirical Challenges and Applications." <em>JEP</em> 37(3): 189–212.</td>
-    </tr>
-    <tr>
-      <td class="mod-cell" style="--mc-c:#cde0c9;"><strong>6. Human Capital</strong></td>
-      <td>Angrist &amp; Krueger (1991) "Does Compulsory School Attendance Affect Schooling and Earnings?" <em>QJE</em> 106(4): 979–1014.</td>
-      <td>Card (1999) "The Causal Effect of Education on Earnings." <em>Handbook of Labor Economics</em> Vol. 3A, Ch. 30.</td>
-      <td>Bleemer (2022) "Affirmative Action, Mismatch, and Economic Mobility After Proposition 209." <em>QJE</em> 137(1): 115–160.</td>
-    </tr>
-    <tr>
-      <td class="mod-cell" style="--mc-c:#cde0c9;"><strong>7. Wage Distribution</strong></td>
-      <td>Juhn, Murphy &amp; Pierce (1993) "Wage Inequality and the Rise in Returns to Skill." <em>JPE</em> 101(3): 410–442.</td>
-      <td>Autor, Katz &amp; Kearney (2008) "Trends in U.S. Wage Inequality: Revising the Revisionists." <em>ReStat</em> 90(2): 300–323.</td>
-      <td>Song, Price, Guvenen, Bloom &amp; von Wachter (2019) "Firming Up Inequality." <em>QJE</em> 134(1): 1–50.</td>
-    </tr>
-    <tr>
-      <td class="mod-cell" style="--mc-c:#f5c9a6;"><strong>8. Labour Mobility</strong></td>
-      <td>Card (1990) "The Impact of the Mariel Boatlift on the Miami Labor Market." <em>ILR Review</em> 43(2): 245–257.</td>
-      <td>Borjas (1994) "The Economics of Immigration." <em>JEL</em> 32(4): 1667–1717.</td>
-      <td>Chetty, Friedman, Hendren, Jones &amp; Porter (2020) "The Opportunity Atlas." <em>AEJ: Applied</em> 12(4): 237–297.</td>
-    </tr>
-    <tr>
-      <td class="mod-cell" style="--mc-c:#f5c9a6;"><strong>9. Discrimination</strong></td>
-      <td>Bertrand &amp; Mullainathan (2004) "Are Emily and Greg More Employable Than Lakisha and Jamal?" <em>AER</em> 94(4): 991–1013.</td>
-      <td>Neumark (2018) "Experimental Research on Labor Market Discrimination." <em>JEL</em> 56(3): 799–866.</td>
-      <td>Kline, Rose &amp; Walters (2022) "Systemic Discrimination Among Large U.S. Employers." <em>QJE</em> 137(4): 1963–2036.</td>
-    </tr>
-    <tr>
-      <td class="mod-cell" style="--mc-c:#f7cfd8;"><strong>10. Unions</strong></td>
-      <td>Freeman (1980) "Unionism and the Dispersion of Wages." <em>ILR Review</em> 34(1): 3–23.</td>
-      <td>Farber, Herbst, Kuziemko &amp; Naidu (2021) "Unions and Inequality over the Twentieth Century." <em>QJE</em> 136(3): 1325–1385.</td>
-      <td>Frandsen (2021) "The Surprising Impacts of Unionization." <em>JPE</em> 129(1): 234–276.</td>
-    </tr>
-    <tr>
-      <td class="mod-cell" style="--mc-c:#f7cfd8;"><strong>11. Incentive Pay</strong></td>
-      <td>Lazear (2000) "Performance Pay and Productivity." <em>AER</em> 90(5): 1346–1361.</td>
-      <td>Prendergast (1999) "The Provision of Incentives in Firms." <em>JEL</em> 37(1): 7–63.</td>
-      <td>Cullen &amp; Perez-Truglia (2022) "How Much Does Your Boss Make? The Effects of Salary Comparisons." <em>JPE</em> 130(3): 766–822.</td>
-    </tr>
-    <tr>
-      <td class="mod-cell" style="--mc-c:#d8cfe8;"><strong>12. Unemployment</strong></td>
-      <td>Meyer (1990) "Unemployment Insurance and Unemployment Spells." <em>Econometrica</em> 58(4): 757–782.</td>
-      <td>Schmieder &amp; von Wachter (2016) "The Effects of Unemployment Insurance Benefits." <em>Annual Review of Economics</em> 8: 547–581.</td>
-      <td>Mueller, Spinnewijn &amp; Topa (2021) "Job Seekers' Perceptions and Employment Prospects." <em>AER</em> 111(1): 324–363.</td>
+      <td class="mod-cell" style="--mc-c:#d8cfe8;"><span class="mod-no">M5</span><span class="mod-name">Unemployment and Research Design</span></td>
+      <td><a class="yes" href="{{ '/assets/pdf/teaching/labor-economics/ch12-unemployment-v1-short-4up.pdf' | relative_url }}" title="Ch.12 Unemployment Slides (PDF)">&#10003;</a></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
     </tr>
   </tbody>
 </table>
 
-<small>All papers are available on MOODLE. For India-context supplements: Banerjee et al. (2009, <em>Journal of Comparative Economics</em>) on caste discrimination in Delhi can substitute as the seminal for Topic 9; Duflo (2001, <em>AER</em>) on school construction in Indonesia is an alternative latest paper for Topic 6.</small>
-
-## Course Policies {#course-policies}
-
-### Workload
-
-Each week involves approximately 60–80 pages of reading — the textbook chapter plus the three assigned papers. Readings must be completed **before** the relevant session. Lectures presuppose you have read; they build on and interrogate the readings rather than summarise them. There are no optional readings and no supplemental readings beyond what is listed.
-
-### Paper Critiques
-
-Each critique is 2 pages (double-spaced, 12pt). Structure: (1) research question, (2) identification strategy and data, (3) main finding, (4) one strength, (5) one limitation. The goal is not a summary — it is an assessment. Critiques submitted after the deadline lose 10% per day and are not accepted more than three days late.
-
-### Research Design Note
-
-A 3-page memo proposing a research design on any labour economics topic. No data collection is required. The memo should state: (1) the research question, (2) the theoretical prediction, (3) the identification strategy (what variation you would exploit and why it is credible), (4) the data you would need. Quality is judged on the credibility of the identification strategy, not the ambition of the question.
-
-### Attendance
-
-A minimum of **75% attendance** is required for the End Term Examination, per FLAME University policy. All in-class work (including paper discussions and presentations) is assessed on participation, not performance — the goal is to think out loud.
-
-### Academic Integrity
-
-All submitted work must be your own. Plagiarism, collusion, and use of generative AI to produce assessed work are violations under FLAME University's academic-integrity regulations. AI tools are encouraged for learning — to understand difficult concepts or test your reasoning — but submitted work must reflect your own analysis and voice.
-
-### Communication
-
-Include **"Labour Economics MSc"** in your subject line. I reply within 24 hours on working days. Use the MOODLE forum for questions that benefit the whole group.
+<small>Slides indicate what a session broadly covers; they are not a substitute for attending and reading the assigned papers. Reading packets (seminal + survey + latest paper for each topic) are distributed on MOODLE at the start of each module.</small>
 
 <blockquote style="max-width:640px;margin:3rem auto 0;padding:0.25rem 0 0.25rem 1.25rem;border-left:3px solid var(--mc-blue);font-size:1.05rem;line-height:1.7;color:var(--mc-ink);">
-  <p style="margin:0 0 0.5rem;">The best way to do research is to ask a question you care about and then find the best data to answer it. The worst way is to find data and then look for questions.</p>
+  <p style="margin:0 0 0.5rem;">The best way to do research is to ask a question you care about and then find the best data to answer it.</p>
   <span style="display:block;font-size:0.9rem;color:var(--mc-orange);">&mdash; David Card</span>
 </blockquote>
 
