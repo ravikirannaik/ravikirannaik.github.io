@@ -116,7 +116,7 @@ ninja.data = [{
               window.location.href = "/teachings/labor-economics/";
             },},{id: "teachings-labour-economics-msc",
           title: 'Labour Economics (MSc)',
-          description: "MSc-level Labour Economics at FLAME University — labour supply and demand, human capital, wage structure, discrimination, unions, and unemployment, anchored in applied empirical research.",
+          description: "MSc-level Labour Economics at FLAME University — labour supply and demand, human capital, wage structure, discrimination, unions, and unemployment, anchored in applied empirical research with three assigned readings per topic.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/labour-economics-msc/";
             },},{id: "teachings-macroeconomics-i-econ-202",
