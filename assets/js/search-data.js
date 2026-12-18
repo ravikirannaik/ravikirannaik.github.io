@@ -114,6 +114,11 @@ ninja.data = [{
           description: "Undergraduate course in labor economics at FLAME University covering labor supply, demand, wage determination, and contemporary labor market issues.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/labor-economics/";
+            },},{id: "teachings-labour-economics-msc",
+          title: 'Labour Economics (MSc)',
+          description: "MSc-level Labour Economics at FLAME University — labour supply and demand, human capital, wage structure, discrimination, unions, and unemployment, anchored in applied empirical research.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/labour-economics-msc/";
             },},{id: "teachings-macroeconomics-i-econ-202",
           title: 'Macroeconomics-I (ECON 202)',
           description: "Undergraduate Macroeconomics-I at FLAME University, Monsoon 2026 — GDP, CPI, and unemployment; productivity and output; consumption, saving and investment; money and prices; and the IS-LM / AS-AD general-equilibrium framework.",
