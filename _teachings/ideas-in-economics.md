@@ -1,19 +1,19 @@
 ---
-title: Ideas in Economics (Doing Economics)
-description: A rigorous-but-accessible "Doing Economics" gateway at FLAME University — built on Acemoglu, Laibson & List with CORE's The Economy 2.0 for support, split evenly into a microeconomics half and a macroeconomics half, each unit worked with real data. Feature films and Nobel-winning research are optional enrichment. Builds the conceptual and empirical foundation for Microeconomics-I and Macroeconomics-I.
-term: 2 Credits · Level 100
+title: Ideas in Economics
+description: A macro-first bridge course for second-year students — how the economy works as a connected system, from measurement through growth, saving and investment, money, to general equilibrium. Designed to make the interlinks of macroeconomic theory visible.
+term: Spring 2027 · Level 200
 category: Undergraduate
 importance: 3
+course_nav: false
 ---
 
 <style>
-/* Ideas in Economics: course-specific grading-donut weights (40 / 30 / 20 / 10) */
 .macro-outline {
   --mc-donut-grad: conic-gradient(
-    #f7e3a1 0 40%,      /* End-Term Project 40 */
-    #a9d8de 40% 70%,    /* Mid-Term 30        */
-    #cde0c9 70% 90%,    /* Problem Sets 20    */
-    #d8cfe8 90% 100%);  /* Participation 10   */
+    #f7e3a1 0 35%,
+    #a9d8de 35% 65%,
+    #cde0c9 65% 85%,
+    #d8cfe8 85% 100%);
 }
 </style>
 
@@ -21,63 +21,56 @@ importance: 3
 
 <nav class="mc-nav">
   <a href="#basic-information">Info</a>
-  <a href="#teaching-philosophy" style="background:#cbb8e0;">Philosophy</a>
+  <a href="#teaching-philosophy">Philosophy</a>
   <a href="#objectives">Objectives</a>
   <a href="#course-outcomes">Outcomes</a>
-  <a href="#schedule">Micro &amp; Macro</a>
-  <a href="#prepares">Where it Leads</a>
+  <a href="#schedule">Units</a>
   <a href="#grading">Grading</a>
-  <a href="#readings">Readings &amp; Data</a>
+  <a href="#readings">Readings</a>
   <a href="#course-policies">Policies</a>
-  <a href="#materials">Modules &amp; Materials</a>
-  <a href="https://ravikirannaik.github.io/ideas-in-economics/" target="_blank" rel="noopener" style="background:#f5c9a6;">Course Site ↗</a>
+  <a href="#materials">Materials</a>
 </nav>
 
 ## Basic Information
 
 | | |
 | :-- | :-- |
-| **Course Title** | Ideas in Economics (Doing Economics) |
-| **Course Code** | ECON 123 |
+| **Course Title** | Ideas in Economics |
+| **Course Code** | ECON 211 |
 | **Credits** | 2 |
-| **Level** | 100 (Introductory) |
+| **Level** | 200 (Second Year) |
 | **Lecture–Tutorial–Practical** | 2-0-0 |
-| **Contact Hours** | 18 |
-| **Prerequisites** | None |
+| **Contact Hours** | 30 |
+| **Prerequisites** | Microeconomics-I (ECON 201) |
+| **Recommended** | Concurrently with or after Macroeconomics-I (ECON 202) |
 | **Program** | Under-Graduate |
-| **Internal Assessment** | 60% (Mid-Term, Problem Sets, Participation) |
-| **End-Term Empirical Project** | 40% |
+| **Internal Assessment** | 65% (Midterm, Problem Sets, Participation) |
+| **End-Term Project** | 35% |
 | **Instructor** | Dr. Ravikiran Naik |
-| **Contact** | [ravikiran.naik@flame.edu.in](mailto:ravikiran.naik@flame.edu.in) |
+| **Contact** | [ravikiran.naik@flame.edu.in](mailto:ravikiran.naik@flame.edu.in) · +91-20-6790-6121 |
 | **Office** | Room 108, Amrita Shergill Building |
 | **Office Hours** | <a href="https://calendly.com/ravikiran-naik-flame/meet-dr-ravikiran">Book your slot</a> |
-| **Course Website** | <a href="https://ravikirannaik.github.io/ideas-in-economics/">ravikirannaik.github.io/ideas-in-economics</a> |
 
 <small>*I reserve the right to make changes to this syllabus, including topics and due dates. Any changes will be announced as early as possible. Students are expected to read this outline in full.*</small>
 
 <p class="macro-lede">
-Economics is a way of understanding the world — and the fastest way to learn it is to <em>do</em> it. Each unit builds
-from the core <strong>optimisation framework</strong> (how people and firms make the best choice they can), applies it to
-<strong>real data</strong>, and offers an optional <strong>film and Nobel case</strong> for context. The course is split evenly
-into a <strong>microeconomics half</strong> (choice, firms, markets, market failure) and a <strong>macroeconomics half</strong>
-(measuring the economy, growth, money and crises), so it builds the conceptual <em>and</em> empirical foundation you carry
-into <strong>Microeconomics-I (ECON 201)</strong> and <strong>Macroeconomics-I (ECON 202)</strong>.
+You have learned the pieces in Microeconomics-I and Macroeconomics-I. This course is about how they fit together. <strong>GDP connects to unemployment.</strong> Unemployment connects to wages, which connect to consumption, which connects to output. Output connects to saving and investment — and investment connects to growth. Money connects to interest rates, interest rates connect to investment, and together they produce general equilibrium. This course makes those connections <em>visible</em> — not by going faster through the theory, but by deliberately slowing down to draw the map.
 </p>
-
-<a class="mc-pdf-btn" href="https://ravikirannaik.github.io/ideas-in-economics/" target="_blank" rel="noopener">🎬 Open the full interactive course site →</a>
 
 ## Teaching Philosophy {#teaching-philosophy}
 
-I teach introductory economics as a tool you learn by using. Each unit starts from the economist's core question — *given scarce resources, what is the best choice, and what happens when everyone makes it?* — develops the formal framework to answer it (the **optimisation and equilibrium** spine of Acemoglu, Laibson & List), and then puts that framework to work on **real data**. Every unit ends with a short "Doing Economics" exercise on an actual dataset — Indian wherever possible. My emphasis is **economic reasoning and evidence over memorisation**: the textbook supplies the rigour, the data work gives you a skill — reading, plotting, and interpreting real numbers — and an optional film and Nobel-laureate case supplies the intuition and the human story. That combination is what you carry straight into Microeconomics-I and Macroeconomics-I.
+Macroeconomic theory is a system of interlocking models. The difficulty most students face is not any single model — it is seeing how the models talk to each other. Output is determined in the goods market, which assumes something about money; money-market equilibrium assumes something about income; and together they produce IS–LM, which is then embedded inside a larger model with a labour market. Each step builds on the previous one, and the whole only becomes clear when you can see the full chain.
+
+This course teaches macroeconomics as a **connected system**, not a list of topics. I use diagrams, concrete numerical examples, and Indian data throughout. The goal is not to cover more ground — it is to give you the kind of **overview map** that makes the ground you have already covered make sense.
 
 ## Objectives
 
 <ul class="pills">
-<li>Introduce core micro- and macroeconomic concepts through the optimisation-and-equilibrium framework, connecting abstract ideas to concrete situations.</li>
-<li>Develop economic reasoning <em>and</em> basic empirical skill — reading, plotting, and interpreting real data to answer an economic question.</li>
-<li>Connect each unit to landmark Nobel Prize-winning research and an optional film case, linking popular stories to frontier scholarship.</li>
-<li>Apply both halves to the Indian context — prices, labour, informality, poverty, growth, and the environment — using Indian datasets.</li>
-<li>Build the conceptual and empirical foundation for further study in Microeconomics-I and Macroeconomics-I.</li>
+<li>See the macroeconomy as a system: how the goods market, money market, and labour market are linked, not separate.</li>
+<li>Trace the propagation of a shock — a rise in government spending, a cut in money supply, an oil price spike — through the whole system step by step.</li>
+<li>Apply the key measurement concepts (GDP, CPI, unemployment) and understand what they do and do not capture.</li>
+<li>Understand the aggregate production function, the Solow growth model, and what drives long-run living standards.</li>
+<li>Read Indian macroeconomic data intelligently — RBI reports, PLFS employment figures, MoSPI national accounts.</li>
 </ul>
 
 ## Course Outcomes
@@ -85,85 +78,47 @@ I teach introductory economics as a tool you learn by using. Each unit starts fr
 By the end of the course, students should be able to:
 
 <ul class="pills">
-<li>Identify and explain foundational concepts — scarcity, opportunity cost, supply and demand, market equilibrium, and externalities.</li>
-<li>Analyse economic behaviour and institutional dynamics using formal reasoning, and connect that reasoning to narrative cases drawn from film and current events.</li>
-<li>Evaluate the contributions of Nobel Prize-winning economists and relate their research to real-world phenomena and policy debates.</li>
-<li>Apply economic frameworks to contemporary issues in the Indian economy — informality, labour markets, poverty, and environmental challenges.</li>
+<li>Explain how GDP, unemployment and inflation are connected and why they move together across the business cycle.</li>
+<li>Derive the IS and LM curves from first principles and explain what each represents in terms of market equilibrium.</li>
+<li>Trace a fiscal or monetary policy shock through the IS–LM framework and explain how the economy adjusts to a new equilibrium.</li>
+<li>Use the AS–AD framework to distinguish short-run from long-run effects of aggregate demand and supply shocks.</li>
+<li>Apply the Solow growth model to explain cross-country income differences and the role of capital accumulation and productivity.</li>
+<li>Read and interpret a standard macroeconomic data release — GDP growth, CPI inflation, unemployment — in the Indian context.</li>
 </ul>
 
-<details class="mc-acc" markdown="0">
-  <summary>Outcomes mapped to Bloom's Taxonomy</summary>
-  <table class="mc-sched" style="margin-top:0.8rem;">
-    <thead><tr><th>#</th><th>Learning Outcome</th><th>REM</th><th>UND</th><th>APP</th><th>ANA</th><th>EVA</th><th>CRE</th></tr></thead>
-    <tbody>
-      <tr><td>1</td><td style="white-space:normal;">Foundational concepts (scarcity, opportunity cost, supply &amp; demand, equilibrium, externalities)</td><td>H</td><td>H</td><td>M</td><td>L</td><td>—</td><td>—</td></tr>
-      <tr><td>2</td><td style="white-space:normal;">Analyse behaviour &amp; institutions with formal reasoning, linking it to narrative cases</td><td>—</td><td>M</td><td>H</td><td>H</td><td>M</td><td>—</td></tr>
-      <tr><td>3</td><td style="white-space:normal;">Evaluate Nobel laureates' contributions &amp; relate to policy debates</td><td>—</td><td>M</td><td>M</td><td>H</td><td>H</td><td>L</td></tr>
-      <tr><td>4</td><td style="white-space:normal;">Apply economic frameworks to the Indian economy</td><td>—</td><td>L</td><td>H</td><td>H</td><td>M</td><td>M</td></tr>
-    </tbody>
-  </table>
-  <small>REM = Remember · UND = Understand · APP = Apply · ANA = Analyse · EVA = Evaluate · CRE = Create. H = High, M = Medium, L = Low, — = Not applicable.</small>
-</details>
+## Course Units {#schedule}
 
-## Course Structure — a Micro half &amp; a Macro half {#schedule}
-
-Six units, three contact hours each. The first three build the **microeconomics** foundation (→ ECON 201); the second three build the **macroeconomics** foundation (→ ECON 202). Every unit = a **theory core** (Acemoglu, Laibson & List, supported by CORE), a short **"Doing Economics" exercise on real data**, and an optional **film + Nobel** case for context.
-
-<p style="margin:1.2rem 0 0.4rem;font-weight:700;color:var(--mc-blue);">◀ MICRO HALF — how people &amp; firms decide <span style="font-weight:500;color:var(--global-text-color-light);">(prepares for Microeconomics-I)</span></p>
+Six units across 30 contact hours. Unit 1 provides the micro foundation the rest relies on; Units 2–6 build the macroeconomic system piece by piece, ending with an explicit unit on how all the pieces connect. Each unit includes a **theory core**, a short **data exercise** on Indian or global data, and an optional **film and economist case** for context.
 
 <table class="mc-sched">
   <thead>
-    <tr><th>Unit</th><th>What you'll learn · math core · data · readings</th></tr>
+    <tr><th>Unit</th><th>What you will learn · core ideas · data</th></tr>
   </thead>
   <tbody>
-    <tr><td>Unit 1</td><td class="mod-cell" style="--mc-c:#cde0c9;"><span class="mod-head"><span class="mod-name">Choice, Preferences &amp; Strategic Behaviour</span><span class="mod-hours">3 hours</span></span><ul><li>Scarcity, opportunity cost, preferences, utility; rational choice &amp; strategic interaction — the idea of equilibrium</li><li><strong>🧮 Math core:</strong> utility maximisation, indifference curves, best-response &amp; Nash equilibrium</li><li><strong>📊 Data:</strong> run a class game (prisoner's dilemma / public goods); compute cooperation vs. the Nash prediction</li></ul><span class="mod-film"><span class="tag">📖 Read</span>ALL Ch 3, 5, 13 · CORE (choice &amp; strategic interaction) · Begg (consumer choice) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>A Beautiful Mind</em> · Nash</span></td></tr>
-    <tr><td>Unit 2</td><td class="mod-cell" style="--mc-c:#a9d8de;"><span class="mod-head"><span class="mod-name">Firms, Markets &amp; Competition</span><span class="mod-hours">3 hours</span></span><ul><li>Supply, demand, prices &amp; market clearing; production &amp; costs; competition and consumer/producer surplus</li><li><strong>🧮 Math core:</strong> cost curves, profit maximisation (MR = MC), consumer &amp; producer surplus</li><li><strong>📊 Data:</strong> pull daily mandi prices (Agmarknet) through a supply shock and tell the demand–supply story</li></ul><span class="mod-film"><span class="tag">📖 Read</span>ALL Ch 6, 7, 12 · CORE (firm &amp; price-taking) · Begg (costs &amp; market structure) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>Margin Call</em> · Krugman</span></td></tr>
-    <tr><td>Unit 3</td><td class="mod-cell" style="--mc-c:#b7ddd0;"><span class="mod-head"><span class="mod-name">Externalities, Welfare &amp; Market Failure</span><span class="mod-hours">3 hours</span></span><ul><li>Externalities, public goods, the commons; welfare loss and the case for policy</li><li><strong>🧮 Math core:</strong> deadweight loss, Pigouvian tax, private vs. social cost</li><li><strong>📊 Data:</strong> plot your city's air quality (CPCB) against a pollution source; "price" the externality</li></ul><span class="mod-film"><span class="tag">📖 Read</span>ALL Ch 9, 10 · CORE (property, power &amp; the commons) · Begg (market failure &amp; welfare) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>Erin Brockovich</em> · Ostrom</span></td></tr>
+    <tr><td>Unit 1</td><td class="mod-cell" style="--mc-c:#cde0c9;"><span class="mod-head"><span class="mod-name">Micro Foundations — Markets, Prices &amp; the Labour Market</span><span class="mod-hours">5 hours · micro anchor</span></span><ul><li>Why prices co-ordinate decentralised decisions; supply, demand, and market clearing</li><li>The labour market: labour supply, labour demand, the real wage, and the equilibrium employment level</li><li>Why labour-market equilibrium is the micro foundation of the aggregate employment and output concepts you will use in every later unit</li><li><strong>📊 Data:</strong> plot real wages and employment in Indian manufacturing (PLFS 2018–24) — are they moving together the way the model predicts?</li></ul><span class="mod-film"><span class="tag">📖 Read</span>Abel et al. Ch 3 (productivity &amp; employment) · CORE Unit 6 (the labour market) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>Parasite</em> · labour-market duality</span></td></tr>
+    <tr><td>Unit 2</td><td class="mod-cell" style="--mc-c:#a9d8de;"><span class="mod-head"><span class="mod-name">Measuring the Economy — GDP, CPI &amp; Unemployment</span><span class="mod-hours">5 hours</span></span><ul><li>The GDP identity: Y = C + I + G + NX — what each component is and how it is measured</li><li>Real vs. nominal GDP; the GDP deflator vs. the CPI; why the distinction matters for policy</li><li>Measuring unemployment: the LFPR, the unemployment rate, frictional vs. structural vs. cyclical — and what India's figures actually show</li><li>Okun's Law: the empirical link between output growth and the change in unemployment</li><li><strong>📊 Data:</strong> download India's quarterly national accounts (MoSPI) and PLFS; plot real GDP growth against the unemployment rate — does Okun's Law hold?</li></ul><span class="mod-film"><span class="tag">📖 Read</span>Abel et al. Ch 2 (measurement) · CORE Unit 13 (measuring the macroeconomy) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>I, Daniel Blake</em> · what unemployment really feels like</span></td></tr>
+    <tr><td>Unit 3</td><td class="mod-cell" style="--mc-c:#f5c9a6;"><span class="mod-head"><span class="mod-name">Output &amp; Long-Run Growth — the Solow Model</span><span class="mod-hours">5 hours</span></span><ul><li>The aggregate production function: Y = AF(K, N) — total factor productivity, capital, and labour</li><li>Capital accumulation: investment adds to the capital stock; depreciation subtracts; the steady state</li><li>The Solow model: why economies converge to a steady state, why richer countries are not always faster-growing, what drives long-run living standards</li><li>Growth accounting: decomposing India's post-1991 growth into TFP, capital deepening, and labour</li><li><strong>📊 Data:</strong> plot India vs. China vs. South Korea GDP per capita since 1960 (World Bank / Maddison); discuss catch-up and steady-state convergence</li></ul><span class="mod-film"><span class="tag">📖 Read</span>Abel et al. Ch 3–4 (productivity &amp; growth) · Jones, <em>Introduction to Economic Growth</em> Ch 2 &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>The Two Escapes of Mr. Percy Button</em> (documentary) · Solow</span></td></tr>
+    <tr><td>Unit 4</td><td class="mod-cell" style="--mc-c:#f7e3a1;"><span class="mod-head"><span class="mod-name">Saving, Investment &amp; the Goods Market — the IS Curve</span><span class="mod-hours">5 hours</span></span><ul><li>The consumption function and the saving decision; the real interest rate as the intertemporal price</li><li>Desired investment: the user cost of capital and how the real interest rate enters the firm's decision</li><li>Goods-market equilibrium: S = I; what happens when the government runs a deficit</li><li>The IS curve: all (Y, r) combinations where the goods market clears — why it slopes downward</li><li>Fiscal policy in the IS framework: the multiplier and crowding-out</li><li><strong>📊 Data:</strong> plot India's household saving rate and private investment (% of GDP) from RBI; trace the post-COVID saving glut and investment recovery</li></ul><span class="mod-film"><span class="tag">📖 Read</span>Abel et al. Ch 4 (consumption, saving &amp; investment) · CORE Unit 10 (credit market) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>It's a Wonderful Life</em> · financial intermediation</span></td></tr>
+    <tr><td>Unit 5</td><td class="mod-cell" style="--mc-c:#f7cfd8;"><span class="mod-head"><span class="mod-name">Money, Banking &amp; the Asset Market — the LM Curve</span><span class="mod-hours">5 hours</span></span><ul><li>Functions of money; the money supply; how the banking system creates deposits (money multiplier)</li><li>Money demand: the portfolio allocation decision; why higher income raises money demand, why higher interest rates lower it</li><li>Asset-market equilibrium: M/P = L(Y, i) — the LM curve; why it slopes upward</li><li>Monetary policy: how the RBI shifts LM — open market operations, the repo rate, inflation targeting</li><li>The Quantity Theory of Money and the long-run link between money growth and inflation</li><li><strong>📊 Data:</strong> plot RBI repo rate, M3 growth, and CPI inflation 2010–24; identify the post-COVID monetary tightening cycle</li></ul><span class="mod-film"><span class="tag">📖 Read</span>Abel et al. Ch 7 (money &amp; inflation) · CORE Unit 10 (money &amp; banking) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>The Big Short</em> · money creation and systemic risk</span></td></tr>
+    <tr><td>Unit 6</td><td class="mod-cell" style="--mc-c:#d8cfe8;"><span class="mod-head"><span class="mod-name">The Connected Economy — IS–LM, AS–AD &amp; How It All Fits</span><span class="mod-hours">5 hours</span></span><ul><li><strong>IS + LM = general equilibrium:</strong> the two curves together determine (Y*, i*) — drawing the full diagram and understanding what it means</li><li>Policy in IS–LM: a fiscal expansion shifts IS right; a monetary expansion shifts LM right — trace each shock step by step</li><li>Adding the labour market: aggregate supply; the AS–AD framework; why the economy adjusts differently in the short run and the long run</li><li>Connecting all five units into one diagram: how a shock in the labour market (Unit 1) feeds into output (Unit 2), growth (Unit 3), saving/investment (Unit 4), money (Unit 5), and general equilibrium (Unit 6)</li><li><strong>📊 Data:</strong> the Indian macro story 2020–24 — COVID collapse, fiscal stimulus, recovery, inflation surge, RBI tightening: trace it through the IS–LM / AS–AD lens</li></ul><span class="mod-film"><span class="tag">📖 Read</span>Abel et al. Ch 9–11 (IS–LM &amp; AS–AD) · <a href="{{ '/teachings/macroeconomics-i/islm-lab/' | relative_url }}">IS–LM Lab ↗</a> &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>Inside Job</em> · how macro failure unfolds in real time</span></td></tr>
   </tbody>
 </table>
 
-<p style="margin:1.6rem 0 0.4rem;font-weight:700;color:var(--mc-blue);">▶ MACRO HALF — how the whole economy behaves <span style="font-weight:500;color:var(--global-text-color-light);">(prepares for Macroeconomics-I)</span></p>
-
-<table class="mc-sched">
-  <thead>
-    <tr><th>Unit</th><th>What you'll learn · math core · data · readings</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Unit 4</td><td class="mod-cell" style="--mc-c:#f5c9a6;"><span class="mod-head"><span class="mod-name">Measuring the Economy &amp; Development</span><span class="mod-hours">3 hours</span></span><ul><li>GDP, CPI, unemployment — what the headline numbers mean; the informal economy; evidence-based development</li><li><strong>🧮 Math core:</strong> the GDP identity, real vs. nominal, price-index numbers</li><li><strong>📊 Data:</strong> measure poverty / income from PLFS or World Bank data — and ask what GDP leaves out</li></ul><span class="mod-film"><span class="tag">📖 Read</span>ALL Ch 19, 20 · CORE (measuring the economy) · Begg (national accounts) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>Slumdog Millionaire</em> · Banerjee–Duflo</span></td></tr>
-    <tr><td>Unit 5</td><td class="mod-cell" style="--mc-c:#f7e3a1;"><span class="mod-head"><span class="mod-name">Growth &amp; Productivity</span><span class="mod-hours">3 hours</span></span><ul><li>Production and productivity at the economy level; data-driven decisions; what drives long-run growth</li><li><strong>🧮 Math core:</strong> the aggregate production function, capital accumulation, the Solow steady state</li><li><strong>📊 Data:</strong> plot India vs. South Korea GDP per capita since 1950 (Maddison); discuss catch-up</li></ul><span class="mod-film"><span class="tag">📖 Read</span>ALL Ch 21, 22 · CORE (long-run growth) · Begg (growth) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>Moneyball</em> · Solow</span></td></tr>
-    <tr><td>Unit 6</td><td class="mod-cell" style="--mc-c:#f7cfd8;"><span class="mod-head"><span class="mod-name">Money, Finance &amp; Crises</span><span class="mod-hours">3 hours</span></span><ul><li>Money, asset markets &amp; prices; bubbles, business cycles; how central banks (the RBI) respond</li><li><strong>🧮 Math core:</strong> the money multiplier, credit-market equilibrium, a light IS–LM sketch</li><li><strong>📊 Data:</strong> trace a house-price bubble (FRED / RBI index) and the policy response that followed</li></ul><span class="mod-film"><span class="tag">📖 Read</span>ALL Ch 24, 25, 26 · CORE (money &amp; banking) · Begg (money &amp; IS–LM) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>The Big Short</em> · Thaler</span></td></tr>
-  </tbody>
-</table>
-
-<p style="margin-top:0.9rem;"><em>Total contact hours: 18.</em> Each unit also carries a dedicated <strong>Indian Context</strong> essay. The six exercises are rehearsals for the <strong>End-Term Empirical Project</strong>.</p>
-
-## Where it Leads — Microeconomics-I &amp; Macroeconomics-I {#prepares}
-
-This course is designed to flow into the Year-2 core. The micro half front-loads the ideas ECON 201 builds on; the macro half does the same for ECON 202. You meet the **optimisation-and-equilibrium framework** and its graphs here; the full *calculus* behind it is carried by **ECON 122 (Mathematics for Economics)** — this course gives you the concepts, the framework, and the data skill, with the heavy mathematics deferred to ECON 122.
-
-<table class="mc-sched" style="max-width:680px;">
-  <thead>
-    <tr><th>From this course…</th><th>…into the core</th></tr>
-  </thead>
-  <tbody>
-    <tr><td class="mod-cell" style="--mc-c:#cde0c9;">Choice, preferences, markets, competition, externalities &amp; welfare</td><td style="white-space:normal;"><strong>Microeconomics-I (ECON 201)</strong> — consumer theory, production &amp; costs, perfect competition</td></tr>
-    <tr><td class="mod-cell" style="--mc-c:#f5c9a6;">Measuring the economy, growth &amp; productivity, money &amp; crises</td><td style="white-space:normal;"><strong>Macroeconomics-I (ECON 202)</strong> — GDP/CPI/unemployment, productivity &amp; output, money, IS–LM / AS–AD</td></tr>
-  </tbody>
-</table>
+<p style="margin-top:0.9rem;"><em>Total contact hours: 30 (6 units × 5 hours each).</em> Each unit includes a data exercise. The end-term project asks you to apply the full IS–LM / AS–AD framework to a macroeconomic episode of your choice.</p>
 
 ## Grading
 
-The course rewards steady engagement across the semester, culminating in an original empirical project. Problem sets build analytical skills throughout; the mid-term tests conceptual mastery of the first half; the end-term project asks you to synthesise the whole course into an evidence-based analysis.
+The course rewards engagement with the data and the connected system, not memorisation of individual models. Problem sets build the analytical chain unit by unit; the mid-term tests the first three units; the end-term project asks you to apply the whole framework to a real episode.
 
 <div class="mc-grade-wrap">
   <div class="mc-chart">
     <strong>Component breakdown</strong>
     <div class="mc-donut-wrap">
-      <div class="mc-donut"><span class="mc-donut-c"><b>40%</b><small>Project</small></span></div>
+      <div class="mc-donut"><span class="mc-donut-c"><b>65/35</b><small>CIA · Project</small></span></div>
       <ul class="mc-legend">
-        <li><span class="sw" style="background:#f7e3a1;"></span> End-Term Empirical Project <span class="pct">40%</span></li>
+        <li><span class="sw" style="background:#f7e3a1;"></span> End-Term Macro Project <span class="pct">35%</span></li>
         <li><span class="sw" style="background:#a9d8de;"></span> Mid-Term Examination <span class="pct">30%</span></li>
-        <li><span class="sw" style="background:#cde0c9;"></span> Problem Sets <span class="pct">20%</span></li>
+        <li><span class="sw" style="background:#cde0c9;"></span> Problem Sets <span class="pct">25%</span></li>
         <li><span class="sw" style="background:#d8cfe8;"></span> Class Participation <span class="pct">10%</span></li>
       </ul>
     </div>
@@ -183,149 +138,128 @@ The course rewards steady engagement across the semester, culminating in an orig
 </div>
 
 <table class="mc-sched" style="max-width:640px;margin-top:1.3rem;">
-  <thead><tr><th>Component</th><th>Weight</th><th>What it assesses</th></tr></thead>
+  <thead><tr><th>Component</th><th>Weight</th><th>Coverage</th></tr></thead>
   <tbody>
-    <tr><td>End-Term Empirical Project</td><td>40%</td><td style="white-space:normal;">Group project applying course concepts to a real-world question, with data analysis and a written report.</td></tr>
-    <tr><td>Mid-Term Examination</td><td>30%</td><td style="white-space:normal;">Written exam over the micro half (Units 1–3): concepts, short-answer problems, and data interpretation.</td></tr>
-    <tr><td>Problem Sets</td><td>20%</td><td style="white-space:normal;">Four to five sets — one short "Doing Economics" data exercise per unit.</td></tr>
-    <tr><td>Class Participation</td><td>10%</td><td style="white-space:normal;">Active engagement in discussions, film screenings, and in-class activities.</td></tr>
+    <tr><td>End-Term Macro Project</td><td>35%</td><td style="white-space:normal;">Group project: apply IS–LM / AS–AD to a real macroeconomic episode (Indian or global); data analysis + written report + 10-min presentation.</td></tr>
+    <tr><td>Mid-Term Examination</td><td>30%</td><td style="white-space:normal;">Units 1–3 (micro foundations, measurement, growth); closed book; short-answer and diagram questions.</td></tr>
+    <tr><td>Problem Sets</td><td>25%</td><td style="white-space:normal;">One set per unit — IS and LM derivations, Solow numerics, Okun's Law data, policy shock tracing.</td></tr>
+    <tr><td>Class Participation</td><td>10%</td><td style="white-space:normal;">Active engagement in building the system week by week; willingness to ask "how does this connect to what we did last week?"</td></tr>
   </tbody>
 </table>
 
-## Readings, Resources &amp; Data {#readings}
+## Readings &amp; Resources {#readings}
 
-The course is built on **one modern principles textbook**, supported by two free, open-access companions for the concepts and the data work, with a traditional text kept on the shelf as a theory reference. Specific chapters are assigned per unit and posted on MOODLE.
+The course uses Abel, Bernanke &amp; Croushore as the core text — the same book as ECON 202 — so you are deepening familiarity with a text you already know, not starting a new one. CORE provides the applied, India-aware companion. Chapter assignments are posted on MOODLE at the start of each unit.
 
-### The spine — three books
+<div class="mc-book"><div class="mc-book-body"><span class="tag req">Primary</span><p style="margin:0;"><strong>Macroeconomics</strong> — Abel, A., Bernanke, B. &amp; Croushore, D., 11th ed., Pearson. The backbone of Units 2–6. Chapters 2–4, 7, 9–11 are the core reading. Using the same text as ECON 202 is intentional — this course is about seeing how Abel's chapters connect to each other, not adding new content.</p></div></div>
 
-<ul class="mc-readings">
-  <li><span class="tag req">Primary</span><strong>Acemoglu, Laibson &amp; List — <em>Economics</em></strong> (Pearson). The backbone of every unit: a modern, evidence-based text organised around three principles — <em>optimisation, equilibrium, empiricism</em> — that carries the formal and mathematical content.</li>
-  <li><span class="tag req">Support</span><a href="https://www.core-econ.org/" target="_blank" rel="noopener">CORE Econ — <em>The Economy 2.0</em></a>. Free, open-access; the applied, data-first companion — development- and India-aware — that grounds each unit in real-world questions.</li>
-  <li><span class="tag req">Data</span><a href="https://www.core-econ.org/" target="_blank" rel="noopener">CORE Econ — <em>Doing Economics</em></a>. Free empirical-projects book; each project is a ready-made real-data exercise (the model this course is named after).</li>
-  <li><span class="tag ref">Reference</span><strong>Begg, Vernasca, Fischer &amp; Dornbusch — <em>Economics</em></strong> (McGraw-Hill). Kept as an exam-style theory reference — clean graphs and derivations for consumer choice, costs, market structures, and IS–LM — for students heading toward an LSE-style second year.</li>
-</ul>
+<div class="mc-book"><div class="mc-book-body"><span class="tag req">Support</span><p style="margin:0;"><a href="https://www.core-econ.org/the-economy/" target="_blank" rel="noopener"><strong>CORE — The Economy 2.0</strong></a> (free, open access). Units 6, 10, 13, 14, and 15 provide applied, data-first treatment of the labour market, credit, measurement, and business cycles — with strong development-economy and India-aware examples.</p></div></div>
 
-### Optional reading &amp; enrichment per unit
+<div class="mc-book"><div class="mc-book-body"><span class="tag ref">Reference</span><p style="margin:0;"><strong>Introduction to Economic Growth</strong> — Charles I. Jones, 3rd ed., W. W. Norton. Chapter 2 (the Solow model) is assigned for Unit 3. Cleaner and more concise than most macro principles treatments of growth.</p></div></div>
 
-<ul class="mc-readings">
-  <li><span class="tag sup">U1</span>Dixit &amp; Nalebuff, <em>The Art of Strategy</em>; Thaler, <em>Misbehaving</em> (behavioural thread). &nbsp;Film: <em>A Beautiful Mind</em>.</li>
-  <li><span class="tag sup">U2</span>Harford, <em>The Undercover Economist</em> (prices &amp; markets); Krugman, selected essays. &nbsp;Film: <em>Margin Call</em>.</li>
-  <li><span class="tag sup">U3</span>Ostrom, <em>Governing the Commons</em> (selections); Hardin, "The Tragedy of the Commons," <em>Science</em> (1968). &nbsp;Film: <em>Erin Brockovich</em>.</li>
-  <li><span class="tag sup">U4</span>Banerjee &amp; Duflo, <em>Poor Economics</em>. &nbsp;Film: <em>Slumdog Millionaire</em>.</li>
-  <li><span class="tag sup">U5</span>Lewis, <em>Moneyball</em> (excerpt); C. I. Jones, <em>Introduction to Economic Growth</em> (selections). &nbsp;Film: <em>Moneyball</em>.</li>
-  <li><span class="tag sup">U6</span>Lewis, <em>The Big Short</em> (excerpt); Thaler, <em>Misbehaving</em> (bubbles). &nbsp;Film: <em>The Big Short</em>.</li>
-</ul>
+### Key data sources
 
-### General readers &amp; reference
+- **MoSPI** — National Accounts Statistics (GDP, deflator, saving rate): [mospi.gov.in](https://www.mospi.gov.in/)
+- **PLFS** — Periodic Labour Force Survey (employment, wages, LFPR): [mospi.gov.in/periodic-labour-force-survey](https://www.mospi.gov.in/periodic-labour-force-survey)
+- **RBI DBIE** — money supply (M3), repo rate, credit: [dbie.rbi.org.in](https://dbie.rbi.org.in/)
+- **World Bank / Maddison** — long-run GDP per capita cross-country: [ourworldindata.org](https://ourworldindata.org/)
+- **FRED** — international macro data: [fred.stlouisfed.org](https://fred.stlouisfed.org/)
 
-<ul class="mc-readings">
-  <li><span class="tag sup">Reader</span>Chang, H.-J. (2014), <em>Economics: The User's Guide</em>; Frank, R. H. (2011), <em>The Economic Naturalist</em>.</li>
-  <li><span class="tag sup">Film &amp; Econ</span>Staley, S. R. (2018), <em>Lights! Camera! Econ!</em>; Simpson, D. (2023), <em>Striding with Economic Giants</em>.</li>
-  <li><span class="tag ref">Nobel</span><a href="https://www.nobelprize.org/" target="_blank" rel="noopener">nobelprize.org</a> — lectures and popular backgrounds for Nash (1994), Krugman (2008), Ostrom (2009), Banerjee–Duflo–Kremer (2019), Solow (1987), Thaler (2017).</li>
-</ul>
+## Course Policies {#course-policies}
 
-### Data sources you'll use
+### Attendance Policy
 
-<ul class="mc-readings">
-  <li><span class="tag ref">India</span><a href="https://www.mospi.gov.in/" target="_blank" rel="noopener">MoSPI — PLFS &amp; NSS</a> · <a href="https://dbie.rbi.org.in/" target="_blank" rel="noopener">RBI DBIE</a> · <a href="https://data.gov.in/" target="_blank" rel="noopener">data.gov.in / Agmarknet</a> · <a href="https://cpcb.nic.in/" target="_blank" rel="noopener">CPCB air quality</a>.</li>
-  <li><span class="tag ref">Global</span><a href="https://ourworldindata.org/" target="_blank" rel="noopener">Our World in Data</a> · <a href="https://www.gapminder.org/" target="_blank" rel="noopener">Gapminder</a> · World Bank, FRED, Maddison Project.</li>
-</ul>
+- Attendance is based solely on **physical presence** in class. There is no provision for make-up attendance.
+- A **minimum of 75% attendance** is required to be eligible for the End-Term assessment, as per FLAME University policy.
+- In case of a prolonged medical emergency (more than one week), inform me immediately.
 
-<small>Tooling is light — spreadsheets (Excel/Google Sheets) are enough; a gentle optional introduction to Python/R is offered for the keen.</small>
+### Workload
 
-## Course Policies
-
-### Suggested Pedagogy
-
-Each unit opens with the **core framework** — a short lecture and worked examples from Acemoglu, Laibson & List, supported by CORE — then unpacks it through guided discussion, and closes with a short **"Doing Economics" exercise on real data**. Browser-based simulations let students experiment with supply and demand, externalities, and game theory in real time; Indian Context essays and datasets ground the material locally; and an optional feature film and a Nobel-laureate case connect the framework to a popular story and to frontier scholarship.
-
-### Attendance &amp; Participation
-
-A **minimum of 75% attendance** is required to be eligible for the End-Term assessment, per FLAME University policy. Participation is graded on engagement in discussions, film screenings, and in-class activities — the goal is to think out loud, not to be "tested." Be kind and respectful when addressing others.
+This is a 2-credit course: approximately 2 hours of independent work per contact hour. The main workload is the problem sets (one per unit) and the end-term project. Each problem set is designed to be completable in 2–3 hours; it is not optional preparation — it is how you build the analytical chain that makes the final unit comprehensible.
 
 ### Assessments &amp; Late Submission
 
-- **Problem Sets (20%)** — four to five sets distributed across the semester; applied economic reasoning on the framework, worked scenarios, and real data.
-- **Mid-Term Examination (30%)** — covers the **micro half (Units 1–3)**; conceptual questions, short-answer problems, and data interpretation.
-- **End-Term Empirical Project (40%)** — a group "Doing Economics" study applying course concepts to a real-world question on real data, with a written report.
+- **Problem Sets (25%)** — six sets, one per unit; submitted individually. Focused on diagram work, numerical exercises (Solow steady state, IS–LM algebra), and short data interpretation.
+- **Mid-Term Examination (30%)** — covers Units 1–3; closed book; diagrams, short-answer, one data question.
+- **End-Term Macro Project (35%)** — group of 3–4; choose a macroeconomic episode (India or global); trace it through the IS–LM / AS–AD lens; submit a written report (1,500 words) and present for 10 minutes.
 
-**Deadlines are firm.** Late submissions lose **10% of the component's marks per day** and are not accepted more than three days past the deadline, except with a documented, valid reason discussed in advance.
+**Deadlines are firm.** Late problem sets lose **10% per day** and are not accepted more than three days past the deadline without prior approval.
 
 ### Academic Integrity
 
-**All work you submit must be your own.** Plagiarism, unauthorised collusion, fabrication of results, and contract cheating are serious violations handled under FLAME University's academic-integrity regulations. Whenever you draw on a source — a textbook, article, dataset, film, or website — cite it clearly and consistently. If you are unsure what needs a citation, ask before submitting.
+**All submitted work must be your own.** For the group project, every member is responsible for understanding the whole submission. Plagiarism, fabrication of data, and contract cheating are violations handled under FLAME University's academic-integrity regulations. Cite every source — data, textbook, article.
 
 ### Use of Generative AI
 
-Generative-AI tools may **not** be used to produce any part of your graded submissions — problem sets, the empirical project report, or exam answers — unless I explicitly permit it for a given task; doing otherwise is treated as an academic-integrity violation. You are, however, **encouraged to use AI for your own learning** — to explain difficult concepts, test your understanding, or explore ideas outside assessed work. AI tools make confident mistakes, so **verifying anything they tell you is your own responsibility**: treat their output as a starting point to check against the readings and lectures, never as an authoritative source.
+You may use AI tools to **understand** the theory — to ask "explain the LM curve to me" or "walk me through why IS slopes downward." You may **not** use AI to write any part of your problem sets, the mid-term, or the end-term project report; doing so is treated as an academic-integrity violation.
+
+Using AI as a tutor is especially valuable for this course, because the system-level connections are exactly the kind of thing AI can walk you through patiently. Use it, verify what it tells you against Abel, and come to class ready to discuss.
+
+### Communication &amp; Email Policy
+
+Before emailing, ask: *Can I find this in the syllabus, on MOODLE, or by asking a classmate?* Include **"ECON 211 Ideas in Economics"** in the subject line. I reply within 24 hours on working days.
 
 ### Student Wellbeing &amp; Accessibility
 
-**Your well-being matters more than any single grade.** Students with a disability or any condition affecting participation or assessment are entitled to **reasonable accommodations** — contact the relevant FLAME student-support office and me, in confidence, as early as possible. If personal, health, or financial difficulties are affecting your studies, please reach out; seeking help early will never count against you.
+**Your well-being matters more than any single grade.** Students with a disability or any condition affecting participation are entitled to reasonable accommodations — contact FLAME University student support and me, in confidence, as early in the semester as possible.
 
-## Modules &amp; Materials {#materials}
+### Electronics Policy
 
-The full course lives on the interactive site — every module has an overview, a self-assessment **quiz**, and resources, plus optional **film analysis** and **Nobel focus** pages for context. The **Indian Context** essays and **30+ browser simulations** are linked there too.
+Phones silenced and out of sight during class. Laptops used only for data exercises in class. No audio or video recording without explicit written permission.
+
+## Materials {#materials}
+
+Problem sets and lecture slides are posted on MOODLE after each unit. The IS–LM Lab (interactive browser tool built for ECON 202) is a recommended companion for Unit 6 — it lets you shift the IS and LM curves in real time and watch the equilibrium adjust.
 
 <table class="mc-sched mc-matrix">
   <thead>
-    <tr><th>Module</th><th>Overview</th><th>Film Analysis</th><th>Nobel Focus</th><th>Quiz</th></tr>
+    <tr><th>Unit</th><th>Slides</th><th>Problem Set</th><th>Data Exercise</th></tr>
   </thead>
   <tbody>
-    <tr><td colspan="5" style="background:var(--mc-soft);font-weight:700;color:var(--mc-blue);">◀ Micro half (→ ECON 201)</td></tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#cde0c9;"><span class="mod-no">U1</span><span class="mod-name">Choice, Preferences &amp; Strategy</span></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/02-incentives-behavior/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/02-incentives-behavior/film-analysis/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/02-incentives-behavior/nobel-focus/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/02-incentives-behavior/quiz/" target="_blank" rel="noopener">&#10003; Open</a></td>
+      <td class="mod-cell" style="--mc-c:#cde0c9;"><span class="mod-no">U1</span><span class="mod-name">Micro Foundations</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#a9d8de;"><span class="mod-no">U2</span><span class="mod-name">Firms, Markets &amp; Competition</span></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/03-markets-labor/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/03-markets-labor/film-analysis/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/03-markets-labor/nobel-focus/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/03-markets-labor/quiz/" target="_blank" rel="noopener">&#10003; Open</a></td>
+      <td class="mod-cell" style="--mc-c:#a9d8de;"><span class="mod-no">U2</span><span class="mod-name">Measuring the Economy</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#b7ddd0;"><span class="mod-no">U3</span><span class="mod-name">Externalities, Welfare &amp; Market Failure</span></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/06-environment-public/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/06-environment-public/film-analysis/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/06-environment-public/nobel-focus/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/06-environment-public/quiz/" target="_blank" rel="noopener">&#10003; Open</a></td>
-    </tr>
-    <tr><td colspan="5" style="background:var(--mc-soft);font-weight:700;color:var(--mc-blue);">▶ Macro half (→ ECON 202)</td></tr>
-    <tr>
-      <td class="mod-cell" style="--mc-c:#f5c9a6;"><span class="mod-no">U4</span><span class="mod-name">Measuring the Economy &amp; Development</span></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/04-poverty-inequality/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/04-poverty-inequality/film-analysis/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/04-poverty-inequality/nobel-focus/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/04-poverty-inequality/quiz/" target="_blank" rel="noopener">&#10003; Open</a></td>
+      <td class="mod-cell" style="--mc-c:#f5c9a6;"><span class="mod-no">U3</span><span class="mod-name">Output &amp; Growth</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#f7e3a1;"><span class="mod-no">U5</span><span class="mod-name">Growth &amp; Productivity</span></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/05-innovation-growth/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/05-innovation-growth/film-analysis/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/05-innovation-growth/nobel-focus/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/05-innovation-growth/quiz/" target="_blank" rel="noopener">&#10003; Open</a></td>
+      <td class="mod-cell" style="--mc-c:#f7e3a1;"><span class="mod-no">U4</span><span class="mod-name">Saving, Investment &amp; IS</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#f7cfd8;"><span class="mod-no">U6</span><span class="mod-name">Money, Finance &amp; Crises</span></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/01-economic-thinking/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/01-economic-thinking/film-analysis/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/01-economic-thinking/nobel-focus/" target="_blank" rel="noopener">&#10003; Open</a></td>
-      <td><a class="yes" href="https://ravikirannaik.github.io/ideas-in-economics/modules/01-economic-thinking/quiz/" target="_blank" rel="noopener">&#10003; Open</a></td>
+      <td class="mod-cell" style="--mc-c:#f7cfd8;"><span class="mod-no">U5</span><span class="mod-name">Money &amp; LM</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
+    </tr>
+    <tr>
+      <td class="mod-cell" style="--mc-c:#d8cfe8;"><span class="mod-no">U6</span><span class="mod-name">IS–LM / AS–AD — The Full System</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
+      <td><span class="na">&times;</span></td>
     </tr>
   </tbody>
 </table>
 
-<p style="margin-top:0.9rem;"><strong>Also on the course site:</strong>
-<a href="https://ravikirannaik.github.io/ideas-in-economics/indian-context/" target="_blank" rel="noopener">Indian Context essays</a> (informal economy · GST &amp; markets · NREGA &amp; poverty · Digital India · climate commons) ·
-<a href="https://ravikirannaik.github.io/ideas-in-economics/sims/" target="_blank" rel="noopener">interactive simulations</a> ·
-<a href="https://ravikirannaik.github.io/ideas-in-economics/glossary/" target="_blank" rel="noopener">glossary (120+ terms)</a>.</p>
+<small>All materials are posted after each unit is complete. The <a href="{{ '/teachings/macroeconomics-i/islm-lab/' | relative_url }}">IS–LM Lab ↗</a> is freely available now and highly recommended as a companion tool for Units 4–6.</small>
 
 <blockquote style="max-width:640px;margin:3rem auto 0;padding:0.25rem 0 0.25rem 1.25rem;border-left:3px solid var(--mc-blue);font-size:1.05rem;line-height:1.7;color:var(--mc-ink);">
-  <p style="margin:0 0 0.5rem;">Economic thinking is not a collection of facts to memorise. It is a lens — a way of looking at everyday situations and asking: what are the trade-offs? Who gains? Who loses? And what incentives are shaping behaviour?</p>
+  <p style="margin:0 0 0.5rem;">The whole is more than the sum of its parts. What makes macroeconomics hard is not the parts — it is seeing the whole.</p>
+  <span style="display:block;font-size:0.9rem;color:var(--mc-orange);">&mdash; paraphrasing Keynes, <em>The General Theory</em></span>
 </blockquote>
 
 </div>
