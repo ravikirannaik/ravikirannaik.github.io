@@ -161,17 +161,7 @@ This class is designed to be demanding — you are expected to engage with prima
 
 <p><em>All journal articles</em> (three per topic) will be provided at the start of the course and updated on <strong>MOODLE</strong>. Students are responsible for reading all assigned papers in full before the relevant session.</p>
 
-### Additional Readings {#additional-readings}
-
-<p><a href="https://economics.mit.edu/sites/default/files/inline-files/14_661_2026_ReadingList_Acemoglu.pdf" target="_blank" rel="noopener"><strong>▸ MIT 14.661 Labour Economics I — Reading List (Acemoglu, Fall 2026)</strong></a> — the gold-standard PhD reading list; use as a reference for going deeper on any topic covered in this course.</p>
-
-<p><a href="https://janstuhler.com/wp-content/uploads/2020/03/syllabus_stuhler_uc3m_2020_v2.pdf" target="_blank" rel="noopener"><strong>▸ Jan Stuhler PhD Labour Economics Syllabus (UC3M)</strong></a> — the best structured PhD syllabus in the field: foundations → inequality/mobility → local labour markets. Part I and II map directly onto this course.</p>
-
-<p><a href="{{ '/assets/pdf/teaching/labor-economics/ch1-slides.pdf' | relative_url }}" target="_blank" rel="noopener"><strong>▸ Chapter 1 — Introduction to Labour Economics (Slides)</strong></a> — opening lecture slides introducing the actors, facts, and core questions of the labour market.</p>
-
-<p><a href="https://economics.mit.edu/sites/default/files/inline-files/Lectures%20in%20Labor%20Economics.pdf" target="_blank" rel="noopener"><strong>▸ Acemoglu &amp; Autor — Lectures in Labor Economics (Full PDF)</strong></a> — free reference textbook from MIT covering the theoretical foundations of the entire course.</p>
-
-### Reading List by Topic
+### Reading List by Topic {#additional-readings}
 
 Three papers per topic: **Seminal** (the paper that established the question) · **Survey** (what the field knows) · **Recent Applied** (current best-practice empirical work). All papers distributed on MOODLE; DOIs/links added as the course progresses.
 
