@@ -3,7 +3,7 @@ title: Ideas in Economics (Doing Economics)
 description: A rigorous-but-accessible "Doing Economics" gateway at FLAME University — built on Acemoglu, Laibson & List with CORE's The Economy 2.0 for support, split evenly into a microeconomics half and a macroeconomics half, each unit worked with real data. Feature films and Nobel-winning research are optional enrichment. Builds the conceptual and empirical foundation for Microeconomics-I and Macroeconomics-I.
 term: 2 Credits · Level 100
 category: Undergraduate
-importance: 0
+importance: 3
 ---
 
 <style>

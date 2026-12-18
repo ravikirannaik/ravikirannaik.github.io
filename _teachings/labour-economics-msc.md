@@ -3,7 +3,7 @@ title: Labour Economics (MSc)
 description: MSc-level Labour Economics at FLAME University — labour supply and demand, human capital, wage structure, discrimination, unions, and unemployment, anchored in applied empirical research with three assigned readings per topic.
 term: Spring 2027
 category: Postgraduate
-importance: 3
+importance: 1
 course_nav: false
 ---
 
