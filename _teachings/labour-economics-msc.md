@@ -4,6 +4,7 @@ description: MSc-level Labour Economics at FLAME University — labour supply an
 term: Spring 2027
 category: Postgraduate
 importance: 3
+course_nav: false
 ---
 
 <div class="macro-outline" markdown="1">
