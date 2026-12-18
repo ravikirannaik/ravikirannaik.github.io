@@ -106,7 +106,7 @@ ninja.data = [{
               window.location.href = "/teachings/gender-economics/";
             },},{id: "teachings-ideas-in-economics",
           title: 'Ideas in Economics',
-          description: "A foundational &quot;Ideas in Economics&quot; course at FLAME University — built around understanding how the economy works as a whole. Mostly macroeconomics (GDP, growth, employment, money, inflation, crises) with just enough microeconomics to understand why markets and prices matter.",
+          description: "A foundational course for first-year students at FLAME University — built around understanding the economy as a whole, through its history, institutions, theories, and the big challenges of our time. Organised around the Economy Studies Building Blocks framework.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/ideas-in-economics/";
             },},{id: "teachings-labor-economics",
