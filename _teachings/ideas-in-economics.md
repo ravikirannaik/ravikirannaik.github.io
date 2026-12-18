@@ -1,6 +1,6 @@
 ---
 title: Ideas in Economics
-description: A foundational "Ideas in Economics" course at FLAME University — built around understanding how the economy works as a whole. Mostly macroeconomics (GDP, growth, employment, money, inflation, crises) with just enough microeconomics to understand why markets and prices matter.
+description: A foundational course for first-year students at FLAME University — built around understanding the economy as a whole, through its history, institutions, theories, and the big challenges of our time. Organised around the Economy Studies Building Blocks framework.
 term: 2 Credits · Level 100
 category: Undergraduate
 importance: 3
@@ -44,7 +44,7 @@ course_nav: false
 | **Prerequisites** | None |
 | **Program** | Under-Graduate |
 | **Internal Assessment** | 60% (Mid-Term, Problem Sets, Participation) |
-| **End-Term Empirical Project** | 40% |
+| **End-Term Project** | 40% |
 | **Instructor** | Dr. Ravikiran Naik |
 | **Contact** | [ravikiran.naik@flame.edu.in](mailto:ravikiran.naik@flame.edu.in) · +91-20-6790-6121 |
 | **Office** | Room 108, Amrita Shergill Building |
@@ -53,21 +53,22 @@ course_nav: false
 <small>*I reserve the right to make changes to this syllabus, including topics and due dates. Any changes will be announced as early as possible. Students are expected to read this outline in full.*</small>
 
 <p class="macro-lede">
-Why do some countries grow rich while others stay poor? Why does unemployment rise when the central bank raises interest rates? Why does printing money eventually cause inflation? This course is an introduction to <strong>the economy as a whole</strong> — how millions of people, firms, and governments interact to produce the aggregate outcomes we read about in the news. It starts with a short foundation in how markets and prices work, then spends most of its time on the big macroeconomic questions: output, employment, money, inflation, growth, and crises. No prior economics knowledge is required. No calculus. Just ideas, evidence, and an honest look at how the economy actually works.
+What is the economy? Why do some countries grow rich while others stay poor? Who decides what gets produced, who gets paid, and how the gains are shared? This course starts at the very beginning — with the economy as a whole: what it is, how it is embedded in society and nature, how it has changed throughout history, and how economists think about it. Rather than rushing to diagrams and formulas, we spend time asking the right questions first. We look at India's own economy in real numbers. We trace the history of economic ideas from Adam Smith to Keynes to today. And we end by turning those ideas on the biggest challenges of our time — inequality, climate, unemployment, and poverty. No prior economics knowledge is required. No calculus. Just ideas, evidence, and an honest look at how the economy actually works.
 </p>
 
 ## Teaching Philosophy {#teaching-philosophy}
 
-I teach economics as a way of understanding the world, not a set of formulas to memorise. This course is built around questions: big, real, sometimes uncomfortable questions about why the economy produces the outcomes it does. We answer them with two tools — **theoretical frameworks** (simple models that isolate what matters) and **real data** (Indian wherever possible). Every unit applies both tools to something you have read about or lived through. The goal is not to give you the "right" answer to every economic question, but to give you the vocabulary, the frameworks, and the evidence-reading habits to form your own reasoned view.
+This course is organised around the [Economy Studies](https://www.economystudies.com) framework developed by de Muijnck and Tieleman — ten building blocks for a richer economics education, one that starts with the real world rather than abstract models. Rather than beginning with supply-and-demand curves, we begin by asking: *what is the economy, and why does it matter?* Economic theory and data come in as tools to answer real questions, not as ends in themselves. The Indian economy is our running case study throughout — because an economist who cannot read their own economy is an armchair academic. By the end, you should feel grounded in the subject-matter of economics — ready to engage seriously with the more technical courses to come.
 
 ## Objectives
 
 <ul class="pills">
-<li>Understand how markets co-ordinate economic activity — and when and why they fail to do so.</li>
-<li>Learn the key macroeconomic concepts — GDP, inflation, unemployment, growth — and what the numbers actually measure.</li>
-<li>Grasp how the goods market, the money market, and the labour market connect to produce aggregate outcomes.</li>
-<li>Apply economic reasoning to contemporary Indian and global issues — informality, inflation, inequality, development.</li>
-<li>Read and interpret basic economic data: a growth chart, a CPI release, an unemployment figure.</li>
+<li>Develop a feeling for economic matters: what the economy is, how it is embedded in society and the natural world, and why its study matters.</li>
+<li>Get to know India's economy through its key indicators, major institutions, and dominant sectors.</li>
+<li>Understand how economies have evolved through history — from pre-colonial India to the 1991 liberalisation and beyond.</li>
+<li>Learn how economies are organised: through markets, firms, states, and common institutions — and when each mode of organisation fits best.</li>
+<li>Survey the main economic theories as lenses — neoclassical, Keynesian, institutional, feminist, ecological — and understand what each illuminates and what it leaves out.</li>
+<li>Apply economic ideas to the defining challenges of today: inequality, climate change, unemployment, and poverty — and explore what proposals exist to address them.</li>
 </ul>
 
 ## Course Outcomes
@@ -75,37 +76,37 @@ I teach economics as a way of understanding the world, not a set of formulas to 
 By the end of the course, students should be able to:
 
 <ul class="pills">
-<li>Explain how supply and demand determine prices and why market equilibrium can break down.</li>
-<li>Define GDP, real vs. nominal, the CPI, and the unemployment rate — and explain what each measures and misses.</li>
-<li>Describe the aggregate production function and explain what drives long-run growth using the Solow model.</li>
-<li>Explain how saving and investment determine goods-market equilibrium and why fiscal policy shifts that equilibrium.</li>
-<li>Explain the demand for money, the role of the central bank, and the long-run link between money growth and inflation.</li>
-<li>Sketch the IS–LM diagram and explain what it shows about the joint equilibrium of the goods and money markets.</li>
+<li>Define the economy and explain how it is embedded in social and ecological systems.</li>
+<li>Read and interpret key economic indicators for India — GDP growth, CPI, unemployment rate, Gini coefficient — and explain what each measures and misses.</li>
+<li>Narrate the broad sweep of India's economic history: colonial extraction, post-independence planning, and the 1991 liberalisation.</li>
+<li>Distinguish between markets, firms, states, and commons as modes of economic organisation and explain when each is appropriate.</li>
+<li>Explain the core insights of at least three distinct economic theories and identify what kinds of questions each is best suited to answer.</li>
+<li>Identify a real-world economic problem, propose a policy response grounded in course ideas, and articulate the values behind it.</li>
 </ul>
 
 ## Course Units {#schedule}
 
-Six units across 18 contact hours. Unit 1 is the micro foundation — just enough to understand why prices matter before we move to the aggregate economy. Units 2–6 build the macroeconomic system piece by piece: measurement, growth, saving and investment, money, and finally how it all connects. Each unit includes a **theory core**, a **data exercise** (Indian data wherever possible), and an optional **film and economist case**.
+Six units across 18 contact hours, each corresponding to one or two Economy Studies Building Blocks. We move from the big picture inward — starting with *what is the economy and why study it*, then grounding that in India's real numbers and history, then asking *how is it organised and how do economists think about it*, and ending with the question that matters most: *what can be done about the economy's biggest failures*. Each unit includes a **discussion question**, a **data or text exercise** (India-grounded wherever possible), and a **recommended read**.
 
 <table class="mc-sched">
   <thead>
-    <tr><th>Unit</th><th>What you will learn · core ideas · data</th></tr>
+    <tr><th>Unit</th><th>What you will learn · core ideas · activities</th></tr>
   </thead>
   <tbody>
-    <tr><td>Unit 1</td><td class="mod-cell" style="--mc-c:#cde0c9;"><span class="mod-head"><span class="mod-name">How Markets Work — Prices, Supply &amp; Demand</span><span class="mod-hours">3 hours · micro foundation</span></span><ul><li>Scarcity and choice; the economist's approach to decisions</li><li>Supply and demand: how prices emerge from the interaction of buyers and sellers; market equilibrium</li><li>When markets fail: externalities, public goods, and the case for policy — and why this matters at the aggregate level</li><li><strong>📊 Data:</strong> plot daily onion prices (Agmarknet) during the 2019–20 price spike; explain the demand–supply story behind the headline</li></ul><span class="mod-film"><span class="tag">📖 Read</span>CORE Unit 1 (the capitalist revolution) · Begg Ch 1–3 (markets &amp; prices) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>The Undercover Economist</em> (Harford) · Krugman</span></td></tr>
-    <tr><td>Unit 2</td><td class="mod-cell" style="--mc-c:#a9d8de;"><span class="mod-head"><span class="mod-name">Measuring the Economy — GDP, Inflation &amp; Unemployment</span><span class="mod-hours">3 hours</span></span><ul><li>What GDP measures — and what it misses: the household economy, informality, environmental damage</li><li>Real vs. nominal GDP; the GDP deflator; why the distinction matters when comparing growth across time</li><li>Inflation and the CPI: how prices are measured, what drives them, who bears the cost</li><li>Unemployment: the unemployment rate, the LFPR, frictional vs. structural vs. cyclical — and India's unusual labour-market picture</li><li><strong>📊 Data:</strong> download India's quarterly GDP growth (MoSPI) and CPI (RBI); plot them side by side 2015–24 and identify the COVID shock</li></ul><span class="mod-film"><span class="tag">📖 Read</span>CORE Unit 13 (measuring the macroeconomy) · Begg Ch 20–22 (national accounts &amp; inflation) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>Slumdog Millionaire</em> · Banerjee &amp; Duflo</span></td></tr>
-    <tr><td>Unit 3</td><td class="mod-cell" style="--mc-c:#f5c9a6;"><span class="mod-head"><span class="mod-name">Output &amp; Long-Run Growth</span><span class="mod-hours">3 hours</span></span><ul><li>The aggregate production function: how labour, capital, and technology combine to produce output</li><li>Capital accumulation and the Solow steady state: why investment drives growth but runs into diminishing returns</li><li>What the Solow model explains: convergence, the role of institutions, why technology (TFP) is the engine of long-run growth</li><li>The Indian growth story: 1991 liberalisation, the IT revolution, and what drove the sustained rise in living standards</li><li><strong>📊 Data:</strong> plot India vs. China vs. South Korea GDP per capita since 1960 (Maddison / Our World in Data); discuss convergence</li></ul><span class="mod-film"><span class="tag">📖 Read</span>CORE Unit 2 (technology &amp; growth) · Begg Ch 23 (economic growth) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>Moneyball</em> · Solow · data-driven decisions</span></td></tr>
-    <tr><td>Unit 4</td><td class="mod-cell" style="--mc-c:#f7e3a1;"><span class="mod-head"><span class="mod-name">Saving, Investment &amp; the Goods Market</span><span class="mod-hours">3 hours</span></span><ul><li>The consumption and saving decision: why households save, what determines how much, and why the real interest rate matters</li><li>Investment: firms invest when the return exceeds the cost of borrowing; a rise in the interest rate lowers investment</li><li>Goods-market equilibrium: in a closed economy, saving must equal investment — the IS condition</li><li>Fiscal policy: government spending shifts the goods-market equilibrium; deficits crowd out private investment</li><li><strong>📊 Data:</strong> plot India's household saving rate and gross fixed capital formation (% of GDP) from RBI 2000–24; identify the post-COVID investment recovery</li></ul><span class="mod-film"><span class="tag">📖 Read</span>CORE Unit 10 (credit market) · Begg Ch 25 (IS–LM introduction) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>It's a Wonderful Life</em> · financial intermediation</span></td></tr>
-    <tr><td>Unit 5</td><td class="mod-cell" style="--mc-c:#f7cfd8;"><span class="mod-head"><span class="mod-name">Money, Banking &amp; Inflation</span><span class="mod-hours">3 hours</span></span><ul><li>What money is and why it exists; the functions of money; broad money (M3) vs. the monetary base</li><li>How banks create money: the deposit multiplier; why the money supply is not just the notes in circulation</li><li>Money demand and the interest rate; asset-market equilibrium — the LM condition in plain language</li><li>The central bank (the RBI): the repo rate, open market operations, and inflation targeting</li><li>The Quantity Theory: in the long run, money growth → inflation; why hyperinflation is always a monetary phenomenon</li><li><strong>📊 Data:</strong> plot RBI repo rate, M3 growth, and CPI inflation 2010–24; identify the post-COVID tightening cycle and the lag between money supply and prices</li></ul><span class="mod-film"><span class="tag">📖 Read</span>CORE Unit 10 (money &amp; banking) · Begg Ch 26 (money &amp; monetary policy) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>The Big Short</em> · money, credit, and systemic risk</span></td></tr>
-    <tr><td>Unit 6</td><td class="mod-cell" style="--mc-c:#d8cfe8;"><span class="mod-head"><span class="mod-name">The Economy as a System — Crises, Policy &amp; How It All Connects</span><span class="mod-hours">3 hours</span></span><ul><li>IS + LM together: a plain-language introduction to general equilibrium — goods and money markets clearing simultaneously</li><li>What happens when they don't: recessions, unemployment, inflation — the business cycle as a system going out of balance</li><li>Policy responses: how fiscal and monetary policy shift the equilibrium — and their limits</li><li>Two crises as case studies: the 2008 global financial crisis and the 2020 COVID shock — what triggered them, how they spread, and how governments responded</li><li>The Indian story 2020–24: fiscal stimulus, RBI rate cuts, inflation, and the tightening cycle</li><li><strong>📊 Data:</strong> trace India's macro aggregates through the COVID shock and recovery (GDP, unemployment, CPI, repo rate) — build a one-page data dashboard in a spreadsheet</li></ul><span class="mod-film"><span class="tag">📖 Read</span>CORE Unit 14 (unemployment &amp; fiscal policy) · Unit 15 (inflation &amp; central banks) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>Inside Job</em> · the 2008 crisis in real time</span></td></tr>
+    <tr><td>Unit 1</td><td class="mod-cell" style="--mc-c:#f7e3a1;"><span class="mod-head"><span class="mod-name">What Is the Economy? — BB1: Introducing the Economy</span><span class="mod-hours">3 hours · the big picture</span></span><ul><li>Defining the economy: the systems through which societies provision themselves — resource extraction, production, distribution, consumption, waste disposal</li><li>How the economy is embedded in society and nature: care work, ecological limits, the informal economy</li><li>Why studying the economy matters: goals of economic life (abundance, equity, sustainability) and how we measure them — GDP, HDI, the Gini coefficient, the Happy Planet Index</li><li>The main societal challenges of our time: inequality, climate change, financial instability, unemployment — and the economist's role in addressing them</li><li><strong>💬 Discussion:</strong> trace one day of your economic life — buying food, riding to campus, charging your phone. Who produced each good? Who was paid? What was left out?</li><li><strong>📊 Data:</strong> compare India's GDP per capita, HDI, and Gini coefficient with four other countries (World Bank) — what does GDP capture that HDI misses, and vice versa?</li></ul><span class="mod-film"><span class="tag">📖 Read</span>CORE Unit 1 (the capitalist revolution) · Chang Ch 1 (why economics matters) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>Explained: The Stock Market</em> (Netflix, 2018) · what the economy looks like from the news</span></td></tr>
+    <tr><td>Unit 2</td><td class="mod-cell" style="--mc-c:#a9d8de;"><span class="mod-head"><span class="mod-name">Know India's Economy — BB2: Know Your Own Economy</span><span class="mod-hours">3 hours</span></span><ul><li>Key indicators in six categories: Production (GDP, inflation, unemployment), Finance (money supply, debt, capital flows), Wellbeing (HDI, happiness), Inequality (Gini, wage shares), Nature &amp; Resources (carbon footprint, land degradation), Demography (urbanisation, age structure, migration)</li><li>India's major institutions: the Reserve Bank of India, the Ministry of Finance, SEBI, NITI Aayog, the Planning Commission (abolished 2015) — who does what?</li><li>India's economic sectors: the agriculture–services divide, the informal economy (accounting for ~90% of employment), the IT and manufacturing sectors</li><li>The question of economic power: which groups in India are relatively powerful, and what gives them that power?</li><li><strong>📊 Data:</strong> download India's quarterly GDP growth (MoSPI) and CPI (RBI DBIE) 2015–2024; plot them together and identify the COVID shock, the inflation surge, and the recovery</li><li><strong>Exercise:</strong> each student picks one RBI or World Bank statistical release, reads one table, and explains one number in plain language to the class</li></ul><span class="mod-film"><span class="tag">📖 Read</span>CORE Unit 13 (measuring the macroeconomy) · Chang Ch 10 (the Indian economy in numbers) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>India's Growth Story</em> — RBI Annual Report overview</span></td></tr>
+    <tr><td>Unit 3</td><td class="mod-cell" style="--mc-c:#f5c9a6;"><span class="mod-head"><span class="mod-name">How Did We Get Here? — BB3: Economic History</span><span class="mod-hours">3 hours</span></span><ul><li>Why economic history matters: "Nobody can hope to understand the economic phenomena of any epoch who has not an adequate command of the historical facts" — Schumpeter (1954)</li><li>Pre-colonial India: agrarian structures, trade networks, craft industries, the textile economy</li><li>Colonial extraction: deindustrialisation, the drain of wealth, the railway-trade link, famines as economic events</li><li>Post-independence development state: the five-year plans, the licence raj, public-sector investment, and what it achieved</li><li>1991 and beyond: the balance-of-payments crisis, liberalisation, the IT revolution, and the new inequality it brought with it</li><li><strong>📊 Data:</strong> plot India's GDP per capita (Maddison Project) from 1870 to 2020 — identify colonial stagnation, post-independence acceleration, and the 1991 inflection</li><li><strong>💬 Discussion:</strong> was the 1991 liberalisation a rupture or a continuation? What did it change, and for whom?</li></ul><span class="mod-film"><span class="tag">📖 Read</span>Panagariya <em>India: The Emerging Giant</em> Ch 1–2 · Roy <em>Economic History of India</em> Ch 1 &nbsp;·&nbsp; <span class="tag">🎬 Optional</span>Nehru's <em>Tryst with Destiny</em> speech, 1947 — read as an economic document</span></td></tr>
+    <tr><td>Unit 4</td><td class="mod-cell" style="--mc-c:#cde0c9;"><span class="mod-head"><span class="mod-name">How Is the Economy Organised? — BB5 &amp; BB6: Organisations, Mechanisms &amp; Political-Economic Systems</span><span class="mod-hours">3 hours</span></span><ul><li>Three modes of economic coordination: markets (prices and competition), firms (hierarchy and authority), states (regulation, public provision, redistribution) — and a fourth: commons (collective self-governance)</li><li>When markets work well and when they fail: externalities, public goods, market power, information problems — with Indian examples (onion prices, electricity distribution, MSP procurement)</li><li>What firms actually do: how corporations, cooperatives, and self-employment differ in structure, incentive, and social consequence</li><li>The state's economic roles: fiscal policy, monetary policy, regulation, social insurance — India's welfare architecture (MGNREGA, PDS, Ayushman Bharat)</li><li>Varieties of capitalism: how different countries organise the market-state relationship — the Nordic model, East Asian developmentalism, India's mixed economy</li><li><strong>💬 Discussion:</strong> should healthcare and education be organised as markets, by the state, or as commons? What does the Indian record tell us?</li></ul><span class="mod-film"><span class="tag">📖 Read</span>CORE Unit 2 (the firm) · Ostrom <em>Governing the Commons</em> Ch 1 (excerpt) · Chang Ch 5 (industry policy) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>An Inconvenient Truth</em> (2006) · market failure and externalities at scale</span></td></tr>
+    <tr><td>Unit 5</td><td class="mod-cell" style="--mc-c:#d8cfe8;"><span class="mod-head"><span class="mod-name">How Do Economists Think? — BB4 &amp; BB8: History of Economic Thought &amp; Economic Theories</span><span class="mod-hours">3 hours</span></span><ul><li>A brief history of economic ideas: Smith and the market; Ricardo and distribution; Marx and class conflict; Marshall and the marginalist revolution; Keynes and aggregate demand; Friedman and monetarism; Sen and capabilities</li><li>Theories as lenses, not as truth: each theory highlights some aspects of economic reality and obscures others — the choice of theory is itself a value judgement</li><li>Four theoretical perspectives in brief: (1) <em>Neoclassical</em> — rational agents, market equilibrium, prices as signals; (2) <em>Keynesian</em> — aggregate demand, unemployment equilibria, the role of expectations; (3) <em>Institutional</em> — rules, habits, power, and history shape outcomes; (4) <em>Ecological</em> — the economy as embedded in physical limits, the impossibility of infinite growth</li><li>Feminist economics: unpaid care work, gendered labour markets, beyond the rational-man assumption</li><li><strong>💬 Discussion:</strong> whose economic problem does each theory solve best? Who does it leave out?</li></ul><span class="mod-film"><span class="tag">📖 Read</span>Chang <em>Economics: The User's Guide</em> Ch 4 (economic theories) · Keynes <em>General Theory</em> preface (2 pages) · Waring <em>If Women Counted</em> Ch 1 (excerpt) &nbsp;·&nbsp; <span class="tag">🎬 Optional</span>BBC <em>Masters of Money</em> — Keynes and Hayek episodes</span></td></tr>
+    <tr><td>Unit 6</td><td class="mod-cell" style="--mc-c:#f7cfd8;"><span class="mod-head"><span class="mod-name">Economics for a Better World — BB9 &amp; BB10: Problems, Proposals &amp; Values</span><span class="mod-hours">3 hours</span></span><ul><li>The economy's three biggest current failures: (1) <em>Inequality</em> — why it has risen, what it does to social cohesion and growth, what can be done; (2) <em>Climate</em> — carbon pricing, green investment, just transition; (3) <em>Unemployment and informality</em> — the Indian jobs crisis, the gig economy, social protection proposals</li><li>How economists analyse problems and work up proposals: the policy analysis cycle — identify the market failure, identify the best available tool, assess distributional consequences, check political feasibility</li><li>Values in economics: every policy involves a trade-off between competing goals — efficiency vs. equity, growth vs. sustainability, freedom vs. security. Economists do not stand outside these choices</li><li>The economist's role in society: adviser, critic, policy-maker — with humility about what models can and cannot tell us</li><li><strong>End-term project presentations:</strong> each group presents their chosen economic problem, their evidence, and their proposal</li></ul><span class="mod-film"><span class="tag">📖 Read</span>CORE Unit 19 (inequality) · Piketty <em>Capital in the Twenty-First Century</em> introduction · Raworth <em>Doughnut Economics</em> Ch 1 &nbsp;·&nbsp; <span class="tag">🎬 Optional</span><em>Inequality for All</em> (2013, Robert Reich) · the politics of economic inequality</span></td></tr>
   </tbody>
 </table>
 
-<p style="margin-top:0.9rem;"><em>Total contact hours: 18.</em> Each unit includes a data exercise. The end-term project asks you to apply the course framework to one real macroeconomic question on Indian or global data.</p>
+<p style="margin-top:0.9rem;"><em>Total contact hours: 18.</em> Each unit includes a discussion exercise and a data or text activity. The end-term project asks you to apply the course framework to one real economic problem — identifying what it is, why it exists, and what might be done about it.</p>
 
 ## Grading
 
-The course rewards engagement with ideas and evidence across the whole semester. Problem sets build your economic reasoning unit by unit; the mid-term tests conceptual understanding of the first three units; the end-term project asks you to apply everything to a real question on real data.
+The course rewards engagement with ideas and evidence across the whole semester. Problem sets build your economic reasoning unit by unit; the mid-term tests your understanding of the economy's structure and history; the end-term project asks you to put the course's ideas to work on a real problem.
 
 <div class="mc-grade-wrap">
   <div class="mc-chart">
@@ -113,7 +114,7 @@ The course rewards engagement with ideas and evidence across the whole semester.
     <div class="mc-donut-wrap">
       <div class="mc-donut"><span class="mc-donut-c"><b>60/40</b><small>CIA · Project</small></span></div>
       <ul class="mc-legend">
-        <li><span class="sw" style="background:#f7e3a1;"></span> End-Term Empirical Project <span class="pct">40%</span></li>
+        <li><span class="sw" style="background:#f7e3a1;"></span> End-Term Project <span class="pct">40%</span></li>
         <li><span class="sw" style="background:#a9d8de;"></span> Mid-Term Examination <span class="pct">25%</span></li>
         <li><span class="sw" style="background:#cde0c9;"></span> Problem Sets <span class="pct">25%</span></li>
         <li><span class="sw" style="background:#d8cfe8;"></span> Class Participation <span class="pct">10%</span></li>
@@ -137,32 +138,32 @@ The course rewards engagement with ideas and evidence across the whole semester.
 <table class="mc-sched" style="max-width:640px;margin-top:1.3rem;">
   <thead><tr><th>Component</th><th>Weight</th><th>Coverage</th></tr></thead>
   <tbody>
-    <tr><td>End-Term Empirical Project</td><td>40%</td><td style="white-space:normal;">Group project: pick one macroeconomic question (Indian or global); find the data; apply the course framework; write a 1,000-word brief and present for 5 minutes.</td></tr>
-    <tr><td>Mid-Term Examination</td><td>25%</td><td style="white-space:normal;">Units 1–3; short conceptual questions and one data-reading exercise; no calculus.</td></tr>
-    <tr><td>Problem Sets</td><td>25%</td><td style="white-space:normal;">One short set per unit — a mix of conceptual questions and a guided data exercise on the unit dataset.</td></tr>
-    <tr><td>Class Participation</td><td>10%</td><td style="white-space:normal;">Active engagement in discussion — asking questions, connecting the unit's ideas to something you read or observed.</td></tr>
+    <tr><td>End-Term Project</td><td>40%</td><td style="white-space:normal;">Group project (2–3 students): choose one real economic problem (Indian or global); gather evidence; apply the course's ideas; write a 1,000-word brief and present for 5 minutes in Unit 6.</td></tr>
+    <tr><td>Mid-Term Examination</td><td>25%</td><td style="white-space:normal;">Units 1–3; short conceptual questions, one data-reading exercise, and one discussion question; no calculus.</td></tr>
+    <tr><td>Problem Sets</td><td>25%</td><td style="white-space:normal;">One short set per unit — a mix of conceptual questions, a text exercise, and a guided data task using the unit's dataset.</td></tr>
+    <tr><td>Class Participation</td><td>10%</td><td style="white-space:normal;">Active engagement in discussion — asking questions, connecting the unit's ideas to something you read or observed, pushing back on an argument.</td></tr>
   </tbody>
 </table>
 
 ## Readings &amp; Resources {#readings}
 
-The course uses CORE's *The Economy 2.0* as the primary text — it is free, open access, written for first-year students, and explicitly organised around big real-world questions rather than chapters of theory. Begg et al. sits alongside it as a compact theory reference. Both are assigned selectively; you do not need to read either cover to cover.
+The course uses two books — CORE's *The Economy 2.0* as the data-and-theory backbone, and Ha-Joon Chang's *Economics: The User's Guide* as the accessible introduction to economic theories and history. Both are written for a general audience and explicitly designed to be read critically rather than accepted uncritically. The Economy Studies framework (de Muijnck &amp; Tieleman) is the course's organising spine.
 
-<div class="mc-book"><div class="mc-book-body"><span class="tag req">Primary</span><p style="margin:0;"><a href="https://www.core-econ.org/the-economy/" target="_blank" rel="noopener"><strong>CORE — The Economy 2.0</strong></a> (free, open access). Built around questions, not chapters. Units 1, 2, 10, 13, 14, and 15 are assigned across this course. India-aware, development-sensitive, data-first. The model for how introductory economics should be taught.</p></div></div>
+<div class="mc-book"><div class="mc-book-body"><span class="tag req">Primary</span><p style="margin:0;"><a href="https://www.core-econ.org/the-economy/" target="_blank" rel="noopener"><strong>CORE — The Economy 2.0</strong></a> (free, open access). Built around questions, not chapters. Explicitly organised around big real-world questions — why some countries are rich, what causes unemployment, how money is created. India-aware, development-sensitive, data-first. Units 1, 2, 10, 13, 14, 19 are assigned across this course.</p></div></div>
 
-<div class="mc-book"><div class="mc-book-body"><span class="tag req">Support</span><p style="margin:0;"><strong>Economics</strong> — Begg, Vernasca, Fischer &amp; Dornbusch, McGraw-Hill. The theory reference: clean diagrams, clear derivations, standard exam-style treatment. Used as a companion for the measurement, growth, money, and IS–LM units.</p></div></div>
+<div class="mc-book"><div class="mc-book-body"><span class="tag req">Framework</span><p style="margin:0;"><strong>Economy Studies</strong> — Sander de Muijnck &amp; Joris Tieleman (Amsterdam University Press, 2021; CC-BY, free online). The organising framework for this course. Part II: Building Blocks (chapters BB1–BB10) maps directly to our six units. Readable as individual chapters — you do not need the whole book.</p></div></div>
 
-<div class="mc-book"><div class="mc-book-body"><span class="tag ref">Reader</span><p style="margin:0;"><strong>Poor Economics</strong> — Abhijit Banerjee &amp; Esther Duflo (2011). Recommended cover-to-cover reading alongside Unit 2 — the best book-length demonstration that economic questions about the poor are answered with data, not ideology.</p></div></div>
+<div class="mc-book"><div class="mc-book-body"><span class="tag ref">Reader</span><p style="margin:0;"><strong>Economics: The User's Guide</strong> — Ha-Joon Chang (Pelican, 2014). The most accessible overview of what economics is, where the main schools of thought come from, and what they each get right and wrong. Assigned in Units 1 and 5. Recommended cover-to-cover.</p></div></div>
 
 ### Key data sources
 
 - **MoSPI** — GDP, national accounts, CPI: [mospi.gov.in](https://www.mospi.gov.in/)
 - **RBI DBIE** — money supply (M3), repo rate, inflation, saving rate: [dbie.rbi.org.in](https://dbie.rbi.org.in/)
-- **Agmarknet** — daily commodity prices across Indian mandis: [agmarknet.gov.in](https://agmarknet.gov.in/)
-- **Our World in Data / Maddison** — long-run GDP per capita cross-country: [ourworldindata.org](https://ourworldindata.org/)
-- **World Bank Open Data** — global development indicators: [data.worldbank.org](https://data.worldbank.org/)
+- **World Bank Open Data** — global development indicators including HDI and Gini: [data.worldbank.org](https://data.worldbank.org/)
+- **Our World in Data / Maddison Project** — long-run GDP per capita cross-country: [ourworldindata.org](https://ourworldindata.org/)
+- **UNDP Human Development Reports** — HDI, inequality-adjusted HDI, gender development index: [hdr.undp.org](https://hdr.undp.org/)
 
-<small>Tooling is light — spreadsheets (Excel or Google Sheets) are enough for all data exercises. A gentle optional introduction to Python is offered for the keen.</small>
+<small>Tooling is light — spreadsheets (Excel or Google Sheets) are enough for all data exercises. Reading charts and tables is a skill this course builds from Unit 2 onward.</small>
 
 ## Course Policies {#course-policies}
 
@@ -174,13 +175,13 @@ The course uses CORE's *The Economy 2.0* as the primary text — it is free, ope
 
 ### Workload
 
-This is a 2-credit course: approximately 2 hours of independent reading and problem-set work per contact hour. The main workload is reading selectively from CORE, completing the problem sets, and working steadily on the end-term project rather than leaving it to the last week.
+This is a 2-credit course: approximately 2 hours of independent reading and problem-set work per contact hour. The main workload is reading selectively from CORE and Chang, completing the problem sets, and working steadily on the end-term project rather than leaving it to the last week.
 
 ### Assessments &amp; Late Submission
 
-- **Problem Sets (25%)** — six short sets, one per unit; individual submission. Each includes guided conceptual questions and a data exercise using the unit dataset.
+- **Problem Sets (25%)** — six short sets, one per unit; individual submission. Each includes guided conceptual questions and a data or text exercise using the unit material.
 - **Mid-Term Examination (25%)** — covers Units 1–3; in class; conceptual questions, short-answer, one data interpretation; no calculus.
-- **End-Term Empirical Project (40%)** — group of 2–3; one macroeconomic question, real data, written brief (1,000 words), 5-minute presentation.
+- **End-Term Project (40%)** — group of 2–3; one real economic problem, evidence-based brief (1,000 words), 5-minute presentation in Unit 6.
 
 **Deadlines are firm.** Late problem sets lose **10% per day** and are not accepted more than three days past the deadline without a documented, valid reason discussed with me in advance.
 
@@ -190,7 +191,7 @@ This is a 2-credit course: approximately 2 hours of independent reading and prob
 
 ### Use of Generative AI
 
-You may use AI tools to **understand ideas** — to ask "explain the multiplier to me" or "why does saving equal investment in a closed economy?" You may **not** use AI to write any part of your problem sets, the mid-term, or the project report; doing so is treated as an academic-integrity violation. AI makes confident mistakes — always verify what it tells you against the readings.
+You may use AI tools to **understand ideas** — to ask "explain what a Gini coefficient measures" or "why did India liberalise in 1991?" You may **not** use AI to write any part of your problem sets, the mid-term, or the project report; doing so is treated as an academic-integrity violation. AI makes confident mistakes — always verify what it tells you against the readings.
 
 ### Communication &amp; Email Policy
 
@@ -214,37 +215,37 @@ Problem sets and slides are posted on MOODLE after each unit. All data exercises
   </thead>
   <tbody>
     <tr>
-      <td class="mod-cell" style="--mc-c:#cde0c9;"><span class="mod-no">U1</span><span class="mod-name">Markets, Prices &amp; Supply–Demand</span></td>
+      <td class="mod-cell" style="--mc-c:#f7e3a1;"><span class="mod-no">U1</span><span class="mod-name">What Is the Economy?</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#a9d8de;"><span class="mod-no">U2</span><span class="mod-name">GDP, Inflation &amp; Unemployment</span></td>
+      <td class="mod-cell" style="--mc-c:#a9d8de;"><span class="mod-no">U2</span><span class="mod-name">Know India's Economy</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#f5c9a6;"><span class="mod-no">U3</span><span class="mod-name">Output &amp; Long-Run Growth</span></td>
+      <td class="mod-cell" style="--mc-c:#f5c9a6;"><span class="mod-no">U3</span><span class="mod-name">How Did We Get Here?</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#f7e3a1;"><span class="mod-no">U4</span><span class="mod-name">Saving, Investment &amp; the Goods Market</span></td>
+      <td class="mod-cell" style="--mc-c:#cde0c9;"><span class="mod-no">U4</span><span class="mod-name">How Is the Economy Organised?</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#f7cfd8;"><span class="mod-no">U5</span><span class="mod-name">Money, Banking &amp; Inflation</span></td>
+      <td class="mod-cell" style="--mc-c:#d8cfe8;"><span class="mod-no">U5</span><span class="mod-name">How Do Economists Think?</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
     </tr>
     <tr>
-      <td class="mod-cell" style="--mc-c:#d8cfe8;"><span class="mod-no">U6</span><span class="mod-name">Crises, Policy &amp; How It All Connects</span></td>
+      <td class="mod-cell" style="--mc-c:#f7cfd8;"><span class="mod-no">U6</span><span class="mod-name">Economics for a Better World</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
       <td><span class="na">&times;</span></td>
