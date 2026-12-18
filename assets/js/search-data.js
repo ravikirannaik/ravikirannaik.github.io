@@ -104,9 +104,9 @@ ninja.data = [{
           description: "Elective course in gender economics at FLAME University examining gender gaps in labor markets, education, entrepreneurship, and development.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/gender-economics/";
-            },},{id: "teachings-ideas-in-economics-doing-economics",
-          title: 'Ideas in Economics (Doing Economics)',
-          description: "A rigorous-but-accessible &quot;Doing Economics&quot; gateway at FLAME University — built on Acemoglu, Laibson &amp; List with CORE&#39;s The Economy 2.0 for support, split evenly into a microeconomics half and a macroeconomics half, each unit worked with real data. Feature films and Nobel-winning research are optional enrichment. Builds the conceptual and empirical foundation for Microeconomics-I and Macroeconomics-I.",
+            },},{id: "teachings-ideas-in-economics",
+          title: 'Ideas in Economics',
+          description: "A macro-first bridge course for second-year students — how the economy works as a connected system, from measurement through growth, saving and investment, money, to general equilibrium. Designed to make the interlinks of macroeconomic theory visible.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/ideas-in-economics/";
             },},{id: "teachings-labor-economics",
