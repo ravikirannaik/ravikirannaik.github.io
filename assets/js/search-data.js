@@ -106,7 +106,7 @@ ninja.data = [{
               window.location.href = "/teachings/gender-economics/";
             },},{id: "teachings-ideas-in-economics",
           title: 'Ideas in Economics',
-          description: "A macro-first bridge course for second-year students — how the economy works as a connected system, from measurement through growth, saving and investment, money, to general equilibrium. Designed to make the interlinks of macroeconomic theory visible.",
+          description: "A foundational &quot;Ideas in Economics&quot; course at FLAME University — built around understanding how the economy works as a whole. Mostly macroeconomics (GDP, growth, employment, money, inflation, crises) with just enough microeconomics to understand why markets and prices matter.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/ideas-in-economics/";
             },},{id: "teachings-labor-economics",
