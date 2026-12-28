@@ -6,8 +6,9 @@ description: "316 tactical puzzles for Black, mined from master-level Caro-Kann 
 nav: false
 ---
 
-<!-- ── External libraries ──────────────────────────────────────── -->
+<!-- ── External libraries (jQuery must come first for chessboard.js) ── -->
 <link rel="stylesheet" href="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.css">
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chess.js@0.12.0/chess.min.js"></script>
 <script src="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js"></script>
 
@@ -19,6 +20,7 @@ nav: false
 .pt-info-col    { flex: 1 1 240px; min-width: 220px; }
 
 /* ── Board container ──────────────────────────────────────────── */
+.pt-board-col   { width: 420px; max-width: 92vw; }
 #puzzleBoard    { width: 100%; }
 .board-wrap     { position: relative; }
 .turn-badge     {
@@ -171,6 +173,7 @@ nav: false
 </div><!-- /wrap -->
 
 <script>
+$(document).ready(function () {
 (function () {
   // ── State ────────────────────────────────────────────────────
   var ALL      = [];
@@ -325,8 +328,8 @@ nav: false
   };
 
   board = Chessboard('puzzleBoard', boardCfg);
+  board.resize();
 
-  // Size board to its container
   $(window).resize(function () { board.resize(); });
 
   // Load puzzle data
@@ -338,4 +341,5 @@ nav: false
     document.getElementById('feedback').textContent = 'Failed to load puzzles.';
   });
 }());
+}); // document.ready
 </script>
