@@ -30,6 +30,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
+        },{id: "nav-chess",
+          title: "chess",
+          description: "Chess puzzles and opening practice.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/chess/";
+          },
         },{id: "nav-cv",
           title: "cv",
           description: "Academic curriculum vitae of Dr. Ravikiran Naik.",
