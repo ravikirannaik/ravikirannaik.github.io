@@ -27,7 +27,7 @@ latest_posts:
   limit: 3
 ---
 
-I am an Assistant Professor of Economics at FLAME University, Pune, India.
+I am an Assistant Professor of Economics at FLAME University, Pune, India. I am also a Visiting Fellow at the London School of Economics and Political Science (LSE).
 
 On the labour-market side, I study how skills relate to one another and how these dependencies shape wages and occupational mobility. I also examine informality from two angles — the workers who hold informal jobs and the enterprises that operate informally. On inequality, I study how economic advantage is transmitted across generations and how people perceive the inequality they live with.
 
