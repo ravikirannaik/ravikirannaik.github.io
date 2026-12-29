@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Appointed as a Visiting Fellow at the London School of Economics and Political Science (LSE).
+Selected as a Visiting Fellow at the London School of Economics and Political Science (LSE).
