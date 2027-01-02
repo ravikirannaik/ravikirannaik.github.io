@@ -90,9 +90,9 @@ A graduate-level course in applied labour economics examining how institutions �
   </thead>
   <tbody>
     <tr><td><span class="mc-badge quiz">Quiz 1</span></td><td>Week 5 · Modules 1–2 material</td></tr>
-    <tr><td><span class="mc-badge ps">STATA Assignment 1</span></td><td>Week 7 · Replication exercise (Module 2 anchor paper)</td></tr>
+    <tr><td><span class="mc-badge ps">STATA Assignment 1</span></td><td>Week 7 · Data analysis exercise (Module 2 topic)</td></tr>
     <tr><td><span class="mc-badge quiz">Quiz 2</span></td><td>Week 9 · Module 3 material</td></tr>
-    <tr><td><span class="mc-badge ps">STATA Assignment 2</span></td><td>Week 12 · Replication exercise (Module 4 anchor paper)</td></tr>
+    <tr><td><span class="mc-badge ps">STATA Assignment 2</span></td><td>Week 12 · Data analysis exercise (Module 4 topic)</td></tr>
     <tr><td><span class="mc-badge quiz">Quiz 3</span></td><td>Week 13 · Module 4–5 material</td></tr>
     <tr><td><span class="mc-badge rev">ID Audit Presentations</span></td><td>Weeks 13–15 · All groups, all five anchor papers</td></tr>
     <tr><td><span class="mc-badge exam">End Term Exam</span></td><td>Exam period · Emphasis on Modules 3–5</td></tr>
@@ -106,7 +106,7 @@ A graduate-level course in applied labour economics examining how institutions �
   <tbody>
     <tr><td>End Term Exam <small>(closed book)</small></td><td>30%</td></tr>
     <tr><td>ID Audit Presentations <small>(group, ×5 sessions)</small></td><td>25%</td></tr>
-    <tr><td>STATA Replication Assignments <small>(×2)</small></td><td>20%</td></tr>
+    <tr><td>STATA Data Analysis Assignments <small>(×2)</small></td><td>20%</td></tr>
     <tr><td>Quizzes <small>(best 2 of 3)</small></td><td>15%</td></tr>
     <tr><td>Class Participation</td><td>10%</td></tr>
   </tbody>
@@ -265,7 +265,7 @@ This course involves weekly reading of approximately 60–80 pages — a Boeri c
 ### Assessments &amp; Late Submission
 
 - **ID Audit Presentations** — all five groups present on every anchor paper across the semester. Each group is assigned a different analytical lens (identification strategy, internal threats, recent extension, redesign, policy implications). Groups circulate a one-page reader's guide before their session. Worth **25%** combined.
-- **STATA Replication Assignments (×2)** — each assignment replicates the key identification result from one of the course's anchor papers using pre-cleaned microdata. Students then answer 3–4 discussion questions requiring reasoning about their own output: what the coefficient means, how it changes if the identifying assumption fails, and what a robustness check would look like. Worth **20%** combined (10% each).
+- **STATA Data Analysis Assignments (×2)** — each assignment provides pre-cleaned microdata tied to a topic covered in class. Students work through a set of statistical tasks in Stata and answer 3–4 discussion questions requiring reasoning about their own output: what the coefficient means, how it changes if the identifying assumption fails, and what a robustness check would look like. Worth **20%** combined (10% each).
 - **Quizzes (Best 2 of 3)** — three in-class quizzes held in Weeks 5, 9, and 13; your best two count. Closed book. No make-ups; a valid documented reason means that quiz is treated as the dropped score. Worth **15%**.
 - **End Term Examination** — comprehensive, with emphasis on Modules 3–5. Essay questions, analytical problems, and short answers. Closed book. Worth **30%**.
 - **Participation** — active engagement in paper discussions. Graded on thoughtful contribution, not frequency. Worth **10%**.
