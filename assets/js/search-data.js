@@ -120,9 +120,9 @@ ninja.data = [{
           description: "Undergraduate course in labor economics at FLAME University covering labor supply, demand, wage determination, and contemporary labor market issues.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/labor-economics/";
-            },},{id: "teachings-labour-economics-msc",
-          title: 'Labour Economics (MSc)',
-          description: "MSc-level Labour Economics at FLAME University — labour supply and demand, human capital, wage structure, discrimination, unions, and unemployment, anchored in applied empirical research with three assigned readings per topic.",
+            },},{id: "teachings-advanced-labour-economics-msc",
+          title: 'Advanced Labour Economics (MSc)',
+          description: "MSc-level Advanced Labour Economics at FLAME University — wage regulation, human capital, unemployment policy, payroll taxes, and the identification strategies researchers use to study them, anchored throughout in Boeri &amp; van Ours and the primary literature.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/labour-economics-msc/";
             },},{id: "teachings-macroeconomics-i-econ-202",
