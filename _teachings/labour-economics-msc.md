@@ -10,10 +10,7 @@ course_nav: false
 <div class="macro-outline" markdown="1">
 
 <nav class="mc-nav">
-  <a href="#basic-information">Info</a>
-  <a href="#teaching-philosophy">Philosophy</a>
-  <a href="#objectives">Objectives</a>
-  <a href="#course-outcomes">Outcomes</a>
+  <a href="#course-details">Info</a>
   <a href="#schedule">Schedule</a>
   <a href="#grading">Grading</a>
   <a href="#textbooks">Textbooks</a>
@@ -21,54 +18,44 @@ course_nav: false
   <a href="#materials">Materials</a>
 </nav>
 
-## Basic Information
-
-| | |
-| :-- | :-- |
-| **Course Title** | Advanced Labour Economics |
-| **Course Code** | ECON 507 |
-| **Program** | MSc Economics |
-| **Lecture–Tutorial–Practical** | 4-0-0 |
-| **Credit Hours** | 60 |
-| **Internal Assessment** | 70% (ID Audit Presentations, STATA Assignments, Quizzes, Participation) |
-| **End Term Examination** | 30% |
-| **Prerequisites** | Intermediate Microeconomics, Introduction to Econometrics |
-| **Instructor** | Dr. Ravikiran Naik |
-| **Contact** | [ravikiran.naik@flame.edu.in](mailto:ravikiran.naik@flame.edu.in) · +91-20-6790-6121 |
-| **Office** | Room 108, Amrita Shergill Building |
-| **Office Hours** | <a href="https://calendly.com/ravikiran-naik-flame/meet-dr-ravikiran">Book your slot</a> |
-
-<small>*I reserve the right to make changes to this syllabus, including topics and due dates. Any changes will be announced as early as possible. Students are expected to read this outline in full; ignorance of its contents will not be accepted as justification after the first week of the semester.*</small>
-
 <p class="macro-lede">
-A graduate-level course in applied labour economics examining how institutions — minimum wages, working-hours regulation, unemployment benefits, active labour market policies, and payroll taxes — shape outcomes for workers and firms, and how researchers identify their causal effects. The course opens with the competitive benchmark and asks why real markets depart from it. It then moves institution by institution through Boeri &amp; van Ours, using each chapter as the context for engaging directly with the primary literature. The organising question throughout is the same: what variation identifies this effect, and does the evidence hold up?
+A graduate-level course in applied labour economics examining how institutions — minimum wages, working-hours regulation, unemployment benefits, active labour market policies, and payroll taxes — shape outcomes for workers and firms, and how researchers identify their causal effects. The course opens with the competitive benchmark and asks why real markets depart from it. It then moves institution by institution through Boeri &amp; van Ours, using each chapter as the context for engaging directly with the primary literature. The organising question throughout is the same: what variation identifies this effect, and does the evidence hold up? Every session follows the same sequence — start with a question, derive the theoretical prediction, then ask how you would test it. By the end, you should be able to read a labour economics paper critically and design a credible empirical study of your own.
 </p>
 
-## Teaching Philosophy {#teaching-philosophy}
+<details id="course-details" class="mc-info-bubble">
+<summary><strong>Course Details</strong></summary>
 
-I teach labour economics as an empirically rigorous discipline. The organising sequence in every session is: start with a question, understand the theoretical prediction, and then ask how you would test it. Class discussions focus on evaluating papers' identification strategies and data quality — asking what the authors are actually estimating and whether the evidence supports the claim. By the end of the course you should be able to read a labour economics paper critically and design a credible empirical study of your own.
+<table class="mc-info-table">
+<tbody>
+<tr><td><strong>Course Code</strong></td><td>ECON 507 · Advanced Labour Economics</td></tr>
+<tr><td><strong>Program</strong></td><td>MSc Economics · FLAME University</td></tr>
+<tr><td><strong>Credits</strong></td><td>60 hours · 4-0-0</td></tr>
+<tr><td><strong>Assessment</strong></td><td>CIA 70% (ID Audit Presentations, STATA Assignments, Quizzes, Participation) · End Term 30%</td></tr>
+<tr><td><strong>Prerequisites</strong></td><td>Intermediate Microeconomics, Introduction to Econometrics</td></tr>
+<tr><td><strong>Instructor</strong></td><td>Dr. Ravikiran Naik · Room 108, Amrita Shergill Building</td></tr>
+<tr><td><strong>Contact</strong></td><td><a href="mailto:ravikiran.naik@flame.edu.in">ravikiran.naik@flame.edu.in</a> · <a href="https://calendly.com/ravikiran-naik-flame/meet-dr-ravikiran">Book office hours</a></td></tr>
+</tbody>
+</table>
 
-## Objectives
+**Objectives**
 
-<ul class="pills">
-<li>Master core theoretical models of labour supply, demand, and market equilibrium under competitive and non-competitive conditions, and understand the role of institutions in imperfect labour markets.</li>
-<li>Apply human capital frameworks to education, training, and wage determination, with emphasis on credibly identifying causal returns to schooling.</li>
-<li>Analyse the effects of wage and hours regulation — minimum wages, overtime rules, and short-time work schemes — using theory and empirical evidence.</li>
-<li>Evaluate unemployment insurance, active labour market policies, and payroll taxation as instruments of labour market policy, drawing on experimental and quasi-experimental evidence.</li>
-<li>Critically assess identification strategies — difference-in-differences, instrumental variables, and regression discontinuity — and apply them to canonical policy evaluation questions.</li>
-</ul>
+1. Master core theoretical models of labour supply, demand, and market equilibrium under competitive and non-competitive conditions, and understand the role of institutions in imperfect labour markets.
+2. Apply human capital frameworks to education, training, and wage determination, with emphasis on credibly identifying causal returns to schooling.
+3. Analyse the effects of wage and hours regulation — minimum wages, overtime rules, and short-time work schemes — using theory and empirical evidence.
+4. Evaluate unemployment insurance, active labour market policies, and payroll taxation as instruments of labour market policy, drawing on experimental and quasi-experimental evidence.
+5. Critically assess identification strategies — difference-in-differences, instrumental variables, and regression discontinuity — and apply them to canonical policy evaluation questions.
 
-## Course Outcomes
+**By the end of the course, students should be able to:**
 
-By the end of the course, students should be able to:
+1. Derive labour supply and demand curves, explain equilibrium outcomes under competitive and monopsonistic conditions, and characterise how labour market institutions alter those outcomes.
+2. Apply the Mincer earnings equation and identify the causal return to schooling using instrumental variables and related strategies.
+3. Analyse the employment and wage effects of minimum wages and working-hours regulation under competitive and monopsonistic market conditions.
+4. Evaluate the effects of unemployment benefits, active labour market programmes, and payroll taxes on employment and welfare, drawing on experimental and quasi-experimental evidence.
+5. Critically appraise identification strategies — difference-in-differences, instrumental variables, and regression discontinuity — as applied to canonical labour market policy questions.
 
-<ul class="pills">
-<li>Derive labour supply and demand curves, explain equilibrium outcomes under competitive and monopsonistic conditions, and characterise how labour market institutions alter those outcomes.</li>
-<li>Apply the Mincer earnings equation and identify the causal return to schooling using instrumental variables and related strategies.</li>
-<li>Analyse the employment and wage effects of minimum wages and working-hours regulation under competitive and monopsonistic market conditions.</li>
-<li>Evaluate the effects of unemployment benefits, active labour market programmes, and payroll taxes on employment and welfare, drawing on experimental and quasi-experimental evidence.</li>
-<li>Critically identify and appraise identification strategies — difference-in-differences, instrumental variables, and regression discontinuity — as applied to canonical labour market policy questions.</li>
-</ul>
+<small>*I reserve the right to make changes to this syllabus, including topics and due dates. Any changes will be announced as early as possible.*</small>
+
+</details>
 
 ## Topics &amp; Schedule {#schedule}
 
