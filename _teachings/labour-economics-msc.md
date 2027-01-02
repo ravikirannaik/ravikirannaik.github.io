@@ -12,7 +12,7 @@ course_nav: false
 <nav class="mc-nav">
   <a href="#course-details">Info</a>
   <a href="#schedule">Schedule</a>
-  <a href="#grading">Grading</a>
+  <a href="#grading">Evaluation</a>
   <a href="#textbooks">Textbooks</a>
   <a href="#course-policies">Policies</a>
   <a href="#materials">Materials</a>
@@ -112,7 +112,7 @@ A graduate-level course in applied labour economics examining how institutions â
   </tbody>
 </table>
 
-## Grading
+## Evaluation Components and Weightages {#grading}
 
 This is a demanding course, and the grading rewards genuine understanding. I reserve the right to adjust marks upwards to standardise the median score; marks will never be adjusted down for this procedure.
 
@@ -131,7 +131,7 @@ This is a demanding course, and the grading rewards genuine understanding. I res
     </div>
   </div>
   <div class="mc-bench">
-    <strong>Grading scale</strong>
+    <strong>Grading Scale</strong>
     <div class="gs-list">
       <div class="gs-row"><span class="gs-grade">O</span><div class="gs-track"><div class="gs-fill" style="width:85%;background:#b7ddd0;">85+</div></div></div>
       <div class="gs-row"><span class="gs-grade">A+</span><div class="gs-track"><div class="gs-fill" style="width:75%;background:#cde0c9;">75+</div></div></div>
